@@ -1,0 +1,470 @@
+{
+ "audio": {
+  "file": "../music/Molly Santana - 2 Rich (Official Music Video).mp3",
+  "start": 16.25,
+  "fade_out": 0.08
+ },
+ "total": 29.537095238095237,
+ "shots": [
+  {
+   "src": "DJI_0140",
+   "in": 5.5,
+   "speed": 0.5,
+   "zoom": 1.2,
+   "zoom2": 1.35,
+   "cx": 0.5,
+   "cy": 0.45,
+   "dur": 2.8904
+  },
+  {
+   "src": "CON_7070",
+   "in": 9.85,
+   "speed": 0.5,
+   "zoom": 1.3,
+   "zoom2": 1.42,
+   "cx": 0.55,
+   "cy": 0.45,
+   "trans": {
+    "type": "whip",
+    "dir": "right",
+    "frames": 8
+   },
+   "dur": 1.9048
+  },
+  {
+   "src": "CON_7087",
+   "in": 8.0,
+   "speed": 0.5,
+   "zoom": 1.4,
+   "zoom2": 1.5,
+   "cx": 0.5,
+   "cy": 0.45,
+   "trans": {
+    "type": "whip",
+    "dir": "left",
+    "frames": 8
+   },
+   "dur": 1.9048
+  },
+  {
+   "src": "CON_7096",
+   "in": 3.6,
+   "speed": 0.5,
+   "zoom": 1.5,
+   "zoom2": 1.62,
+   "cx": 0.5,
+   "cy": 0.42,
+   "trans": {
+    "type": "whip",
+    "dir": "up",
+    "frames": 8
+   },
+   "dur": 1.9048
+  },
+  {
+   "src": "CON_7076",
+   "in": 13.6,
+   "speed": 0.5,
+   "zoom": 1.35,
+   "zoom2": 1.45,
+   "cx": 0.38,
+   "cy": 0.42,
+   "trans": {
+    "type": "whip",
+    "dir": "left",
+    "frames": 8
+   },
+   "dur": 1.9048
+  },
+  {
+   "src": "CON_7099",
+   "in": 6.2,
+   "speed": 0.5,
+   "zoom": 1.4,
+   "zoom2": 1.5,
+   "cx": 0.5,
+   "cy": 0.45,
+   "trans": {
+    "type": "whip",
+    "dir": "right",
+    "frames": 8
+   },
+   "dur": 1.9048
+  },
+  {
+   "src": "CON_7163",
+   "in": 0.3,
+   "speed": 0.5,
+   "zoom": 1.3,
+   "zoom2": 1.45,
+   "cx": 0.55,
+   "cy": 0.45,
+   "trans": {
+    "type": "whip",
+    "dir": "down",
+    "frames": 8
+   },
+   "dur": 0.9524
+  },
+  {
+   "src": "CON_7088",
+   "in": 18.2,
+   "speed": 1.0,
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.5,
+   "trans": {
+    "type": "whip",
+    "dir": "left",
+    "frames": 6
+   },
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7089",
+   "in": 20.0,
+   "speed": 1.0,
+   "zoom": 1.4,
+   "cx": 0.4,
+   "cy": 0.5,
+   "trans": {
+    "type": "whip",
+    "dir": "right",
+    "frames": 6
+   },
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7168",
+   "in": 10.25,
+   "speed": 0.5,
+   "zoom": 1.4,
+   "zoom2": 1.65,
+   "cx": 0.45,
+   "cy": 0.52,
+   "cy2": 0.45,
+   "flash": [
+    14.318999999999999
+   ],
+   "punch": [
+    14.318999999999999
+   ],
+   "dur": 0.9524
+  },
+  {
+   "src": "CON_7153",
+   "in": 23.87,
+   "speed": 1.0,
+   "zoom": 1.5,
+   "cx": 0.38,
+   "cy": 0.5,
+   "trans": {
+    "type": "whip",
+    "dir": "left",
+    "frames": 6
+   },
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7142",
+   "in": 21.03,
+   "speed": 1.0,
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "trans": {
+    "type": "whip",
+    "dir": "up",
+    "frames": 6
+   },
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7116",
+   "in": 21.8,
+   "speed": 0.75,
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "trans": {
+    "type": "whip",
+    "dir": "right",
+    "frames": 6
+   },
+   "punch": [
+    16.223761904761904
+   ],
+   "dur": 0.9524
+  },
+  {
+   "src": "CON_7155",
+   "in": 18.4,
+   "speed": 1.0,
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.6,
+   "trans": {
+    "type": "whip",
+    "dir": "left",
+    "frames": 6
+   },
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7157",
+   "in": 64.5,
+   "speed": 1.0,
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7157",
+   "in": 51.8,
+   "speed": 0.5,
+   "zoom": 1.5,
+   "zoom2": 1.6,
+   "cx": 0.5,
+   "cy": 0.5,
+   "trans": {
+    "type": "whip",
+    "dir": "down",
+    "frames": 6
+   },
+   "punch": [
+    18.12852380952381
+   ],
+   "dur": 0.9524
+  },
+  {
+   "src": "CON_7194",
+   "in": 1.2,
+   "speed": 0.5,
+   "zoom": 1.45,
+   "zoom2": 1.6,
+   "cx": 0.42,
+   "cy": 0.45,
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7138",
+   "in": 8.0,
+   "speed": 1.0,
+   "zoom": 1.4,
+   "cx": 0.4,
+   "cy": 0.6,
+   "trans": {
+    "type": "whip",
+    "dir": "left",
+    "frames": 6
+   },
+   "flash": [
+    19.557095238095236
+   ],
+   "punch": [
+    19.557095238095236
+   ],
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7121",
+   "in": 85.13,
+   "speed": 1.0,
+   "zoom": 1.5,
+   "cx": 0.55,
+   "cy": 0.42,
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7137",
+   "in": 31.5,
+   "speed": 1.0,
+   "zoom": 1.4,
+   "cx": 0.6,
+   "cy": 0.5,
+   "trans": {
+    "type": "whip",
+    "dir": "right",
+    "frames": 6
+   },
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7117",
+   "in": 20.37,
+   "speed": 0.5,
+   "zoom": 1.2,
+   "zoom2": 1.3,
+   "cx": 0.4,
+   "cy": 0.45,
+   "trans": {
+    "type": "whip",
+    "dir": "up",
+    "frames": 6
+   },
+   "punch": [
+    20.985666666666667
+   ],
+   "dur": 0.9524
+  },
+  {
+   "src": "CON_7144",
+   "in": 7.0,
+   "speed": 1.0,
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "trans": {
+    "type": "whip",
+    "dir": "left",
+    "frames": 6
+   },
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7116",
+   "in": 67.5,
+   "speed": 1.0,
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7137",
+   "in": 36.1,
+   "speed": 1.0,
+   "zoom": 1.4,
+   "cx": 0.35,
+   "cy": 0.6,
+   "trans": {
+    "type": "whip",
+    "dir": "right",
+    "frames": 6
+   },
+   "punch": [
+    22.890428571428572
+   ],
+   "dur": 0.9524
+  },
+  {
+   "src": "CON_7135",
+   "in": 11.43,
+   "speed": 1.0,
+   "zoom": 1.5,
+   "cx": 0.6,
+   "cy": 0.6,
+   "trans": {
+    "type": "whip",
+    "dir": "left",
+    "frames": 6
+   },
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7114",
+   "in": 13.13,
+   "speed": 1.0,
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.6,
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7136",
+   "in": 34.37,
+   "speed": 0.5,
+   "zoom": 1.5,
+   "zoom2": 1.7,
+   "cx": 0.5,
+   "cy": 0.42,
+   "trans": {
+    "type": "whip",
+    "dir": "down",
+    "frames": 6
+   },
+   "dur": 0.9524
+  },
+  {
+   "src": "CON_7116",
+   "in": 61.6,
+   "speed": 0.75,
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.5,
+   "trans": {
+    "type": "whip",
+    "dir": "right",
+    "frames": 6
+   },
+   "punch": [
+    25.747571428571426
+   ],
+   "dur": 0.9524
+  },
+  {
+   "src": "CON_7095",
+   "in": 0.0,
+   "speed": 0.5,
+   "zoom": 1.3,
+   "zoom2": 1.45,
+   "cx": 0.4,
+   "cy": 0.5,
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7166",
+   "in": 26.03,
+   "speed": 1.0,
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.6,
+   "trans": {
+    "type": "whip",
+    "dir": "left",
+    "frames": 6
+   },
+   "flash": [
+    27.176142857142857
+   ],
+   "punch": [
+    27.176142857142857
+   ],
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7186",
+   "in": 1.2,
+   "speed": 1.0,
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "trans": {
+    "type": "whip",
+    "dir": "up",
+    "frames": 6
+   },
+   "dur": 0.4762
+  },
+  {
+   "src": "CON_7140",
+   "in": 41.5,
+   "speed": 0.5,
+   "zoom": 1.3,
+   "zoom2": 1.55,
+   "cx": 0.5,
+   "cy": 0.47,
+   "cy2": 0.42,
+   "trans": {
+    "type": "whip",
+    "dir": "right",
+    "frames": 8
+   },
+   "punch": [
+    28.128523809523806
+   ],
+   "dur": 1.4086
+  }
+ ]
+}

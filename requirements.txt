@@ -1,0 +1,5 @@
+numpy
+opencv-python
+pillow
+scipy
+pedalboard==0.9.26

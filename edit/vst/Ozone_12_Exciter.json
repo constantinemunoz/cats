@@ -1,0 +1,467 @@
+{
+ "name": "Ozone 12 Exciter",
+ "load_s": 0.44,
+ "is_effect": true,
+ "latency": 0,
+ "params": {
+  "gain_input_l_locked_db": {
+   "label": "GAIN: Input L (Locked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "gain_input_l_unlocked_db": {
+   "label": "GAIN: Input L (Unlocked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "gain_input_r_unlocked_db": {
+   "label": "GAIN: Input R (Unlocked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "gain_output_l_locked_db": {
+   "label": "GAIN: Output L (Locked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "gain_output_l_unlocked_db": {
+   "label": "GAIN: Output L (Unlocked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "gain_output_r_unlocked_db": {
+   "label": "GAIN: Output R (Unlocked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "global_bypass": {
+   "label": "Global Bypass",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "exc_bypass": {
+   "label": "EXC: Bypass",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "exc_stereo_main_band_1_amount": {
+   "label": "EXC: Stereo/Main Band 1 Amount",
+   "value": "0.00",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "15.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "exc_stereo_main_band_1_mix": {
+   "label": "EXC: Stereo/Main Band 1 Mix",
+   "value": "100.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "exc_stereo_main_band_1_mode": {
+   "label": "EXC: Stereo/Main Band 1 Mode",
+   "value": "Triode",
+   "raw": 0.8333333134651184,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 7
+  },
+  "exc_stereo_main_band_2_amount": {
+   "label": "EXC: Stereo/Main Band 2 Amount",
+   "value": "0.00",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "15.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "exc_stereo_main_band_2_mix": {
+   "label": "EXC: Stereo/Main Band 2 Mix",
+   "value": "100.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "exc_stereo_main_band_2_mode": {
+   "label": "EXC: Stereo/Main Band 2 Mode",
+   "value": "Triode",
+   "raw": 0.8333333134651184,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 7
+  },
+  "exc_stereo_main_band_3_amount": {
+   "label": "EXC: Stereo/Main Band 3 Amount",
+   "value": "0.00",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "15.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "exc_stereo_main_band_3_mix": {
+   "label": "EXC: Stereo/Main Band 3 Mix",
+   "value": "100.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "exc_stereo_main_band_3_mode": {
+   "label": "EXC: Stereo/Main Band 3 Mode",
+   "value": "Triode",
+   "raw": 0.8333333134651184,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 7
+  },
+  "exc_stereo_main_band_4_amount": {
+   "label": "EXC: Stereo/Main Band 4 Amount",
+   "value": "0.00",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "15.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "exc_stereo_main_band_4_mix": {
+   "label": "EXC: Stereo/Main Band 4 Mix",
+   "value": "100.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "exc_stereo_main_band_4_mode": {
+   "label": "EXC: Stereo/Main Band 4 Mode",
+   "value": "Triode",
+   "raw": 0.8333333134651184,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 7
+  },
+  "exc_stereo_main_filter_frequency": {
+   "label": "EXC: Stereo/Main Filter Frequency",
+   "value": "5000.00",
+   "raw": 0.21052631735801697,
+   "units": "None",
+   "range": [
+    "1000.0",
+    "20000.0",
+    "19.0"
+   ],
+   "n_valid": 1001
+  },
+  "exc_stereo_main_filter_gain": {
+   "label": "EXC: Stereo/Main Filter Gain",
+   "value": "0.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "-12.0",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "exc_stereo_main_bypass": {
+   "label": "EXC: Stereo/Main Bypass",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "exc_aux_band_1_amount": {
+   "label": "EXC: Aux Band 1 Amount",
+   "value": "0.00",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "15.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "exc_aux_band_1_mix": {
+   "label": "EXC: Aux Band 1 Mix",
+   "value": "100.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "exc_aux_band_1_mode": {
+   "label": "EXC: Aux Band 1 Mode",
+   "value": "Triode",
+   "raw": 0.8333333134651184,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 7
+  },
+  "exc_aux_band_2_amount": {
+   "label": "EXC: Aux Band 2 Amount",
+   "value": "0.00",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "15.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "exc_aux_band_2_mix": {
+   "label": "EXC: Aux Band 2 Mix",
+   "value": "100.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "exc_aux_band_2_mode": {
+   "label": "EXC: Aux Band 2 Mode",
+   "value": "Triode",
+   "raw": 0.8333333134651184,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 7
+  },
+  "exc_aux_band_3_amount": {
+   "label": "EXC: Aux Band 3 Amount",
+   "value": "0.00",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "15.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "exc_aux_band_3_mix": {
+   "label": "EXC: Aux Band 3 Mix",
+   "value": "100.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "exc_aux_band_3_mode": {
+   "label": "EXC: Aux Band 3 Mode",
+   "value": "Triode",
+   "raw": 0.8333333134651184,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 7
+  },
+  "exc_aux_band_4_amount": {
+   "label": "EXC: Aux Band 4 Amount",
+   "value": "0.00",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "15.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "exc_aux_band_4_mix": {
+   "label": "EXC: Aux Band 4 Mix",
+   "value": "100.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "exc_aux_band_4_mode": {
+   "label": "EXC: Aux Band 4 Mode",
+   "value": "Triode",
+   "raw": 0.8333333134651184,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 7
+  },
+  "exc_aux_filter_frequency": {
+   "label": "EXC: Aux Filter Frequency",
+   "value": "5000.00",
+   "raw": 0.21052631735801697,
+   "units": "None",
+   "range": [
+    "1000.0",
+    "20000.0",
+    "19.0"
+   ],
+   "n_valid": 1001
+  },
+  "exc_aux_filter_gain": {
+   "label": "EXC: Aux Filter Gain",
+   "value": "0.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "-12.0",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "exc_aux_bypass": {
+   "label": "EXC: Aux Bypass",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  }
+ },
+ "out_rms_db": -20.43239402770996,
+ "in_rms_db": -20.43239402770996,
+ "click_at": 2400
+}

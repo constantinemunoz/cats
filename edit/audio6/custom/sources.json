@@ -1,0 +1,188 @@
+{
+ "shutter__1": {
+  "files": [
+   "shut_a989371c.mp3"
+  ],
+  "processing": "trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room"
+ },
+ "shutter__2": {
+  "files": [
+   "shut_20cf9ceb.mp3"
+  ],
+  "processing": "trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room"
+ },
+ "shutter__3": {
+  "files": [
+   "shut_0bf26df4.mp3"
+  ],
+  "processing": "trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room"
+ },
+ "shutter__4": {
+  "files": [
+   "shut_6eadd45a.mp3"
+  ],
+  "processing": "trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room"
+ },
+ "shutter__5": {
+  "files": [
+   "shut_318d3f9f.mp3"
+  ],
+  "processing": "trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room"
+ },
+ "shutter__6": {
+  "files": [
+   "shut_b3fe5e5a.mp3"
+  ],
+  "processing": "trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room"
+ },
+ "shutter__7": {
+  "files": [
+   "shut_6dc74f1c.mp3"
+  ],
+  "processing": "trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room"
+ },
+ "shutter_big__1": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "0.400-0.652 s, high-pass 160 Hz, soft clip of the spikes, short fades, a trace of small room"
+ },
+ "shutter_big__2": {
+  "files": [
+   "shut_043daf6b.mp3"
+  ],
+  "processing": "0.180-0.420 s, high-pass 160 Hz, soft clip of the spikes, short fades, a trace of small room"
+ },
+ "shutter_big__3": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "0.905-1.157 s, high-pass 160 Hz, soft clip of the spikes, short fades, a trace of small room"
+ },
+ "burstframe__1": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "frame at 0.400 s, high-pass 160 Hz, soft clip of the spikes"
+ },
+ "burstframe__2": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "frame at 0.653 s, high-pass 160 Hz, soft clip of the spikes"
+ },
+ "burstframe__3": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "frame at 0.905 s, high-pass 160 Hz, soft clip of the spikes"
+ },
+ "burstframe__4": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "frame at 1.157 s, high-pass 160 Hz, soft clip of the spikes"
+ },
+ "burstframe__5": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "frame at 1.410 s, high-pass 160 Hz, soft clip of the spikes"
+ },
+ "whoosh__1": {
+  "files": [
+   "whoosh_c1b6b14f.mp3"
+  ],
+  "processing": "0.20-0.50 s, high-pass 220 Hz, +7 dB shelf above 2500 Hz"
+ },
+ "whoosh__2": {
+  "files": [
+   "whoosh_34ba7605.mp3"
+  ],
+  "processing": "0.11-0.47 s, high-pass 220 Hz, +9 dB shelf above 2000 Hz"
+ },
+ "whoosh__3": {
+  "files": [
+   "whoosh_518ead89.mp3"
+  ],
+  "processing": "0.00-0.31 s, high-pass 250 Hz, +10 dB shelf above 2000 Hz"
+ },
+ "whoosh__4": {
+  "files": [
+   "whoosh_b7ae7822.mp3"
+  ],
+  "processing": "0.00-0.30 s, high-pass 250 Hz, +10 dB shelf above 2000 Hz"
+ },
+ "whoosh_big__1": {
+  "files": [
+   "whoosh_34ba7605.mp3",
+   "whoosh_c1b6b14f.mp3"
+  ],
+  "processing": "slowed to 60 % and 72 %, stacked on their peaks, high-pass 150 Hz, +8/+6 dB shelf"
+ },
+ "swish__1": {
+  "files": [
+   "whoosh_c13b364e.mp3"
+  ],
+  "processing": "0.00-0.21 s, high-pass 300 Hz, +10 dB shelf above 2 kHz"
+ },
+ "swish__2": {
+  "files": [
+   "whoosh_d6290f9e.mp3"
+  ],
+  "processing": "0.02-0.20 s, high-pass 300 Hz, +8 dB shelf above 2 kHz"
+ },
+ "swish__3": {
+  "files": [
+   "whoosh_30084be0.mp3"
+  ],
+  "processing": "0.06-0.18 s, high-pass 350 Hz, +12 dB shelf above 2 kHz"
+ },
+ "swish__4": {
+  "files": [
+   "whoosh_416a411f.mp3"
+  ],
+  "processing": "0.06-0.27 s, high-pass 300 Hz, +10 dB shelf above 2 kHz"
+ },
+ "impact__1": {
+  "files": [
+   "punch_c5e1b337.mp3",
+   "impact_2e291c8c.mp3",
+   "sub_6bd636ed.mp3"
+  ],
+  "processing": "punch (front) + cinematic impact (body, cut before its echoes) at -6 dB + sub boom below 130 Hz at -12 dB, soft saturation"
+ },
+ "impact_hit__1": {
+  "files": [
+   "hockey_20fefc86.mp3",
+   "punch_c5e1b337.mp3",
+   "impact_2e291c8c.mp3",
+   "sub_6bd636ed.mp3"
+  ],
+  "processing": "player checked into the boards (1.205-1.86 s) + punch front at -5 dB + cinematic body at -6 dB + sub at -10 dB, soft saturation"
+ },
+ "thump__1": {
+  "files": [
+   "punch_2651c4ac.mp3"
+  ],
+  "processing": "first hit only, low-pass 1.8 kHz"
+ },
+ "riser__1": {
+  "files": [
+   "riser_466dddae.mp3"
+  ],
+  "processing": "6.20-7.25 s slowed to 75 %, its stepped level evened out, one smooth rise drawn to the end, stops dead"
+ },
+ "suck__1": {
+  "files": [
+   "whoosh_99eb6767.mp3"
+  ],
+  "processing": "last 0.3 s of a reversed whoosh, high-pass 250 Hz, +12 dB shelf above 1.5 kHz"
+ },
+ "swell__1": {
+  "files": [
+   "whoosh_24b9c60c.mp3"
+  ],
+  "processing": "soft swish, high-pass 400 Hz, +6 dB shelf above 3 kHz, slow fades, short room"
+ }
+}

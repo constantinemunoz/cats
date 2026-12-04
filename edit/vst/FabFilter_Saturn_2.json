@@ -1,0 +1,11483 @@
+{
+ "name": "Saturn 2",
+ "load_s": 4.09,
+ "is_effect": true,
+ "latency": 0,
+ "params": {
+  "input_gain": {
+   "label": "Input Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-36.0",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "input_pan": {
+   "label": "Input Pan",
+   "value": "Left: 0 dB / Right: 0 dB",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "output_gain": {
+   "label": "Output Gain",
+   "value": "-1.00 dB",
+   "raw": 0.4861111044883728,
+   "units": "dB",
+   "range": [
+    "-36.0",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "output_pan": {
+   "label": "Output Pan",
+   "value": "Left: 0 dB / Right: 0 dB",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "bypass": {
+   "label": "Bypass",
+   "value": "Not Bypassed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "mix": {
+   "label": "Mix",
+   "value": "100%",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "num_active_bands": {
+   "label": "Num Active Bands",
+   "value": "1",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.0",
+    "6.0",
+    "1.0"
+   ],
+   "n_valid": 6
+  },
+  "band_1_feedback_amount": {
+   "label": "Band 1 Feedback Amount",
+   "value": "0.000 %",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_feedback_frequency": {
+   "label": "Band 1 Feedback Frequency",
+   "value": "250.00 Hz",
+   "raw": 0.698972225189209,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_dynamics": {
+   "label": "Band 1 Dynamics",
+   "value": "0.020",
+   "raw": 0.5099999904632568,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_style": {
+   "label": "Band 1 Style",
+   "value": "Warm Tape",
+   "raw": 0.2222222238779068,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 28
+  },
+  "band_1_drive": {
+   "label": "Band 1 Drive",
+   "value": "20.0%",
+   "raw": 0.20000000298023224,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_drive_pan": {
+   "label": "Band 1 Drive Pan",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_bass": {
+   "label": "Band 1 Bass",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_mid": {
+   "label": "Band 1 Mid",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_treble": {
+   "label": "Band 1 Treble",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_presence": {
+   "label": "Band 1 Presence",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_mix": {
+   "label": "Band 1 Mix",
+   "value": "100%",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_level": {
+   "label": "Band 1 Level",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_pan": {
+   "label": "Band 1 Pan",
+   "value": "Left: 0 dB / Right: 0 dB",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_enabled": {
+   "label": "Band 1 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_1_state": {
+   "label": "Band 1 State",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "band_1_crossover_frequency": {
+   "label": "Band 1 Crossover Frequency",
+   "value": "40.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "40.0",
+    "18000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_crossover_slope": {
+   "label": "Band 1 Crossover Slope",
+   "value": "24 dB/oct",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_2_feedback_amount": {
+   "label": "Band 2 Feedback Amount",
+   "value": "0.000 %",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_feedback_frequency": {
+   "label": "Band 2 Feedback Frequency",
+   "value": "250.00 Hz",
+   "raw": 0.6989700794219971,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_dynamics": {
+   "label": "Band 2 Dynamics",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_style": {
+   "label": "Band 2 Style",
+   "value": "Clean Tube",
+   "raw": 0.03703703731298447,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 28
+  },
+  "band_2_drive": {
+   "label": "Band 2 Drive",
+   "value": "0.00%",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_drive_pan": {
+   "label": "Band 2 Drive Pan",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_bass": {
+   "label": "Band 2 Bass",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_mid": {
+   "label": "Band 2 Mid",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_treble": {
+   "label": "Band 2 Treble",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_presence": {
+   "label": "Band 2 Presence",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_mix": {
+   "label": "Band 2 Mix",
+   "value": "100%",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_level": {
+   "label": "Band 2 Level",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_pan": {
+   "label": "Band 2 Pan",
+   "value": "Left: 0 dB / Right: 0 dB",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_enabled": {
+   "label": "Band 2 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_2_state": {
+   "label": "Band 2 State",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "band_2_crossover_frequency": {
+   "label": "Band 2 Crossover Frequency",
+   "value": "40.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "40.0",
+    "18000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_crossover_slope": {
+   "label": "Band 2 Crossover Slope",
+   "value": "24 dB/oct",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_3_feedback_amount": {
+   "label": "Band 3 Feedback Amount",
+   "value": "0.000 %",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_feedback_frequency": {
+   "label": "Band 3 Feedback Frequency",
+   "value": "250.00 Hz",
+   "raw": 0.6989700794219971,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_dynamics": {
+   "label": "Band 3 Dynamics",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_style": {
+   "label": "Band 3 Style",
+   "value": "Clean Tube",
+   "raw": 0.03703703731298447,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 28
+  },
+  "band_3_drive": {
+   "label": "Band 3 Drive",
+   "value": "0.00%",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_drive_pan": {
+   "label": "Band 3 Drive Pan",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_bass": {
+   "label": "Band 3 Bass",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_mid": {
+   "label": "Band 3 Mid",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_treble": {
+   "label": "Band 3 Treble",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_presence": {
+   "label": "Band 3 Presence",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_mix": {
+   "label": "Band 3 Mix",
+   "value": "100%",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_level": {
+   "label": "Band 3 Level",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_pan": {
+   "label": "Band 3 Pan",
+   "value": "Left: 0 dB / Right: 0 dB",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_enabled": {
+   "label": "Band 3 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_3_state": {
+   "label": "Band 3 State",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "band_3_crossover_frequency": {
+   "label": "Band 3 Crossover Frequency",
+   "value": "40.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "40.0",
+    "18000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_crossover_slope": {
+   "label": "Band 3 Crossover Slope",
+   "value": "24 dB/oct",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_4_feedback_amount": {
+   "label": "Band 4 Feedback Amount",
+   "value": "0.000 %",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_feedback_frequency": {
+   "label": "Band 4 Feedback Frequency",
+   "value": "250.00 Hz",
+   "raw": 0.6989700794219971,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_dynamics": {
+   "label": "Band 4 Dynamics",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_style": {
+   "label": "Band 4 Style",
+   "value": "Clean Tube",
+   "raw": 0.03703703731298447,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 28
+  },
+  "band_4_drive": {
+   "label": "Band 4 Drive",
+   "value": "0.00%",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_drive_pan": {
+   "label": "Band 4 Drive Pan",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_bass": {
+   "label": "Band 4 Bass",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_mid": {
+   "label": "Band 4 Mid",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_treble": {
+   "label": "Band 4 Treble",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_presence": {
+   "label": "Band 4 Presence",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_mix": {
+   "label": "Band 4 Mix",
+   "value": "100%",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_level": {
+   "label": "Band 4 Level",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_pan": {
+   "label": "Band 4 Pan",
+   "value": "Left: 0 dB / Right: 0 dB",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_enabled": {
+   "label": "Band 4 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_4_state": {
+   "label": "Band 4 State",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "band_4_crossover_frequency": {
+   "label": "Band 4 Crossover Frequency",
+   "value": "40.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "40.0",
+    "18000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_crossover_slope": {
+   "label": "Band 4 Crossover Slope",
+   "value": "24 dB/oct",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_5_feedback_amount": {
+   "label": "Band 5 Feedback Amount",
+   "value": "0.000 %",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_feedback_frequency": {
+   "label": "Band 5 Feedback Frequency",
+   "value": "250.00 Hz",
+   "raw": 0.6989700794219971,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_dynamics": {
+   "label": "Band 5 Dynamics",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_style": {
+   "label": "Band 5 Style",
+   "value": "Clean Tube",
+   "raw": 0.03703703731298447,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 28
+  },
+  "band_5_drive": {
+   "label": "Band 5 Drive",
+   "value": "0.00%",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_drive_pan": {
+   "label": "Band 5 Drive Pan",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_bass": {
+   "label": "Band 5 Bass",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_mid": {
+   "label": "Band 5 Mid",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_treble": {
+   "label": "Band 5 Treble",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_presence": {
+   "label": "Band 5 Presence",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_mix": {
+   "label": "Band 5 Mix",
+   "value": "100%",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_level": {
+   "label": "Band 5 Level",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_pan": {
+   "label": "Band 5 Pan",
+   "value": "Left: 0 dB / Right: 0 dB",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_enabled": {
+   "label": "Band 5 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_5_state": {
+   "label": "Band 5 State",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "band_5_crossover_frequency": {
+   "label": "Band 5 Crossover Frequency",
+   "value": "40.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "40.0",
+    "18000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_crossover_slope": {
+   "label": "Band 5 Crossover Slope",
+   "value": "24 dB/oct",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_6_feedback_amount": {
+   "label": "Band 6 Feedback Amount",
+   "value": "0.000 %",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_feedback_frequency": {
+   "label": "Band 6 Feedback Frequency",
+   "value": "250.00 Hz",
+   "raw": 0.6989700794219971,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_dynamics": {
+   "label": "Band 6 Dynamics",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_style": {
+   "label": "Band 6 Style",
+   "value": "Clean Tube",
+   "raw": 0.03703703731298447,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 28
+  },
+  "band_6_drive": {
+   "label": "Band 6 Drive",
+   "value": "0.00%",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_drive_pan": {
+   "label": "Band 6 Drive Pan",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_bass": {
+   "label": "Band 6 Bass",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_mid": {
+   "label": "Band 6 Mid",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_treble": {
+   "label": "Band 6 Treble",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_presence": {
+   "label": "Band 6 Presence",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "24.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_mix": {
+   "label": "Band 6 Mix",
+   "value": "100%",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_level": {
+   "label": "Band 6 Level",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_pan": {
+   "label": "Band 6 Pan",
+   "value": "Left: 0 dB / Right: 0 dB",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_enabled": {
+   "label": "Band 6 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_6_state": {
+   "label": "Band 6 State",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "band_6_crossover_frequency": {
+   "label": "Band 6 Crossover Frequency",
+   "value": "40.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "40.0",
+    "18000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_crossover_slope": {
+   "label": "Band 6 Crossover Slope",
+   "value": "24 dB/oct",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "num_active_xy_controllers": {
+   "label": "Num Active XY Controllers",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "6.0",
+    "1.0"
+   ],
+   "n_valid": 7
+  },
+  "xy_controller_1_hor": {
+   "label": "XY Controller 1 Hor",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_1_ver": {
+   "label": "XY Controller 1 Ver",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_1_mode": {
+   "label": "XY Controller 1 Mode",
+   "value": "XY",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_1_range": {
+   "label": "XY Controller 1 Range",
+   "value": "Centered (-1 ... 1)",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_2_hor": {
+   "label": "XY Controller 2 Hor",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_2_ver": {
+   "label": "XY Controller 2 Ver",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_2_mode": {
+   "label": "XY Controller 2 Mode",
+   "value": "XY",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_2_range": {
+   "label": "XY Controller 2 Range",
+   "value": "Centered (-1 ... 1)",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_3_hor": {
+   "label": "XY Controller 3 Hor",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_3_ver": {
+   "label": "XY Controller 3 Ver",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_3_mode": {
+   "label": "XY Controller 3 Mode",
+   "value": "XY",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_3_range": {
+   "label": "XY Controller 3 Range",
+   "value": "Centered (-1 ... 1)",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_4_hor": {
+   "label": "XY Controller 4 Hor",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_4_ver": {
+   "label": "XY Controller 4 Ver",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_4_mode": {
+   "label": "XY Controller 4 Mode",
+   "value": "XY",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_4_range": {
+   "label": "XY Controller 4 Range",
+   "value": "Centered (-1 ... 1)",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_5_hor": {
+   "label": "XY Controller 5 Hor",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_5_ver": {
+   "label": "XY Controller 5 Ver",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_5_mode": {
+   "label": "XY Controller 5 Mode",
+   "value": "XY",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_5_range": {
+   "label": "XY Controller 5 Range",
+   "value": "Centered (-1 ... 1)",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_6_hor": {
+   "label": "XY Controller 6 Hor",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_6_ver": {
+   "label": "XY Controller 6 Ver",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xy_controller_6_mode": {
+   "label": "XY Controller 6 Mode",
+   "value": "XY",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xy_controller_6_range": {
+   "label": "XY Controller 6 Range",
+   "value": "Centered (-1 ... 1)",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "num_active_xlfos": {
+   "label": "Num Active XLFOs",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "6.0",
+    "1.0"
+   ],
+   "n_valid": 7
+  },
+  "xlfo_1_frequency": {
+   "label": "XLFO 1 Frequency",
+   "value": "1.000 Hz",
+   "raw": 0.24800392985343933,
+   "units": "Hz",
+   "range": [
+    "0.02",
+    "500.0",
+    "None"
+   ],
+   "n_valid": 981
+  },
+  "xlfo_1_frequency_offset": {
+   "label": "XLFO 1 Frequency Offset",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.5",
+    "2.0",
+    "None"
+   ],
+   "n_valid": 958
+  },
+  "xlfo_1_balance": {
+   "label": "XLFO 1 Balance",
+   "value": "0.500",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_phase_offset": {
+   "label": "XLFO 1 Phase Offset",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_glide": {
+   "label": "XLFO 1 Glide",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_sync_mode": {
+   "label": "XLFO 1 Sync Mode",
+   "value": "Free",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 12
+  },
+  "xlfo_1_midi_trigger": {
+   "label": "XLFO 1 MIDI Trigger",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "xlfo_1_snap": {
+   "label": "XLFO 1 Snap",
+   "value": "No Snap",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "num_active_xlfo_1_steps": {
+   "label": "Num Active XLFO 1 Steps",
+   "value": "2",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "1.0",
+    "16.0",
+    "1.0"
+   ],
+   "n_valid": 16
+  },
+  "xlfo_1_step_1_value": {
+   "label": "XLFO 1 Step 1 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_1_glide": {
+   "label": "XLFO 1 Step 1 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_1_glide_function": {
+   "label": "XLFO 1 Step 1 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_1_random": {
+   "label": "XLFO 1 Step 1 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_2_value": {
+   "label": "XLFO 1 Step 2 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_2_glide": {
+   "label": "XLFO 1 Step 2 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_2_glide_function": {
+   "label": "XLFO 1 Step 2 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_2_random": {
+   "label": "XLFO 1 Step 2 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_3_value": {
+   "label": "XLFO 1 Step 3 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_3_glide": {
+   "label": "XLFO 1 Step 3 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_3_glide_function": {
+   "label": "XLFO 1 Step 3 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_3_random": {
+   "label": "XLFO 1 Step 3 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_4_value": {
+   "label": "XLFO 1 Step 4 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_4_glide": {
+   "label": "XLFO 1 Step 4 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_4_glide_function": {
+   "label": "XLFO 1 Step 4 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_4_random": {
+   "label": "XLFO 1 Step 4 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_5_value": {
+   "label": "XLFO 1 Step 5 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_5_glide": {
+   "label": "XLFO 1 Step 5 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_5_glide_function": {
+   "label": "XLFO 1 Step 5 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_5_random": {
+   "label": "XLFO 1 Step 5 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_6_value": {
+   "label": "XLFO 1 Step 6 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_6_glide": {
+   "label": "XLFO 1 Step 6 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_6_glide_function": {
+   "label": "XLFO 1 Step 6 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_6_random": {
+   "label": "XLFO 1 Step 6 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_7_value": {
+   "label": "XLFO 1 Step 7 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_7_glide": {
+   "label": "XLFO 1 Step 7 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_7_glide_function": {
+   "label": "XLFO 1 Step 7 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_7_random": {
+   "label": "XLFO 1 Step 7 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_8_value": {
+   "label": "XLFO 1 Step 8 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_8_glide": {
+   "label": "XLFO 1 Step 8 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_8_glide_function": {
+   "label": "XLFO 1 Step 8 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_8_random": {
+   "label": "XLFO 1 Step 8 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_9_value": {
+   "label": "XLFO 1 Step 9 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_9_glide": {
+   "label": "XLFO 1 Step 9 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_9_glide_function": {
+   "label": "XLFO 1 Step 9 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_9_random": {
+   "label": "XLFO 1 Step 9 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_10_value": {
+   "label": "XLFO 1 Step 10 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_10_glide": {
+   "label": "XLFO 1 Step 10 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_10_glide_function": {
+   "label": "XLFO 1 Step 10 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_10_random": {
+   "label": "XLFO 1 Step 10 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_11_value": {
+   "label": "XLFO 1 Step 11 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_11_glide": {
+   "label": "XLFO 1 Step 11 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_11_glide_function": {
+   "label": "XLFO 1 Step 11 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_11_random": {
+   "label": "XLFO 1 Step 11 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_12_value": {
+   "label": "XLFO 1 Step 12 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_12_glide": {
+   "label": "XLFO 1 Step 12 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_12_glide_function": {
+   "label": "XLFO 1 Step 12 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_12_random": {
+   "label": "XLFO 1 Step 12 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_13_value": {
+   "label": "XLFO 1 Step 13 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_13_glide": {
+   "label": "XLFO 1 Step 13 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_13_glide_function": {
+   "label": "XLFO 1 Step 13 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_13_random": {
+   "label": "XLFO 1 Step 13 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_14_value": {
+   "label": "XLFO 1 Step 14 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_14_glide": {
+   "label": "XLFO 1 Step 14 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_14_glide_function": {
+   "label": "XLFO 1 Step 14 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_14_random": {
+   "label": "XLFO 1 Step 14 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_15_value": {
+   "label": "XLFO 1 Step 15 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_15_glide": {
+   "label": "XLFO 1 Step 15 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_15_glide_function": {
+   "label": "XLFO 1 Step 15 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_15_random": {
+   "label": "XLFO 1 Step 15 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_1_step_16_value": {
+   "label": "XLFO 1 Step 16 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_16_glide": {
+   "label": "XLFO 1 Step 16 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_1_step_16_glide_function": {
+   "label": "XLFO 1 Step 16 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_1_step_16_random": {
+   "label": "XLFO 1 Step 16 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_frequency": {
+   "label": "XLFO 2 Frequency",
+   "value": "1.000 Hz",
+   "raw": 0.24800392985343933,
+   "units": "Hz",
+   "range": [
+    "0.02",
+    "500.0",
+    "None"
+   ],
+   "n_valid": 981
+  },
+  "xlfo_2_frequency_offset": {
+   "label": "XLFO 2 Frequency Offset",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.5",
+    "2.0",
+    "None"
+   ],
+   "n_valid": 958
+  },
+  "xlfo_2_balance": {
+   "label": "XLFO 2 Balance",
+   "value": "0.500",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_phase_offset": {
+   "label": "XLFO 2 Phase Offset",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_glide": {
+   "label": "XLFO 2 Glide",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_sync_mode": {
+   "label": "XLFO 2 Sync Mode",
+   "value": "Free",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 12
+  },
+  "xlfo_2_midi_trigger": {
+   "label": "XLFO 2 MIDI Trigger",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "xlfo_2_snap": {
+   "label": "XLFO 2 Snap",
+   "value": "No Snap",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "num_active_xlfo_2_steps": {
+   "label": "Num Active XLFO 2 Steps",
+   "value": "2",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "1.0",
+    "16.0",
+    "1.0"
+   ],
+   "n_valid": 16
+  },
+  "xlfo_2_step_1_value": {
+   "label": "XLFO 2 Step 1 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_1_glide": {
+   "label": "XLFO 2 Step 1 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_1_glide_function": {
+   "label": "XLFO 2 Step 1 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_1_random": {
+   "label": "XLFO 2 Step 1 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_2_value": {
+   "label": "XLFO 2 Step 2 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_2_glide": {
+   "label": "XLFO 2 Step 2 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_2_glide_function": {
+   "label": "XLFO 2 Step 2 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_2_random": {
+   "label": "XLFO 2 Step 2 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_3_value": {
+   "label": "XLFO 2 Step 3 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_3_glide": {
+   "label": "XLFO 2 Step 3 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_3_glide_function": {
+   "label": "XLFO 2 Step 3 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_3_random": {
+   "label": "XLFO 2 Step 3 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_4_value": {
+   "label": "XLFO 2 Step 4 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_4_glide": {
+   "label": "XLFO 2 Step 4 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_4_glide_function": {
+   "label": "XLFO 2 Step 4 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_4_random": {
+   "label": "XLFO 2 Step 4 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_5_value": {
+   "label": "XLFO 2 Step 5 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_5_glide": {
+   "label": "XLFO 2 Step 5 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_5_glide_function": {
+   "label": "XLFO 2 Step 5 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_5_random": {
+   "label": "XLFO 2 Step 5 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_6_value": {
+   "label": "XLFO 2 Step 6 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_6_glide": {
+   "label": "XLFO 2 Step 6 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_6_glide_function": {
+   "label": "XLFO 2 Step 6 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_6_random": {
+   "label": "XLFO 2 Step 6 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_7_value": {
+   "label": "XLFO 2 Step 7 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_7_glide": {
+   "label": "XLFO 2 Step 7 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_7_glide_function": {
+   "label": "XLFO 2 Step 7 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_7_random": {
+   "label": "XLFO 2 Step 7 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_8_value": {
+   "label": "XLFO 2 Step 8 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_8_glide": {
+   "label": "XLFO 2 Step 8 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_8_glide_function": {
+   "label": "XLFO 2 Step 8 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_8_random": {
+   "label": "XLFO 2 Step 8 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_9_value": {
+   "label": "XLFO 2 Step 9 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_9_glide": {
+   "label": "XLFO 2 Step 9 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_9_glide_function": {
+   "label": "XLFO 2 Step 9 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_9_random": {
+   "label": "XLFO 2 Step 9 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_10_value": {
+   "label": "XLFO 2 Step 10 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_10_glide": {
+   "label": "XLFO 2 Step 10 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_10_glide_function": {
+   "label": "XLFO 2 Step 10 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_10_random": {
+   "label": "XLFO 2 Step 10 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_11_value": {
+   "label": "XLFO 2 Step 11 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_11_glide": {
+   "label": "XLFO 2 Step 11 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_11_glide_function": {
+   "label": "XLFO 2 Step 11 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_11_random": {
+   "label": "XLFO 2 Step 11 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_12_value": {
+   "label": "XLFO 2 Step 12 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_12_glide": {
+   "label": "XLFO 2 Step 12 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_12_glide_function": {
+   "label": "XLFO 2 Step 12 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_12_random": {
+   "label": "XLFO 2 Step 12 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_13_value": {
+   "label": "XLFO 2 Step 13 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_13_glide": {
+   "label": "XLFO 2 Step 13 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_13_glide_function": {
+   "label": "XLFO 2 Step 13 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_13_random": {
+   "label": "XLFO 2 Step 13 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_14_value": {
+   "label": "XLFO 2 Step 14 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_14_glide": {
+   "label": "XLFO 2 Step 14 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_14_glide_function": {
+   "label": "XLFO 2 Step 14 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_14_random": {
+   "label": "XLFO 2 Step 14 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_15_value": {
+   "label": "XLFO 2 Step 15 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_15_glide": {
+   "label": "XLFO 2 Step 15 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_15_glide_function": {
+   "label": "XLFO 2 Step 15 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_15_random": {
+   "label": "XLFO 2 Step 15 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_2_step_16_value": {
+   "label": "XLFO 2 Step 16 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_16_glide": {
+   "label": "XLFO 2 Step 16 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_2_step_16_glide_function": {
+   "label": "XLFO 2 Step 16 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_2_step_16_random": {
+   "label": "XLFO 2 Step 16 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_frequency": {
+   "label": "XLFO 3 Frequency",
+   "value": "1.000 Hz",
+   "raw": 0.24800392985343933,
+   "units": "Hz",
+   "range": [
+    "0.02",
+    "500.0",
+    "None"
+   ],
+   "n_valid": 981
+  },
+  "xlfo_3_frequency_offset": {
+   "label": "XLFO 3 Frequency Offset",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.5",
+    "2.0",
+    "None"
+   ],
+   "n_valid": 958
+  },
+  "xlfo_3_balance": {
+   "label": "XLFO 3 Balance",
+   "value": "0.500",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_phase_offset": {
+   "label": "XLFO 3 Phase Offset",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_glide": {
+   "label": "XLFO 3 Glide",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_sync_mode": {
+   "label": "XLFO 3 Sync Mode",
+   "value": "Free",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 12
+  },
+  "xlfo_3_midi_trigger": {
+   "label": "XLFO 3 MIDI Trigger",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "xlfo_3_snap": {
+   "label": "XLFO 3 Snap",
+   "value": "No Snap",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "num_active_xlfo_3_steps": {
+   "label": "Num Active XLFO 3 Steps",
+   "value": "2",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "1.0",
+    "16.0",
+    "1.0"
+   ],
+   "n_valid": 16
+  },
+  "xlfo_3_step_1_value": {
+   "label": "XLFO 3 Step 1 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_1_glide": {
+   "label": "XLFO 3 Step 1 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_1_glide_function": {
+   "label": "XLFO 3 Step 1 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_1_random": {
+   "label": "XLFO 3 Step 1 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_2_value": {
+   "label": "XLFO 3 Step 2 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_2_glide": {
+   "label": "XLFO 3 Step 2 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_2_glide_function": {
+   "label": "XLFO 3 Step 2 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_2_random": {
+   "label": "XLFO 3 Step 2 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_3_value": {
+   "label": "XLFO 3 Step 3 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_3_glide": {
+   "label": "XLFO 3 Step 3 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_3_glide_function": {
+   "label": "XLFO 3 Step 3 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_3_random": {
+   "label": "XLFO 3 Step 3 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_4_value": {
+   "label": "XLFO 3 Step 4 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_4_glide": {
+   "label": "XLFO 3 Step 4 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_4_glide_function": {
+   "label": "XLFO 3 Step 4 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_4_random": {
+   "label": "XLFO 3 Step 4 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_5_value": {
+   "label": "XLFO 3 Step 5 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_5_glide": {
+   "label": "XLFO 3 Step 5 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_5_glide_function": {
+   "label": "XLFO 3 Step 5 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_5_random": {
+   "label": "XLFO 3 Step 5 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_6_value": {
+   "label": "XLFO 3 Step 6 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_6_glide": {
+   "label": "XLFO 3 Step 6 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_6_glide_function": {
+   "label": "XLFO 3 Step 6 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_6_random": {
+   "label": "XLFO 3 Step 6 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_7_value": {
+   "label": "XLFO 3 Step 7 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_7_glide": {
+   "label": "XLFO 3 Step 7 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_7_glide_function": {
+   "label": "XLFO 3 Step 7 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_7_random": {
+   "label": "XLFO 3 Step 7 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_8_value": {
+   "label": "XLFO 3 Step 8 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_8_glide": {
+   "label": "XLFO 3 Step 8 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_8_glide_function": {
+   "label": "XLFO 3 Step 8 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_8_random": {
+   "label": "XLFO 3 Step 8 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_9_value": {
+   "label": "XLFO 3 Step 9 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_9_glide": {
+   "label": "XLFO 3 Step 9 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_9_glide_function": {
+   "label": "XLFO 3 Step 9 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_9_random": {
+   "label": "XLFO 3 Step 9 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_10_value": {
+   "label": "XLFO 3 Step 10 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_10_glide": {
+   "label": "XLFO 3 Step 10 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_10_glide_function": {
+   "label": "XLFO 3 Step 10 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_10_random": {
+   "label": "XLFO 3 Step 10 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_11_value": {
+   "label": "XLFO 3 Step 11 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_11_glide": {
+   "label": "XLFO 3 Step 11 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_11_glide_function": {
+   "label": "XLFO 3 Step 11 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_11_random": {
+   "label": "XLFO 3 Step 11 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_12_value": {
+   "label": "XLFO 3 Step 12 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_12_glide": {
+   "label": "XLFO 3 Step 12 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_12_glide_function": {
+   "label": "XLFO 3 Step 12 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_12_random": {
+   "label": "XLFO 3 Step 12 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_13_value": {
+   "label": "XLFO 3 Step 13 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_13_glide": {
+   "label": "XLFO 3 Step 13 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_13_glide_function": {
+   "label": "XLFO 3 Step 13 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_13_random": {
+   "label": "XLFO 3 Step 13 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_14_value": {
+   "label": "XLFO 3 Step 14 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_14_glide": {
+   "label": "XLFO 3 Step 14 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_14_glide_function": {
+   "label": "XLFO 3 Step 14 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_14_random": {
+   "label": "XLFO 3 Step 14 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_15_value": {
+   "label": "XLFO 3 Step 15 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_15_glide": {
+   "label": "XLFO 3 Step 15 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_15_glide_function": {
+   "label": "XLFO 3 Step 15 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_15_random": {
+   "label": "XLFO 3 Step 15 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_3_step_16_value": {
+   "label": "XLFO 3 Step 16 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_16_glide": {
+   "label": "XLFO 3 Step 16 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_3_step_16_glide_function": {
+   "label": "XLFO 3 Step 16 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_3_step_16_random": {
+   "label": "XLFO 3 Step 16 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_frequency": {
+   "label": "XLFO 4 Frequency",
+   "value": "1.000 Hz",
+   "raw": 0.24800392985343933,
+   "units": "Hz",
+   "range": [
+    "0.02",
+    "500.0",
+    "None"
+   ],
+   "n_valid": 981
+  },
+  "xlfo_4_frequency_offset": {
+   "label": "XLFO 4 Frequency Offset",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.5",
+    "2.0",
+    "None"
+   ],
+   "n_valid": 958
+  },
+  "xlfo_4_balance": {
+   "label": "XLFO 4 Balance",
+   "value": "0.500",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_phase_offset": {
+   "label": "XLFO 4 Phase Offset",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_glide": {
+   "label": "XLFO 4 Glide",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_sync_mode": {
+   "label": "XLFO 4 Sync Mode",
+   "value": "Free",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 12
+  },
+  "xlfo_4_midi_trigger": {
+   "label": "XLFO 4 MIDI Trigger",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "xlfo_4_snap": {
+   "label": "XLFO 4 Snap",
+   "value": "No Snap",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "num_active_xlfo_4_steps": {
+   "label": "Num Active XLFO 4 Steps",
+   "value": "2",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "1.0",
+    "16.0",
+    "1.0"
+   ],
+   "n_valid": 16
+  },
+  "xlfo_4_step_1_value": {
+   "label": "XLFO 4 Step 1 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_1_glide": {
+   "label": "XLFO 4 Step 1 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_1_glide_function": {
+   "label": "XLFO 4 Step 1 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_1_random": {
+   "label": "XLFO 4 Step 1 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_2_value": {
+   "label": "XLFO 4 Step 2 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_2_glide": {
+   "label": "XLFO 4 Step 2 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_2_glide_function": {
+   "label": "XLFO 4 Step 2 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_2_random": {
+   "label": "XLFO 4 Step 2 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_3_value": {
+   "label": "XLFO 4 Step 3 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_3_glide": {
+   "label": "XLFO 4 Step 3 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_3_glide_function": {
+   "label": "XLFO 4 Step 3 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_3_random": {
+   "label": "XLFO 4 Step 3 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_4_value": {
+   "label": "XLFO 4 Step 4 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_4_glide": {
+   "label": "XLFO 4 Step 4 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_4_glide_function": {
+   "label": "XLFO 4 Step 4 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_4_random": {
+   "label": "XLFO 4 Step 4 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_5_value": {
+   "label": "XLFO 4 Step 5 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_5_glide": {
+   "label": "XLFO 4 Step 5 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_5_glide_function": {
+   "label": "XLFO 4 Step 5 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_5_random": {
+   "label": "XLFO 4 Step 5 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_6_value": {
+   "label": "XLFO 4 Step 6 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_6_glide": {
+   "label": "XLFO 4 Step 6 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_6_glide_function": {
+   "label": "XLFO 4 Step 6 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_6_random": {
+   "label": "XLFO 4 Step 6 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_7_value": {
+   "label": "XLFO 4 Step 7 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_7_glide": {
+   "label": "XLFO 4 Step 7 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_7_glide_function": {
+   "label": "XLFO 4 Step 7 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_7_random": {
+   "label": "XLFO 4 Step 7 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_8_value": {
+   "label": "XLFO 4 Step 8 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_8_glide": {
+   "label": "XLFO 4 Step 8 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_8_glide_function": {
+   "label": "XLFO 4 Step 8 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_8_random": {
+   "label": "XLFO 4 Step 8 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_9_value": {
+   "label": "XLFO 4 Step 9 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_9_glide": {
+   "label": "XLFO 4 Step 9 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_9_glide_function": {
+   "label": "XLFO 4 Step 9 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_9_random": {
+   "label": "XLFO 4 Step 9 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_10_value": {
+   "label": "XLFO 4 Step 10 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_10_glide": {
+   "label": "XLFO 4 Step 10 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_10_glide_function": {
+   "label": "XLFO 4 Step 10 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_10_random": {
+   "label": "XLFO 4 Step 10 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_11_value": {
+   "label": "XLFO 4 Step 11 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_11_glide": {
+   "label": "XLFO 4 Step 11 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_11_glide_function": {
+   "label": "XLFO 4 Step 11 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_11_random": {
+   "label": "XLFO 4 Step 11 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_12_value": {
+   "label": "XLFO 4 Step 12 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_12_glide": {
+   "label": "XLFO 4 Step 12 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_12_glide_function": {
+   "label": "XLFO 4 Step 12 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_12_random": {
+   "label": "XLFO 4 Step 12 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_13_value": {
+   "label": "XLFO 4 Step 13 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_13_glide": {
+   "label": "XLFO 4 Step 13 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_13_glide_function": {
+   "label": "XLFO 4 Step 13 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_13_random": {
+   "label": "XLFO 4 Step 13 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_14_value": {
+   "label": "XLFO 4 Step 14 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_14_glide": {
+   "label": "XLFO 4 Step 14 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_14_glide_function": {
+   "label": "XLFO 4 Step 14 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_14_random": {
+   "label": "XLFO 4 Step 14 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_15_value": {
+   "label": "XLFO 4 Step 15 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_15_glide": {
+   "label": "XLFO 4 Step 15 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_15_glide_function": {
+   "label": "XLFO 4 Step 15 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_15_random": {
+   "label": "XLFO 4 Step 15 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_4_step_16_value": {
+   "label": "XLFO 4 Step 16 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_16_glide": {
+   "label": "XLFO 4 Step 16 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_4_step_16_glide_function": {
+   "label": "XLFO 4 Step 16 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_4_step_16_random": {
+   "label": "XLFO 4 Step 16 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_frequency": {
+   "label": "XLFO 5 Frequency",
+   "value": "1.000 Hz",
+   "raw": 0.24800392985343933,
+   "units": "Hz",
+   "range": [
+    "0.02",
+    "500.0",
+    "None"
+   ],
+   "n_valid": 981
+  },
+  "xlfo_5_frequency_offset": {
+   "label": "XLFO 5 Frequency Offset",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.5",
+    "2.0",
+    "None"
+   ],
+   "n_valid": 958
+  },
+  "xlfo_5_balance": {
+   "label": "XLFO 5 Balance",
+   "value": "0.500",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_phase_offset": {
+   "label": "XLFO 5 Phase Offset",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_glide": {
+   "label": "XLFO 5 Glide",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_sync_mode": {
+   "label": "XLFO 5 Sync Mode",
+   "value": "Free",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 12
+  },
+  "xlfo_5_midi_trigger": {
+   "label": "XLFO 5 MIDI Trigger",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "xlfo_5_snap": {
+   "label": "XLFO 5 Snap",
+   "value": "No Snap",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "num_active_xlfo_5_steps": {
+   "label": "Num Active XLFO 5 Steps",
+   "value": "2",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "1.0",
+    "16.0",
+    "1.0"
+   ],
+   "n_valid": 16
+  },
+  "xlfo_5_step_1_value": {
+   "label": "XLFO 5 Step 1 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_1_glide": {
+   "label": "XLFO 5 Step 1 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_1_glide_function": {
+   "label": "XLFO 5 Step 1 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_1_random": {
+   "label": "XLFO 5 Step 1 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_2_value": {
+   "label": "XLFO 5 Step 2 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_2_glide": {
+   "label": "XLFO 5 Step 2 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_2_glide_function": {
+   "label": "XLFO 5 Step 2 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_2_random": {
+   "label": "XLFO 5 Step 2 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_3_value": {
+   "label": "XLFO 5 Step 3 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_3_glide": {
+   "label": "XLFO 5 Step 3 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_3_glide_function": {
+   "label": "XLFO 5 Step 3 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_3_random": {
+   "label": "XLFO 5 Step 3 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_4_value": {
+   "label": "XLFO 5 Step 4 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_4_glide": {
+   "label": "XLFO 5 Step 4 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_4_glide_function": {
+   "label": "XLFO 5 Step 4 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_4_random": {
+   "label": "XLFO 5 Step 4 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_5_value": {
+   "label": "XLFO 5 Step 5 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_5_glide": {
+   "label": "XLFO 5 Step 5 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_5_glide_function": {
+   "label": "XLFO 5 Step 5 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_5_random": {
+   "label": "XLFO 5 Step 5 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_6_value": {
+   "label": "XLFO 5 Step 6 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_6_glide": {
+   "label": "XLFO 5 Step 6 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_6_glide_function": {
+   "label": "XLFO 5 Step 6 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_6_random": {
+   "label": "XLFO 5 Step 6 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_7_value": {
+   "label": "XLFO 5 Step 7 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_7_glide": {
+   "label": "XLFO 5 Step 7 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_7_glide_function": {
+   "label": "XLFO 5 Step 7 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_7_random": {
+   "label": "XLFO 5 Step 7 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_8_value": {
+   "label": "XLFO 5 Step 8 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_8_glide": {
+   "label": "XLFO 5 Step 8 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_8_glide_function": {
+   "label": "XLFO 5 Step 8 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_8_random": {
+   "label": "XLFO 5 Step 8 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_9_value": {
+   "label": "XLFO 5 Step 9 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_9_glide": {
+   "label": "XLFO 5 Step 9 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_9_glide_function": {
+   "label": "XLFO 5 Step 9 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_9_random": {
+   "label": "XLFO 5 Step 9 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_10_value": {
+   "label": "XLFO 5 Step 10 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_10_glide": {
+   "label": "XLFO 5 Step 10 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_10_glide_function": {
+   "label": "XLFO 5 Step 10 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_10_random": {
+   "label": "XLFO 5 Step 10 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_11_value": {
+   "label": "XLFO 5 Step 11 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_11_glide": {
+   "label": "XLFO 5 Step 11 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_11_glide_function": {
+   "label": "XLFO 5 Step 11 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_11_random": {
+   "label": "XLFO 5 Step 11 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_12_value": {
+   "label": "XLFO 5 Step 12 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_12_glide": {
+   "label": "XLFO 5 Step 12 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_12_glide_function": {
+   "label": "XLFO 5 Step 12 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_12_random": {
+   "label": "XLFO 5 Step 12 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_13_value": {
+   "label": "XLFO 5 Step 13 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_13_glide": {
+   "label": "XLFO 5 Step 13 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_13_glide_function": {
+   "label": "XLFO 5 Step 13 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_13_random": {
+   "label": "XLFO 5 Step 13 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_14_value": {
+   "label": "XLFO 5 Step 14 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_14_glide": {
+   "label": "XLFO 5 Step 14 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_14_glide_function": {
+   "label": "XLFO 5 Step 14 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_14_random": {
+   "label": "XLFO 5 Step 14 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_15_value": {
+   "label": "XLFO 5 Step 15 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_15_glide": {
+   "label": "XLFO 5 Step 15 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_15_glide_function": {
+   "label": "XLFO 5 Step 15 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_15_random": {
+   "label": "XLFO 5 Step 15 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_5_step_16_value": {
+   "label": "XLFO 5 Step 16 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_16_glide": {
+   "label": "XLFO 5 Step 16 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_5_step_16_glide_function": {
+   "label": "XLFO 5 Step 16 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_5_step_16_random": {
+   "label": "XLFO 5 Step 16 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_frequency": {
+   "label": "XLFO 6 Frequency",
+   "value": "1.000 Hz",
+   "raw": 0.24800392985343933,
+   "units": "Hz",
+   "range": [
+    "0.02",
+    "500.0",
+    "None"
+   ],
+   "n_valid": 981
+  },
+  "xlfo_6_frequency_offset": {
+   "label": "XLFO 6 Frequency Offset",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.5",
+    "2.0",
+    "None"
+   ],
+   "n_valid": 958
+  },
+  "xlfo_6_balance": {
+   "label": "XLFO 6 Balance",
+   "value": "0.500",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_phase_offset": {
+   "label": "XLFO 6 Phase Offset",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_glide": {
+   "label": "XLFO 6 Glide",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_sync_mode": {
+   "label": "XLFO 6 Sync Mode",
+   "value": "Free",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 12
+  },
+  "xlfo_6_midi_trigger": {
+   "label": "XLFO 6 MIDI Trigger",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "xlfo_6_snap": {
+   "label": "XLFO 6 Snap",
+   "value": "No Snap",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "num_active_xlfo_6_steps": {
+   "label": "Num Active XLFO 6 Steps",
+   "value": "2",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "1.0",
+    "16.0",
+    "1.0"
+   ],
+   "n_valid": 16
+  },
+  "xlfo_6_step_1_value": {
+   "label": "XLFO 6 Step 1 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_1_glide": {
+   "label": "XLFO 6 Step 1 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_1_glide_function": {
+   "label": "XLFO 6 Step 1 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_1_random": {
+   "label": "XLFO 6 Step 1 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_2_value": {
+   "label": "XLFO 6 Step 2 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_2_glide": {
+   "label": "XLFO 6 Step 2 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_2_glide_function": {
+   "label": "XLFO 6 Step 2 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_2_random": {
+   "label": "XLFO 6 Step 2 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_3_value": {
+   "label": "XLFO 6 Step 3 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_3_glide": {
+   "label": "XLFO 6 Step 3 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_3_glide_function": {
+   "label": "XLFO 6 Step 3 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_3_random": {
+   "label": "XLFO 6 Step 3 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_4_value": {
+   "label": "XLFO 6 Step 4 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_4_glide": {
+   "label": "XLFO 6 Step 4 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_4_glide_function": {
+   "label": "XLFO 6 Step 4 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_4_random": {
+   "label": "XLFO 6 Step 4 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_5_value": {
+   "label": "XLFO 6 Step 5 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_5_glide": {
+   "label": "XLFO 6 Step 5 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_5_glide_function": {
+   "label": "XLFO 6 Step 5 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_5_random": {
+   "label": "XLFO 6 Step 5 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_6_value": {
+   "label": "XLFO 6 Step 6 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_6_glide": {
+   "label": "XLFO 6 Step 6 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_6_glide_function": {
+   "label": "XLFO 6 Step 6 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_6_random": {
+   "label": "XLFO 6 Step 6 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_7_value": {
+   "label": "XLFO 6 Step 7 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_7_glide": {
+   "label": "XLFO 6 Step 7 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_7_glide_function": {
+   "label": "XLFO 6 Step 7 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_7_random": {
+   "label": "XLFO 6 Step 7 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_8_value": {
+   "label": "XLFO 6 Step 8 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_8_glide": {
+   "label": "XLFO 6 Step 8 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_8_glide_function": {
+   "label": "XLFO 6 Step 8 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_8_random": {
+   "label": "XLFO 6 Step 8 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_9_value": {
+   "label": "XLFO 6 Step 9 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_9_glide": {
+   "label": "XLFO 6 Step 9 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_9_glide_function": {
+   "label": "XLFO 6 Step 9 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_9_random": {
+   "label": "XLFO 6 Step 9 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_10_value": {
+   "label": "XLFO 6 Step 10 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_10_glide": {
+   "label": "XLFO 6 Step 10 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_10_glide_function": {
+   "label": "XLFO 6 Step 10 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_10_random": {
+   "label": "XLFO 6 Step 10 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_11_value": {
+   "label": "XLFO 6 Step 11 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_11_glide": {
+   "label": "XLFO 6 Step 11 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_11_glide_function": {
+   "label": "XLFO 6 Step 11 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_11_random": {
+   "label": "XLFO 6 Step 11 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_12_value": {
+   "label": "XLFO 6 Step 12 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_12_glide": {
+   "label": "XLFO 6 Step 12 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_12_glide_function": {
+   "label": "XLFO 6 Step 12 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_12_random": {
+   "label": "XLFO 6 Step 12 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_13_value": {
+   "label": "XLFO 6 Step 13 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_13_glide": {
+   "label": "XLFO 6 Step 13 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_13_glide_function": {
+   "label": "XLFO 6 Step 13 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_13_random": {
+   "label": "XLFO 6 Step 13 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_14_value": {
+   "label": "XLFO 6 Step 14 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_14_glide": {
+   "label": "XLFO 6 Step 14 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_14_glide_function": {
+   "label": "XLFO 6 Step 14 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_14_random": {
+   "label": "XLFO 6 Step 14 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_15_value": {
+   "label": "XLFO 6 Step 15 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_15_glide": {
+   "label": "XLFO 6 Step 15 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_15_glide_function": {
+   "label": "XLFO 6 Step 15 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_15_random": {
+   "label": "XLFO 6 Step 15 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "xlfo_6_step_16_value": {
+   "label": "XLFO 6 Step 16 Value",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_16_glide": {
+   "label": "XLFO 6 Step 16 Glide",
+   "value": "0.000",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.001"
+   ],
+   "n_valid": 1001
+  },
+  "xlfo_6_step_16_glide_function": {
+   "label": "XLFO 6 Step 16 Glide function",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "xlfo_6_step_16_random": {
+   "label": "XLFO 6 Step 16 Random",
+   "value": "Fixed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "num_active_egs": {
+   "label": "Num Active EGs",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "6.0",
+    "1.0"
+   ],
+   "n_valid": 7
+  },
+  "eg_1_delay": {
+   "label": "EG 1 Delay",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_1_range": {
+   "label": "EG 1 Range",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "eg_1_threshold": {
+   "label": "EG 1 Threshold",
+   "value": "-24.00 dB",
+   "raw": 0.27976304292678833,
+   "units": "dB",
+   "range": [
+    "-90.0",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 983
+  },
+  "eg_1_triggering": {
+   "label": "EG 1 Triggering",
+   "value": "Normal Input",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 9
+  },
+  "eg_1_attack": {
+   "label": "EG 1 Attack",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.002",
+    "999.5",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_1_attack_slope": {
+   "label": "EG 1 Attack Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_1_decay": {
+   "label": "EG 1 Decay",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_1_decay_slope": {
+   "label": "EG 1 Decay Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_1_sustain": {
+   "label": "EG 1 Sustain",
+   "value": "0.00 dB",
+   "raw": 1.0,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 992
+  },
+  "eg_1_hold": {
+   "label": "EG 1 Hold",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "999.4",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_1_release": {
+   "label": "EG 1 Release",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_1_release_slope": {
+   "label": "EG 1 Release Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_2_delay": {
+   "label": "EG 2 Delay",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_2_range": {
+   "label": "EG 2 Range",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "eg_2_threshold": {
+   "label": "EG 2 Threshold",
+   "value": "-24.00 dB",
+   "raw": 0.27976304292678833,
+   "units": "dB",
+   "range": [
+    "-90.0",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 983
+  },
+  "eg_2_triggering": {
+   "label": "EG 2 Triggering",
+   "value": "Normal Input",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 9
+  },
+  "eg_2_attack": {
+   "label": "EG 2 Attack",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.002",
+    "999.5",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_2_attack_slope": {
+   "label": "EG 2 Attack Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_2_decay": {
+   "label": "EG 2 Decay",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_2_decay_slope": {
+   "label": "EG 2 Decay Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_2_sustain": {
+   "label": "EG 2 Sustain",
+   "value": "0.00 dB",
+   "raw": 1.0,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 992
+  },
+  "eg_2_hold": {
+   "label": "EG 2 Hold",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "999.4",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_2_release": {
+   "label": "EG 2 Release",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_2_release_slope": {
+   "label": "EG 2 Release Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_3_delay": {
+   "label": "EG 3 Delay",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_3_range": {
+   "label": "EG 3 Range",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "eg_3_threshold": {
+   "label": "EG 3 Threshold",
+   "value": "-24.00 dB",
+   "raw": 0.27976304292678833,
+   "units": "dB",
+   "range": [
+    "-90.0",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 983
+  },
+  "eg_3_triggering": {
+   "label": "EG 3 Triggering",
+   "value": "Normal Input",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 9
+  },
+  "eg_3_attack": {
+   "label": "EG 3 Attack",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.002",
+    "999.5",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_3_attack_slope": {
+   "label": "EG 3 Attack Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_3_decay": {
+   "label": "EG 3 Decay",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_3_decay_slope": {
+   "label": "EG 3 Decay Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_3_sustain": {
+   "label": "EG 3 Sustain",
+   "value": "0.00 dB",
+   "raw": 1.0,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 992
+  },
+  "eg_3_hold": {
+   "label": "EG 3 Hold",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "999.4",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_3_release": {
+   "label": "EG 3 Release",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_3_release_slope": {
+   "label": "EG 3 Release Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_4_delay": {
+   "label": "EG 4 Delay",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_4_range": {
+   "label": "EG 4 Range",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "eg_4_threshold": {
+   "label": "EG 4 Threshold",
+   "value": "-24.00 dB",
+   "raw": 0.27976304292678833,
+   "units": "dB",
+   "range": [
+    "-90.0",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 983
+  },
+  "eg_4_triggering": {
+   "label": "EG 4 Triggering",
+   "value": "Normal Input",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 9
+  },
+  "eg_4_attack": {
+   "label": "EG 4 Attack",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.002",
+    "999.5",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_4_attack_slope": {
+   "label": "EG 4 Attack Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_4_decay": {
+   "label": "EG 4 Decay",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_4_decay_slope": {
+   "label": "EG 4 Decay Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_4_sustain": {
+   "label": "EG 4 Sustain",
+   "value": "0.00 dB",
+   "raw": 1.0,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 992
+  },
+  "eg_4_hold": {
+   "label": "EG 4 Hold",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "999.4",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_4_release": {
+   "label": "EG 4 Release",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_4_release_slope": {
+   "label": "EG 4 Release Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_5_delay": {
+   "label": "EG 5 Delay",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_5_range": {
+   "label": "EG 5 Range",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "eg_5_threshold": {
+   "label": "EG 5 Threshold",
+   "value": "-24.00 dB",
+   "raw": 0.27976304292678833,
+   "units": "dB",
+   "range": [
+    "-90.0",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 983
+  },
+  "eg_5_triggering": {
+   "label": "EG 5 Triggering",
+   "value": "Normal Input",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 9
+  },
+  "eg_5_attack": {
+   "label": "EG 5 Attack",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.002",
+    "999.5",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_5_attack_slope": {
+   "label": "EG 5 Attack Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_5_decay": {
+   "label": "EG 5 Decay",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_5_decay_slope": {
+   "label": "EG 5 Decay Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_5_sustain": {
+   "label": "EG 5 Sustain",
+   "value": "0.00 dB",
+   "raw": 1.0,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 992
+  },
+  "eg_5_hold": {
+   "label": "EG 5 Hold",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "999.4",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_5_release": {
+   "label": "EG 5 Release",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_5_release_slope": {
+   "label": "EG 5 Release Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_6_delay": {
+   "label": "EG 6 Delay",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_6_range": {
+   "label": "EG 6 Range",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "eg_6_threshold": {
+   "label": "EG 6 Threshold",
+   "value": "-24.00 dB",
+   "raw": 0.27976304292678833,
+   "units": "dB",
+   "range": [
+    "-90.0",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 983
+  },
+  "eg_6_triggering": {
+   "label": "EG 6 Triggering",
+   "value": "Normal Input",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 9
+  },
+  "eg_6_attack": {
+   "label": "EG 6 Attack",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.002",
+    "999.5",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_6_attack_slope": {
+   "label": "EG 6 Attack Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_6_decay": {
+   "label": "EG 6 Decay",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_6_decay_slope": {
+   "label": "EG 6 Decay Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "eg_6_sustain": {
+   "label": "EG 6 Sustain",
+   "value": "0.00 dB",
+   "raw": 1.0,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 992
+  },
+  "eg_6_hold": {
+   "label": "EG 6 Hold",
+   "value": "0.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "999.4",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_6_release": {
+   "label": "EG 6 Release",
+   "value": "1.451 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "eg_6_release_slope": {
+   "label": "EG 6 Release Slope",
+   "value": "0.500",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "num_active_efs": {
+   "label": "Num Active EFs",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "4.0",
+    "1.0"
+   ],
+   "n_valid": 5
+  },
+  "ef_1_input": {
+   "label": "EF 1 Input",
+   "value": "Normal Input",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 8
+  },
+  "ef_1_mode": {
+   "label": "EF 1 Mode",
+   "value": "Envelope",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "ef_1_attack": {
+   "label": "EF 1 Attack",
+   "value": "1.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.0",
+    "991.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "ef_1_release": {
+   "label": "EF 1 Release",
+   "value": "50.00 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "ef_2_input": {
+   "label": "EF 2 Input",
+   "value": "Normal Input",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 8
+  },
+  "ef_2_mode": {
+   "label": "EF 2 Mode",
+   "value": "Envelope",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "ef_2_attack": {
+   "label": "EF 2 Attack",
+   "value": "1.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.0",
+    "991.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "ef_2_release": {
+   "label": "EF 2 Release",
+   "value": "50.00 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "ef_3_input": {
+   "label": "EF 3 Input",
+   "value": "Normal Input",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 8
+  },
+  "ef_3_mode": {
+   "label": "EF 3 Mode",
+   "value": "Envelope",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "ef_3_attack": {
+   "label": "EF 3 Attack",
+   "value": "1.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.0",
+    "991.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "ef_3_release": {
+   "label": "EF 3 Release",
+   "value": "50.00 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "ef_4_input": {
+   "label": "EF 4 Input",
+   "value": "Normal Input",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 8
+  },
+  "ef_4_mode": {
+   "label": "EF 4 Mode",
+   "value": "Envelope",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "ef_4_attack": {
+   "label": "EF 4 Attack",
+   "value": "1.000 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.0",
+    "991.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "ef_4_release": {
+   "label": "EF 4 Release",
+   "value": "50.00 ms",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "1.001",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "num_active_midi_sources": {
+   "label": "Num Active MIDI Sources",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "10.0",
+    "1.0"
+   ],
+   "n_valid": 11
+  },
+  "midi_source_1_input": {
+   "label": "MIDI Source 1 Input",
+   "value": "Mod Wheel",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_1_controller_number": {
+   "label": "MIDI Source 1 Controller Number",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "127.0",
+    "1.0"
+   ],
+   "n_valid": 128
+  },
+  "midi_source_1_response_curve": {
+   "label": "MIDI Source 1 Response Curve",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_2_input": {
+   "label": "MIDI Source 2 Input",
+   "value": "Mod Wheel",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_2_controller_number": {
+   "label": "MIDI Source 2 Controller Number",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "127.0",
+    "1.0"
+   ],
+   "n_valid": 128
+  },
+  "midi_source_2_response_curve": {
+   "label": "MIDI Source 2 Response Curve",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_3_input": {
+   "label": "MIDI Source 3 Input",
+   "value": "Mod Wheel",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_3_controller_number": {
+   "label": "MIDI Source 3 Controller Number",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "127.0",
+    "1.0"
+   ],
+   "n_valid": 128
+  },
+  "midi_source_3_response_curve": {
+   "label": "MIDI Source 3 Response Curve",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_4_input": {
+   "label": "MIDI Source 4 Input",
+   "value": "Mod Wheel",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_4_controller_number": {
+   "label": "MIDI Source 4 Controller Number",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "127.0",
+    "1.0"
+   ],
+   "n_valid": 128
+  },
+  "midi_source_4_response_curve": {
+   "label": "MIDI Source 4 Response Curve",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_5_input": {
+   "label": "MIDI Source 5 Input",
+   "value": "Mod Wheel",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_5_controller_number": {
+   "label": "MIDI Source 5 Controller Number",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "127.0",
+    "1.0"
+   ],
+   "n_valid": 128
+  },
+  "midi_source_5_response_curve": {
+   "label": "MIDI Source 5 Response Curve",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_6_input": {
+   "label": "MIDI Source 6 Input",
+   "value": "Mod Wheel",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_6_controller_number": {
+   "label": "MIDI Source 6 Controller Number",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "127.0",
+    "1.0"
+   ],
+   "n_valid": 128
+  },
+  "midi_source_6_response_curve": {
+   "label": "MIDI Source 6 Response Curve",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_7_input": {
+   "label": "MIDI Source 7 Input",
+   "value": "Mod Wheel",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_7_controller_number": {
+   "label": "MIDI Source 7 Controller Number",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "127.0",
+    "1.0"
+   ],
+   "n_valid": 128
+  },
+  "midi_source_7_response_curve": {
+   "label": "MIDI Source 7 Response Curve",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_8_input": {
+   "label": "MIDI Source 8 Input",
+   "value": "Mod Wheel",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_8_controller_number": {
+   "label": "MIDI Source 8 Controller Number",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "127.0",
+    "1.0"
+   ],
+   "n_valid": 128
+  },
+  "midi_source_8_response_curve": {
+   "label": "MIDI Source 8 Response Curve",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_9_input": {
+   "label": "MIDI Source 9 Input",
+   "value": "Mod Wheel",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_9_controller_number": {
+   "label": "MIDI Source 9 Controller Number",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "127.0",
+    "1.0"
+   ],
+   "n_valid": 128
+  },
+  "midi_source_9_response_curve": {
+   "label": "MIDI Source 9 Response Curve",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_10_input": {
+   "label": "MIDI Source 10 Input",
+   "value": "Mod Wheel",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "midi_source_10_controller_number": {
+   "label": "MIDI Source 10 Controller Number",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "127.0",
+    "1.0"
+   ],
+   "n_valid": 128
+  },
+  "midi_source_10_response_curve": {
+   "label": "MIDI Source 10 Response Curve",
+   "value": "Linear",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "audition_signal": {
+   "label": "Audition Signal",
+   "value": "Output",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 8
+  },
+  "channel_mode": {
+   "label": "Channel Mode",
+   "value": "Left/Right",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "processing_mode": {
+   "label": "Processing Mode",
+   "value": "Minimum Phase",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "unrestricted_feedback": {
+   "label": "Unrestricted Feedback",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "high_quality_mode": {
+   "label": "High Quality Mode",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "receive_midi": {
+   "label": "Receive Midi",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "num_active_slots": {
+   "label": "Num Active Slots",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "50.0",
+    "1.0"
+   ],
+   "n_valid": 51
+  },
+  "slot_1_source": {
+   "label": "Slot 1 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_1_level": {
+   "label": "Slot 1 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_1_bypassed": {
+   "label": "Slot 1 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_1_inverted": {
+   "label": "Slot 1 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_1_target": {
+   "label": "Slot 1 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_2_source": {
+   "label": "Slot 2 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_2_level": {
+   "label": "Slot 2 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_2_bypassed": {
+   "label": "Slot 2 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_2_inverted": {
+   "label": "Slot 2 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_2_target": {
+   "label": "Slot 2 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_3_source": {
+   "label": "Slot 3 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_3_level": {
+   "label": "Slot 3 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_3_bypassed": {
+   "label": "Slot 3 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_3_inverted": {
+   "label": "Slot 3 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_3_target": {
+   "label": "Slot 3 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_4_source": {
+   "label": "Slot 4 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_4_level": {
+   "label": "Slot 4 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_4_bypassed": {
+   "label": "Slot 4 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_4_inverted": {
+   "label": "Slot 4 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_4_target": {
+   "label": "Slot 4 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_5_source": {
+   "label": "Slot 5 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_5_level": {
+   "label": "Slot 5 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_5_bypassed": {
+   "label": "Slot 5 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_5_inverted": {
+   "label": "Slot 5 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_5_target": {
+   "label": "Slot 5 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_6_source": {
+   "label": "Slot 6 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_6_level": {
+   "label": "Slot 6 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_6_bypassed": {
+   "label": "Slot 6 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_6_inverted": {
+   "label": "Slot 6 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_6_target": {
+   "label": "Slot 6 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_7_source": {
+   "label": "Slot 7 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_7_level": {
+   "label": "Slot 7 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_7_bypassed": {
+   "label": "Slot 7 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_7_inverted": {
+   "label": "Slot 7 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_7_target": {
+   "label": "Slot 7 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_8_source": {
+   "label": "Slot 8 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_8_level": {
+   "label": "Slot 8 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_8_bypassed": {
+   "label": "Slot 8 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_8_inverted": {
+   "label": "Slot 8 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_8_target": {
+   "label": "Slot 8 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_9_source": {
+   "label": "Slot 9 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_9_level": {
+   "label": "Slot 9 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_9_bypassed": {
+   "label": "Slot 9 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_9_inverted": {
+   "label": "Slot 9 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_9_target": {
+   "label": "Slot 9 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_10_source": {
+   "label": "Slot 10 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_10_level": {
+   "label": "Slot 10 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_10_bypassed": {
+   "label": "Slot 10 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_10_inverted": {
+   "label": "Slot 10 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_10_target": {
+   "label": "Slot 10 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_11_source": {
+   "label": "Slot 11 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_11_level": {
+   "label": "Slot 11 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_11_bypassed": {
+   "label": "Slot 11 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_11_inverted": {
+   "label": "Slot 11 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_11_target": {
+   "label": "Slot 11 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_12_source": {
+   "label": "Slot 12 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_12_level": {
+   "label": "Slot 12 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_12_bypassed": {
+   "label": "Slot 12 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_12_inverted": {
+   "label": "Slot 12 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_12_target": {
+   "label": "Slot 12 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_13_source": {
+   "label": "Slot 13 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_13_level": {
+   "label": "Slot 13 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_13_bypassed": {
+   "label": "Slot 13 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_13_inverted": {
+   "label": "Slot 13 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_13_target": {
+   "label": "Slot 13 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_14_source": {
+   "label": "Slot 14 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_14_level": {
+   "label": "Slot 14 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_14_bypassed": {
+   "label": "Slot 14 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_14_inverted": {
+   "label": "Slot 14 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_14_target": {
+   "label": "Slot 14 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_15_source": {
+   "label": "Slot 15 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_15_level": {
+   "label": "Slot 15 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_15_bypassed": {
+   "label": "Slot 15 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_15_inverted": {
+   "label": "Slot 15 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_15_target": {
+   "label": "Slot 15 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_16_source": {
+   "label": "Slot 16 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_16_level": {
+   "label": "Slot 16 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_16_bypassed": {
+   "label": "Slot 16 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_16_inverted": {
+   "label": "Slot 16 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_16_target": {
+   "label": "Slot 16 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_17_source": {
+   "label": "Slot 17 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_17_level": {
+   "label": "Slot 17 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_17_bypassed": {
+   "label": "Slot 17 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_17_inverted": {
+   "label": "Slot 17 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_17_target": {
+   "label": "Slot 17 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_18_source": {
+   "label": "Slot 18 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_18_level": {
+   "label": "Slot 18 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_18_bypassed": {
+   "label": "Slot 18 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_18_inverted": {
+   "label": "Slot 18 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_18_target": {
+   "label": "Slot 18 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_19_source": {
+   "label": "Slot 19 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_19_level": {
+   "label": "Slot 19 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_19_bypassed": {
+   "label": "Slot 19 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_19_inverted": {
+   "label": "Slot 19 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_19_target": {
+   "label": "Slot 19 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_20_source": {
+   "label": "Slot 20 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_20_level": {
+   "label": "Slot 20 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_20_bypassed": {
+   "label": "Slot 20 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_20_inverted": {
+   "label": "Slot 20 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_20_target": {
+   "label": "Slot 20 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_21_source": {
+   "label": "Slot 21 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_21_level": {
+   "label": "Slot 21 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_21_bypassed": {
+   "label": "Slot 21 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_21_inverted": {
+   "label": "Slot 21 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_21_target": {
+   "label": "Slot 21 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_22_source": {
+   "label": "Slot 22 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_22_level": {
+   "label": "Slot 22 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_22_bypassed": {
+   "label": "Slot 22 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_22_inverted": {
+   "label": "Slot 22 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_22_target": {
+   "label": "Slot 22 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_23_source": {
+   "label": "Slot 23 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_23_level": {
+   "label": "Slot 23 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_23_bypassed": {
+   "label": "Slot 23 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_23_inverted": {
+   "label": "Slot 23 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_23_target": {
+   "label": "Slot 23 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_24_source": {
+   "label": "Slot 24 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_24_level": {
+   "label": "Slot 24 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_24_bypassed": {
+   "label": "Slot 24 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_24_inverted": {
+   "label": "Slot 24 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_24_target": {
+   "label": "Slot 24 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_25_source": {
+   "label": "Slot 25 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_25_level": {
+   "label": "Slot 25 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_25_bypassed": {
+   "label": "Slot 25 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_25_inverted": {
+   "label": "Slot 25 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_25_target": {
+   "label": "Slot 25 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_26_source": {
+   "label": "Slot 26 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_26_level": {
+   "label": "Slot 26 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_26_bypassed": {
+   "label": "Slot 26 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_26_inverted": {
+   "label": "Slot 26 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_26_target": {
+   "label": "Slot 26 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_27_source": {
+   "label": "Slot 27 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_27_level": {
+   "label": "Slot 27 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_27_bypassed": {
+   "label": "Slot 27 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_27_inverted": {
+   "label": "Slot 27 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_27_target": {
+   "label": "Slot 27 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_28_source": {
+   "label": "Slot 28 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_28_level": {
+   "label": "Slot 28 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_28_bypassed": {
+   "label": "Slot 28 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_28_inverted": {
+   "label": "Slot 28 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_28_target": {
+   "label": "Slot 28 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_29_source": {
+   "label": "Slot 29 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_29_level": {
+   "label": "Slot 29 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_29_bypassed": {
+   "label": "Slot 29 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_29_inverted": {
+   "label": "Slot 29 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_29_target": {
+   "label": "Slot 29 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_30_source": {
+   "label": "Slot 30 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_30_level": {
+   "label": "Slot 30 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_30_bypassed": {
+   "label": "Slot 30 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_30_inverted": {
+   "label": "Slot 30 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_30_target": {
+   "label": "Slot 30 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_31_source": {
+   "label": "Slot 31 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_31_level": {
+   "label": "Slot 31 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_31_bypassed": {
+   "label": "Slot 31 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_31_inverted": {
+   "label": "Slot 31 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_31_target": {
+   "label": "Slot 31 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_32_source": {
+   "label": "Slot 32 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_32_level": {
+   "label": "Slot 32 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_32_bypassed": {
+   "label": "Slot 32 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_32_inverted": {
+   "label": "Slot 32 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_32_target": {
+   "label": "Slot 32 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_33_source": {
+   "label": "Slot 33 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_33_level": {
+   "label": "Slot 33 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_33_bypassed": {
+   "label": "Slot 33 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_33_inverted": {
+   "label": "Slot 33 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_33_target": {
+   "label": "Slot 33 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_34_source": {
+   "label": "Slot 34 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_34_level": {
+   "label": "Slot 34 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_34_bypassed": {
+   "label": "Slot 34 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_34_inverted": {
+   "label": "Slot 34 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_34_target": {
+   "label": "Slot 34 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_35_source": {
+   "label": "Slot 35 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_35_level": {
+   "label": "Slot 35 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_35_bypassed": {
+   "label": "Slot 35 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_35_inverted": {
+   "label": "Slot 35 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_35_target": {
+   "label": "Slot 35 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_36_source": {
+   "label": "Slot 36 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_36_level": {
+   "label": "Slot 36 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_36_bypassed": {
+   "label": "Slot 36 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_36_inverted": {
+   "label": "Slot 36 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_36_target": {
+   "label": "Slot 36 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_37_source": {
+   "label": "Slot 37 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_37_level": {
+   "label": "Slot 37 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_37_bypassed": {
+   "label": "Slot 37 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_37_inverted": {
+   "label": "Slot 37 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_37_target": {
+   "label": "Slot 37 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_38_source": {
+   "label": "Slot 38 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_38_level": {
+   "label": "Slot 38 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_38_bypassed": {
+   "label": "Slot 38 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_38_inverted": {
+   "label": "Slot 38 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_38_target": {
+   "label": "Slot 38 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_39_source": {
+   "label": "Slot 39 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_39_level": {
+   "label": "Slot 39 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_39_bypassed": {
+   "label": "Slot 39 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_39_inverted": {
+   "label": "Slot 39 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_39_target": {
+   "label": "Slot 39 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_40_source": {
+   "label": "Slot 40 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_40_level": {
+   "label": "Slot 40 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_40_bypassed": {
+   "label": "Slot 40 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_40_inverted": {
+   "label": "Slot 40 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_40_target": {
+   "label": "Slot 40 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_41_source": {
+   "label": "Slot 41 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_41_level": {
+   "label": "Slot 41 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_41_bypassed": {
+   "label": "Slot 41 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_41_inverted": {
+   "label": "Slot 41 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_41_target": {
+   "label": "Slot 41 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_42_source": {
+   "label": "Slot 42 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_42_level": {
+   "label": "Slot 42 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_42_bypassed": {
+   "label": "Slot 42 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_42_inverted": {
+   "label": "Slot 42 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_42_target": {
+   "label": "Slot 42 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_43_source": {
+   "label": "Slot 43 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_43_level": {
+   "label": "Slot 43 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_43_bypassed": {
+   "label": "Slot 43 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_43_inverted": {
+   "label": "Slot 43 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_43_target": {
+   "label": "Slot 43 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_44_source": {
+   "label": "Slot 44 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_44_level": {
+   "label": "Slot 44 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_44_bypassed": {
+   "label": "Slot 44 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_44_inverted": {
+   "label": "Slot 44 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_44_target": {
+   "label": "Slot 44 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_45_source": {
+   "label": "Slot 45 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_45_level": {
+   "label": "Slot 45 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_45_bypassed": {
+   "label": "Slot 45 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_45_inverted": {
+   "label": "Slot 45 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_45_target": {
+   "label": "Slot 45 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_46_source": {
+   "label": "Slot 46 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_46_level": {
+   "label": "Slot 46 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_46_bypassed": {
+   "label": "Slot 46 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_46_inverted": {
+   "label": "Slot 46 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_46_target": {
+   "label": "Slot 46 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_47_source": {
+   "label": "Slot 47 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_47_level": {
+   "label": "Slot 47 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_47_bypassed": {
+   "label": "Slot 47 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_47_inverted": {
+   "label": "Slot 47 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_47_target": {
+   "label": "Slot 47 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_48_source": {
+   "label": "Slot 48 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_48_level": {
+   "label": "Slot 48 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_48_bypassed": {
+   "label": "Slot 48 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_48_inverted": {
+   "label": "Slot 48 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_48_target": {
+   "label": "Slot 48 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_49_source": {
+   "label": "Slot 49 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_49_level": {
+   "label": "Slot 49 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_49_bypassed": {
+   "label": "Slot 49 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_49_inverted": {
+   "label": "Slot 49 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_49_target": {
+   "label": "Slot 49 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "slot_50_source": {
+   "label": "Slot 50 Source",
+   "value": "< Source >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 39
+  },
+  "slot_50_level": {
+   "label": "Slot 50 Level",
+   "value": "0.160",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 651
+  },
+  "slot_50_bypassed": {
+   "label": "Slot 50 Bypassed",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_50_inverted": {
+   "label": "Slot 50 Inverted",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "slot_50_target": {
+   "label": "Slot 50 Target",
+   "value": "< Target >",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 232
+  },
+  "host_bypass": {
+   "label": "Host Bypass",
+   "value": "Not Bypassed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "internal": {
+   "label": "Internal",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "midi_cc": {
+   "label": "MIDI CC",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "pitch_bend": {
+   "label": "Pitch Bend",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "channel_pressure": {
+   "label": "Channel Pressure",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  }
+ },
+ "out_rms_db": -20.87156105041504,
+ "in_rms_db": -20.43239402770996,
+ "click_at": 3904
+}

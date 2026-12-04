@@ -1,0 +1,287 @@
+{
+ "name": "ValhallaRoom",
+ "load_s": 4.27,
+ "is_effect": true,
+ "latency": 0,
+ "params": {
+  "mix": {
+   "label": "mix",
+   "value": "100.00 % ",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "predelay": {
+   "label": "predelay",
+   "value": "10.00 ms ",
+   "raw": 0.019999999552965164,
+   "units": "ms",
+   "range": [
+    "0.0",
+    "500.0",
+    "0.5"
+   ],
+   "n_valid": 1001
+  },
+  "decay": {
+   "label": "decay",
+   "value": "2.00 s ",
+   "raw": 0.01901901885867119,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "hicut": {
+   "label": "HiCut",
+   "value": "8000.0 Hz ",
+   "raw": 0.5302013158798218,
+   "units": "Hz",
+   "range": [
+    "100.0",
+    "15000.0",
+    "14.9"
+   ],
+   "n_valid": 1001
+  },
+  "earlylatemix": {
+   "label": "earlyLateMix",
+   "value": "50.00 % ",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "latesize": {
+   "label": "lateSize",
+   "value": "0.50",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.01"
+   ],
+   "n_valid": 101
+  },
+  "latecross": {
+   "label": "lateCross",
+   "value": "1.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.01"
+   ],
+   "n_valid": 101
+  },
+  "latemodrate": {
+   "label": "lateModRate",
+   "value": "0.50 Hz ",
+   "raw": 0.09090909361839294,
+   "units": "Hz",
+   "range": [
+    "0.05",
+    "5.0",
+    "0.01"
+   ],
+   "n_valid": 496
+  },
+  "latemoddepth": {
+   "label": "lateModDepth",
+   "value": "0.50",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.01"
+   ],
+   "n_valid": 101
+  },
+  "rtbassmultiply": {
+   "label": "RTBassMultiply",
+   "value": "1.00 X ",
+   "raw": 0.3333333432674408,
+   "units": "X",
+   "range": [
+    "0.5",
+    "2.0",
+    "0.01"
+   ],
+   "n_valid": 151
+  },
+  "rtxover": {
+   "label": "RTXover",
+   "value": "1000.00 Hz ",
+   "raw": 0.09090909361839294,
+   "units": "Hz",
+   "range": [
+    "100.0",
+    "10000.0",
+    "9.9"
+   ],
+   "n_valid": 1001
+  },
+  "rthighmultiply": {
+   "label": "RTHighMultiply",
+   "value": "0.50 X ",
+   "raw": 0.444444477558136,
+   "units": "X",
+   "range": [
+    "0.1",
+    "1.0",
+    "0.01"
+   ],
+   "n_valid": 91
+  },
+  "rthighxover": {
+   "label": "RTHighXover",
+   "value": "8000.00 Hz ",
+   "raw": 0.5302013158798218,
+   "units": "Hz",
+   "range": [
+    "100.0",
+    "15000.0",
+    "14.9"
+   ],
+   "n_valid": 1001
+  },
+  "earlysize": {
+   "label": "earlySize",
+   "value": "30.00 ms ",
+   "raw": 0.029029028490185738,
+   "units": "ms",
+   "range": [
+    "1.0",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "earlycross": {
+   "label": "earlyCross",
+   "value": "0.10",
+   "raw": 0.10000000149011612,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.01"
+   ],
+   "n_valid": 101
+  },
+  "earlymodrate": {
+   "label": "earlyModRate",
+   "value": "0.50 Hz ",
+   "raw": 0.09090909361839294,
+   "units": "Hz",
+   "range": [
+    "0.05",
+    "5.0",
+    "0.01"
+   ],
+   "n_valid": 496
+  },
+  "earlymoddepth": {
+   "label": "earlyModDepth",
+   "value": "0.00",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.01"
+   ],
+   "n_valid": 101
+  },
+  "earlysend": {
+   "label": "earlySend",
+   "value": "0.00",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.01"
+   ],
+   "n_valid": 101
+  },
+  "diffusion": {
+   "label": "diffusion",
+   "value": "1.00",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "0.01"
+   ],
+   "n_valid": 101
+  },
+  "type": {
+   "label": "type",
+   "value": "Large Room",
+   "raw": 0.0833333358168602,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 12
+  },
+  "space": {
+   "label": "space",
+   "value": "0.00 % ",
+   "raw": 0.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "locut": {
+   "label": "LoCut",
+   "value": "0.0 Hz ",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "0.0",
+    "1000.0",
+    "1.0"
+   ],
+   "n_valid": 1001
+  },
+  "bypass": {
+   "label": "Bypass",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  }
+ },
+ "out_rms_db": -25.654888153076172,
+ "in_rms_db": -20.43239402770996,
+ "click_at": 4566
+}

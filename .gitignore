@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+# rendered media and frames of the footage (the repo is public; they live in the JRCATS folder)
+*.mp4
+*.mov
+*.MOV
+*.MP4
+*.jpg
+*.png
+*.tif
+*.aep
+*.log
+grids/
+frames/
+frames2/
+thumbs/
+test/
+ae/saber_src/
+ae/saber_prep/
+ae/saber_out/
+ae/probe*.txt
+# audio that contains the song
+song*.wav
+edit/*.wav
+edit/audio6/mix.wav
+edit/audio6/sfx_stem.wav
+edit/audio6r/mix.wav
+edit/audio6r/sfx_stem.wav

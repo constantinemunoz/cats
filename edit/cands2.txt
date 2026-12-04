@@ -1,0 +1,54 @@
+CON_7116 74.0 75.6 1.6 0.5 0.5 VALLEE hit at boards
+CON_7155 8.5 9.6 1.5 0.5 0.5 scrum at net 86
+CON_7121 25.0 26.1 1.5 0.5 0.45 77 hand raised
+CON_7137 10.8 11.7 1.5 0.5 0.6 86 raising stick
+CON_7141 20.0 21.6 1.5 0.45 0.5 goalie save
+CON_7113 19.5 21.1 1.5 0.5 0.5 58 battle boards
+CON_7109 13.5 15.6 1.5 0.5 0.5 18 battle 71
+CON_7111 6.5 7.6 1.5 0.5 0.5 86 battle boards
+CON_7117 0.0 1.6 1.5 0.5 0.6 MORRIS scrum
+CON_7117 21.5 22.6 1.4 0.5 0.5 NEWMAN stick
+CON_7089 20.5 22.1 1.4 0.5 0.5 NEWMAN + 8
+CON_7121 33.5 35.6 1.5 0.5 0.5 KIRCHNER back
+CON_7121 56.0 57.1 1.5 0.5 0.5 McGEE back
+CON_7121 60.0 61.1 1.5 0.4 0.5 LAGOS stick
+CON_7135 12.0 13.6 1.5 0.5 0.5 red center ice
+CON_7137 5.0 5.6 1.5 0.5 0.6 red at camera
+CON_7137 21.5 23.6 1.5 0.5 0.5 77 toward/away
+CON_7139 30.0 30.6 1.5 0.5 0.5 SHOATS 13 back
+CON_7139 48.0 48.6 1.5 0.45 0.5 VALLEE ref arm
+CON_7140 31.0 31.6 1.5 0.45 0.5 red skating
+CON_7140 32.0 32.6 1.4 0.5 0.5 BILOTTA + MCGEE backs
+CON_7141 9.0 9.6 1.5 0.5 0.6 FORD back to net
+CON_7141 23.0 23.6 1.5 0.55 0.6 LAGOS back
+CON_7142 13.5 15.6 1.5 0.5 0.5 17 back
+CON_7142 20.0 20.8 1.5 0.5 0.5 red with puck
+CON_7143 4.5 5.7 1.6 0.5 0.45 CARPENTER a
+CON_7143 6.3 7.6 1.6 0.5 0.45 CARPENTER b
+CON_7144 20.0 20.6 1.5 0.4 0.5 red close left
+CON_7153 18.5 19.6 1.5 0.5 0.45 24 at camera
+CON_7153 25.0 26.6 1.5 0.5 0.5 86 away
+CON_7153 26.5 28.6 1.5 0.5 0.5 86 past boards
+CON_7153 36.0 37.1 1.5 0.5 0.5 24 back
+CON_7154 6.0 7.6 1.5 0.5 0.45 22 past boards
+CON_7154 9.5 11.6 1.5 0.5 0.5 22 stick
+CON_7154 16.5 17.6 1.5 0.5 0.5 27 at camera
+CON_7155 46.0 47.1 1.5 0.5 0.5 86 puck ref
+CON_7157 30.0 30.6 1.5 0.5 0.5 27 + white
+CON_7157 50.5 51.2 1.5 0.5 0.5 27 at camera
+CON_7157 52.2 53.1 1.5 0.5 0.5 27 w opponent
+CON_7157 58.0 59.1 1.5 0.5 0.5 27 away seatgeek
+CON_7157 65.5 66.6 1.5 0.5 0.5 27 close
+CON_7166 58.0 59.6 1.5 0.5 0.5 CATS at camera
+CON_7168 9.0 10.0 1.5 0.5 0.5 NEWMAN earlier
+CON_7168 10.9 11.6 1.5 0.5 0.5 NEWMAN later
+CON_7170 20.0 22.6 1.5 0.5 0.45 bench 13 cage
+CON_7170 24.0 25.6 1.5 0.5 0.45 bench 66 + 13
+CON_7173 8.0 10.1 1.5 0.5 0.5 KIRCHNER name
+CON_7175 13.0 14.1 1.5 0.55 0.5 8 with stick
+CON_7179 12.0 13.1 1.5 0.55 0.5 KIRCHNER away
+CON_7187 8.0 8.6 1.5 0.45 0.5 red at camera
+CON_7194 3.5 4.6 1.4 0.5 0.45 56 cage gloves
+CON_7146 16.0 18.1 1.5 0.5 0.5 red at camera
+CON_7146 18.0 19.1 1.5 0.5 0.5 red w puck close
+CON_7143 16.5 17.6 1.5 0.5 0.5 86 by goal

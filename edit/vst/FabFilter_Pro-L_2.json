@@ -1,0 +1,455 @@
+{
+ "name": "Pro-L 2",
+ "load_s": 0.47,
+ "is_effect": true,
+ "latency": 2875,
+ "params": {
+  "gain": {
+   "label": "Gain",
+   "value": "0.00 dB",
+   "raw": 0.0,
+   "units": "dB",
+   "range": [
+    "0.0",
+    "30.0",
+    "0.03"
+   ],
+   "n_valid": 1001
+  },
+  "style": {
+   "label": "Style",
+   "value": "Modern",
+   "raw": 0.7142857313156128,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 8
+  },
+  "lookahead": {
+   "label": "Lookahead",
+   "value": "0.180 ms",
+   "raw": 0.036000002175569534,
+   "units": "ms",
+   "range": [
+    "0.0",
+    "5.0",
+    "0.005"
+   ],
+   "n_valid": 1001
+  },
+  "attack": {
+   "label": "Attack",
+   "value": "275.0 ms",
+   "raw": 0.40722382068634033,
+   "units": "None",
+   "range": [
+    "0.0",
+    "997.6",
+    "None"
+   ],
+   "n_valid": 979
+  },
+  "release": {
+   "label": "Release",
+   "value": "400.0 ms",
+   "raw": 0.3877982497215271,
+   "units": "None",
+   "range": [
+    "0.0",
+    "998.2",
+    "None"
+   ],
+   "n_valid": 996
+  },
+  "channel_link_transients": {
+   "label": "Channel Link Transients",
+   "value": "75%",
+   "raw": 0.375,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "1.0"
+   ],
+   "n_valid": 101
+  },
+  "channel_link_release": {
+   "label": "Channel Link Release",
+   "value": "100%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "1.0"
+   ],
+   "n_valid": 101
+  },
+  "channel_link_center": {
+   "label": "Channel Link Center",
+   "value": "Excluded",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "channel_link_lfe": {
+   "label": "Channel Link LFE",
+   "value": "Excluded",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "oversampling": {
+   "label": "Oversampling",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "true_peak_limiting": {
+   "label": "True Peak Limiting",
+   "value": "On",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "dithering": {
+   "label": "Dithering",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 6
+  },
+  "noise_shaping": {
+   "label": "Noise Shaping",
+   "value": "Optimized",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "filter_dc_offset": {
+   "label": "Filter DC Offset",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "side_chain_triggering": {
+   "label": "Side Chain Triggering",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "unity_gain": {
+   "label": "Unity Gain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "audition_limiting": {
+   "label": "Audition Limiting",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "bypass": {
+   "label": "Bypass",
+   "value": "Not Bypassed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "output_level": {
+   "label": "Output Level",
+   "value": "0.00 dBTP",
+   "raw": 1.0,
+   "units": "dBTP",
+   "range": [
+    "-30.0",
+    "0.0",
+    "0.03"
+   ],
+   "n_valid": 1001
+  },
+  "lock_output": {
+   "label": "Lock Output",
+   "value": "Locked",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "receive_midi": {
+   "label": "Receive Midi",
+   "value": "Enabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "show_advanced": {
+   "label": "Show Advanced",
+   "value": "Show",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "true_peak_metering": {
+   "label": "True Peak Metering",
+   "value": "Show True Peaks",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "display_mode": {
+   "label": "Display Mode",
+   "value": "Slow Down",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "meter_scale": {
+   "label": "Meter Scale",
+   "value": "Loudness",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 7
+  },
+  "loudness_time_scale": {
+   "label": "Loudness Time Scale",
+   "value": "Short Term",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "loudness_meter_scale": {
+   "label": "Loudness Meter Scale",
+   "value": "Target +9",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "loudness_meter_origin": {
+   "label": "Loudness Meter Origin",
+   "value": "Absolute",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "loudness_meter_target": {
+   "label": "Loudness Meter Target",
+   "value": "-14",
+   "raw": 0.7666666507720947,
+   "units": "None",
+   "range": [
+    "-60.0",
+    "0.0",
+    "0.1"
+   ],
+   "n_valid": 601
+  },
+  "loudness_integrated_peak_time_scale": {
+   "label": "Loudness Integrated Peak Time Scale",
+   "value": "Max Momentary",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "loudness_recording": {
+   "label": "Loudness Recording",
+   "value": "Recording",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "loudness_auto_reset": {
+   "label": "Loudness Auto-Reset",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "host_bypass": {
+   "label": "Host Bypass",
+   "value": "Not Bypassed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "internal": {
+   "label": "Internal",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "midi_cc": {
+   "label": "MIDI CC",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "pitch_bend": {
+   "label": "Pitch Bend",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "channel_pressure": {
+   "label": "Channel Pressure",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  }
+ },
+ "out_rms_db": -20.43239402770996,
+ "in_rms_db": -20.43239402770996,
+ "click_at": 2400
+}

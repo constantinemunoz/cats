@@ -1,0 +1,63 @@
+CON_7099 37.10 38.40 1.0 0.50 0.50 [22 S5 F4 C4 M5 H4] #10 Buzzard on the stairs, hands on head, face visible, JR CATS crest 
+CON_7140 41.60 42.90 1.35 0.50 0.50 [22 S4 F4 C5 M5 H4] Red #66 captain with helmet and cage, face visible, stick held upright
+CON_7180 14.10 15.40 1.0 0.50 0.50 [22 S5 F4 C4 M5 H4] Red #18 Junior Cat walking toward camera, face visible through cage, C
+CON_7088 16.10 17.40 1.0 0.50 0.50 [21 S5 F4 C4 M4 H4] Red Junior Cat (JR CATS crest, gloves on stick) standing face-forward 
+CON_7171 35.10 36.40 1.25 0.40 0.60 [21 S4 F4 C4 M5 H4] Red #86 (Junior Cats) face and helmet visible, close, looking intently
+CON_7181 22.60 23.90 1.07 0.47 0.53 [21 S5 F4 C4 M4 H4] Red #20 close to camera, helmet and face through cage, stick across lo
+DJI_0138 47.10 48.40 1.07 0.47 0.53 [21 S4 F4 C4 M5 H4] Player's face looking up through the white cage, helmet on, lace-up je
+CON_7081 16.60 17.90 1.0 0.50 0.50 [20 S4 F4 C3 M5 H4] Red Junior Cat in Coral Springs JR CATS jersey, face and helmet cage l
+CON_7077 11.60 12.90 1.25 0.50 0.60 [20 S5 F4 C4 M3 H4] Red Cats player seen from behind, number 13 and the name SHOATS clearl
+CON_7078 23.10 24.40 1.0 0.50 0.50 [20 S4 F3 C4 M5 H4] Red Junior Cat in helmet and cage, centred, CORAL SPRINGS JR CATS cres
+CON_7078 29.10 30.40 1.0 0.50 0.50 [20 S4 F4 C4 M4 H4] Back of #10 BUZZARD jersey filling the frame, name and number readable
+CON_7087 8.10 9.40 1.0 0.50 0.50 [20 S5 F4 C4 M4 H3] Red #18 KIRCHNER standing still, back to camera, name and number reada
+CON_7089 17.60 18.90 1.35 0.37 0.50 [20 S4 F4 C4 M4 H4] Captain (A) face visible through the cage, helmet and stick in hand, s
+CON_7090 31.10 32.40 1.03 0.49 0.49 [20 S5 F4 C4 M4 H3] Red Jr Cats captain (curly hair, A patch, Coral Springs JR CATS crest)
+CON_7099 17.10 18.40 1.25 0.50 0.55 [20 S4 F4 C4 M4 H4] #55 Asmar walking away from camera toward the bright rink, Barraza (#2
+CON_7136 34.60 35.90 1.35 0.63 0.47 [20 S4 F4 C5 M4 H3] Red captain (C) standing mid-ice with stick across body, helmet and gl
+CON_7143 12.10 13.40 1.35 0.48 0.50 [20 S4 F4 C4 M4 H4] Red #56 CARPENTER in profile holding his stick, with #86 skating behin
+CON_7155 56.60 57.90 1.35 0.37 0.63 [20 S4 F4 C3 M5 H4] Red Junior Cats player in cage and visor looking toward camera, Coral 
+DJI_0138 50.60 51.90 1.0 0.50 0.50 [20 S4 F4 C4 M4 H4] Player centred, cage and helmet at top, eyes visible through the cage,
+DJI_0139 15.10 16.40 1.35 0.37 0.50 [20 S4 F4 C3 M5 H4] Tight face close-up of a curly-haired red-jersey player speaking inten
+CON_7070 2.60 3.90 1.0 0.50 0.50 [19 S4 F4 C4 M4 H3] Player #1 with cage helmet, facing camera and walking toward it, face 
+CON_7076 14.60 15.90 1.25 0.55 0.45 [19 S4 F4 C4 M4 H3] Newman #20 in red jersey, navy helmet and cage, face in profile lookin
+CON_7074 3.10 4.40 1.0 0.50 0.50 [19 S4 F4 C4 M4 H3] Red JR CATS goalie in white Bauer mask, face framed by the cage, looki
+CON_7074 5.60 6.90 1.07 0.50 0.53 [19 S4 F4 C4 M4 H3] Same goalie, face through the cage, centered and steady, with the JR C
+CON_7081 20.60 21.90 1.0 0.50 0.50 [19 S4 F4 C3 M4 H4] #58 MORRIS in red jersey, side view, helmet cage visible, gloved hand 
+CON_7083 18.10 19.40 1.35 0.40 0.42 [19 S3 F4 C5 M4 H3] Lone red player (#56, CATS crest) standing still, helmet on, looking u
+CON_7087 5.60 6.90 1.07 0.50 0.50 [19 S4 F4 C4 M4 H3] Red player leaning forward with gloves on knees, KIRCHNER name and num
+CON_7079 30.10 31.40 1.0 0.50 0.50 [19 S4 F4 C4 M4 H3] Red Junior Cats player (jersey crest visible, number not readable) fac
+CON_7082 53.60 54.90 1.07 0.50 0.50 [19 S4 F4 C3 M5 H3] Goalie #33 in white Bauer cage, Coral Springs JR CATS crest, facing ca
+CON_7092 7.60 8.90 1.0 0.50 0.50 [19 S4 F4 C4 M4 H3] Smiling profile close-up of curly-haired #66 in red Coral Springs jers
+CON_7097 3.10 4.40 1.0 0.50 0.50 [19 S4 F4 C3 M4 H4] Two red-jersey players walking toward camera, the captain with the A p
+CON_7088 17.60 18.90 1.15 0.54 0.43 [19 S4 F4 C4 M3 H4] Red #86 KOKORIN skating away with stick, name and number clearly reada
+CON_7101 15.60 16.90 1.0 0.50 0.50 [19 S4 F4 C4 M4 H3] Close-up of a red-jersey player looking off with a slight smirk, Coral
+CON_7101 17.60 18.90 1.0 0.50 0.50 [19 S4 F4 C4 M4 H3] Profile of #66 with a curly hairstyle, smiling in a red-door hallway, 
+CON_7101 41.10 42.40 1.0 0.50 0.50 [19 S5 F4 C4 M3 H3] VALLEE #59 seen from behind, name and number large and sharp, centered
+CON_7115 13.60 14.90 1.35 0.63 0.63 [19 S4 F4 C3 M4 H4] Red Junior Cat in helmet with JR CATS crest, face and jersey clearly v
+CON_7114 6.60 7.90 1.35 0.63 0.63 [19 S4 F4 C4 M4 H3] Red player facing camera, standing at the ice with gloves on, Junior C
+CON_7109 53.60 54.90 1.35 0.53 0.55 [19 S4 F4 C4 M4 H3] Red CATS-jersey player centred and skating toward the camera, helmet a
+CON_7109 34.60 35.90 1.35 0.38 0.50 [19 S4 F4 C4 M4 H3] Red #18 Kirchner seen from behind, standing and holding a stick, name 
+CON_7116 16.60 17.90 1.35 0.50 0.50 [19 S4 F4 C4 M4 H3] Red Junior Cat with the JR CATS crest on his jersey, stickhandling in 
+CON_7131 7.60 8.90 1.0 0.50 0.50 [19 S4 F4 C4 M4 H3] No. 56 CARPENTER, back to camera, skating away with stick in hand; nam
+CON_7140 39.60 40.90 1.35 0.50 0.45 [19 S4 F4 C4 M4 H3] Red #66 captain (A patch) standing alone mid-ice, stick on the ice, lo
+CON_7121 25.10 26.40 1.25 0.48 0.60 [19 S4 F4 C4 M4 H3] Red #77 close-up, helmet with cage, hand near face, soft background
+CON_7121 29.60 30.90 1.35 0.39 0.37 [19 S4 F4 C4 M4 H3] Red #5 McGEE back view, name and number readable, stick held low
+CON_7121 34.60 35.90 1.35 0.63 0.60 [19 S4 F4 C4 M4 H3] Red #18 KIRCHNER walking away, name and number readable, faceoff circl
+CON_7139 3.10 4.40 1.35 0.37 0.37 [19 S4 F4 C4 M4 H3] Red #66 BILOTTA skating away from camera, name and number readable on 
+CON_7153 35.10 36.40 1.35 0.47 0.61 [19 S4 F4 C4 M4 H3] Red #24 LORBACH in profile skating in a clean open ice, helmet cage an
+CON_7173 8.60 9.90 1.34 0.63 0.42 [19 S4 F4 C4 M4 H3] Red #11 KIRCHER skating away, name and number readable on the back of 
+CON_7156 39.10 40.40 1.35 0.37 0.42 [19 S4 F4 C4 M4 H3] Same red-jersey player standing with stick, full body and helmet visib
+CON_7166 57.60 58.90 1.35 0.38 0.45 [19 S4 F3 C4 M4 H4] Red Cats player (Cats logo on chest) in close-up, stick held across sh
+CON_7166 59.10 60.40 1.07 0.47 0.53 [19 S4 F3 C3 M5 H4] Red Cats player #18 in a closeup, helmet and cage visible, looking tow
+CON_7168 48.10 49.40 1.07 0.47 0.47 [19 S4 F4 C3 M4 H4] Red #22 captain close-up, helmet and face partly visible, skating towa
+CON_7172 62.60 63.90 1.25 0.40 0.59 [19 S4 F4 C4 M4 H3] Red #18 standing still at center-left, helmet with cage, face visible 
+CON_7182 20.10 21.40 1.35 0.40 0.45 [19 S4 F4 C4 M4 H3] #66 Bilotta skating away from camera, name and number readable, calm c
+CON_7182 35.60 36.90 1.35 0.50 0.45 [19 S4 F4 C4 M4 H3] #66 Bilotta gliding away with stick, name readable, clean ice
+CON_7188 6.10 7.40 1.35 0.37 0.63 [19 S4 F4 C2 M5 H4] Red-jersey captain (C patch, JR CATS crest) close to camera, face and 
+DJI_0140 5.60 6.90 1.07 0.50 0.47 [19 S4 F4 C4 M4 H3] LAGOS #22 walking away down the tunnel, helmet in hand, stick over sho
+DJI_0140 3.10 4.40 1.0 0.50 0.50 [19 S4 F4 C4 M4 H3] LAGOS #22 from behind in the hallway, head and shoulders with LAGOS an
+CON_7178 54.60 55.90 1.35 0.37 0.62 [19 S4 F4 C4 M4 H3] Red-jersey Junior Cat in helmet and cage, stick in hand, facing camera
+CON_7189 37.10 38.40 1.35 0.60 0.45 [19 S4 F3 C4 M4 H4] Red #18 KIRCHNER standing with stick, helmet and cage in frame, lookin
+DJI_0139 16.10 17.40 1.35 0.63 0.45 [19 S4 F4 C3 M4 H4] Smiling blond red-jersey player with the Coral Springs crest, close to
+CON_7072 0.60 1.90 1.0 0.50 0.50 [18 S4 F4 C3 M4 H3] Red-jersey player (laced collar, Coral Springs crest) filling the fram
+CON_7076 13.10 14.40 1.0 0.50 0.50 [18 S4 F4 C3 M4 H3] Newman #20 leaning forward in red jersey, face behind cage, looking to

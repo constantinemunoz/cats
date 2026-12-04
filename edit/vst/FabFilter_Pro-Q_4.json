@@ -1,0 +1,7271 @@
+{
+ "name": "Pro-Q 4",
+ "load_s": 2.82,
+ "is_effect": true,
+ "latency": 0,
+ "params": {
+  "band_1_used": {
+   "label": "Band 1 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_1_enabled": {
+   "label": "Band 1 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_1_frequency": {
+   "label": "Band 1 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_gain": {
+   "label": "Band 1 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_q": {
+   "label": "Band 1 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_1_shape": {
+   "label": "Band 1 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_1_slope": {
+   "label": "Band 1 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_1_stereo_placement": {
+   "label": "Band 1 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_1_speakers": {
+   "label": "Band 1 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_1_dynamic_range": {
+   "label": "Band 1 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_dynamics_enabled": {
+   "label": "Band 1 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_1_dynamics_auto": {
+   "label": "Band 1 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_1_threshold": {
+   "label": "Band 1 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_1_attack": {
+   "label": "Band 1 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_release": {
+   "label": "Band 1 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_external_side_chain": {
+   "label": "Band 1 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_1_side_chain_filtering": {
+   "label": "Band 1 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_1_side_chain_low_frequency": {
+   "label": "Band 1 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_side_chain_high_frequency": {
+   "label": "Band 1 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_side_chain_audition": {
+   "label": "Band 1 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_1_spectral_enabled": {
+   "label": "Band 1 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_1_spectral_density": {
+   "label": "Band 1 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_1_solo": {
+   "label": "Band 1 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_1_spectral_tilt": {
+   "label": "Band 1 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_2_used": {
+   "label": "Band 2 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_2_enabled": {
+   "label": "Band 2 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_2_frequency": {
+   "label": "Band 2 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_gain": {
+   "label": "Band 2 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_q": {
+   "label": "Band 2 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_2_shape": {
+   "label": "Band 2 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_2_slope": {
+   "label": "Band 2 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_2_stereo_placement": {
+   "label": "Band 2 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_2_speakers": {
+   "label": "Band 2 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_2_dynamic_range": {
+   "label": "Band 2 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_dynamics_enabled": {
+   "label": "Band 2 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_2_dynamics_auto": {
+   "label": "Band 2 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_2_threshold": {
+   "label": "Band 2 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_2_attack": {
+   "label": "Band 2 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_release": {
+   "label": "Band 2 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_external_side_chain": {
+   "label": "Band 2 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_2_side_chain_filtering": {
+   "label": "Band 2 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_2_side_chain_low_frequency": {
+   "label": "Band 2 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_side_chain_high_frequency": {
+   "label": "Band 2 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_side_chain_audition": {
+   "label": "Band 2 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_2_spectral_enabled": {
+   "label": "Band 2 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_2_spectral_density": {
+   "label": "Band 2 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_2_solo": {
+   "label": "Band 2 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_2_spectral_tilt": {
+   "label": "Band 2 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_3_used": {
+   "label": "Band 3 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_3_enabled": {
+   "label": "Band 3 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_3_frequency": {
+   "label": "Band 3 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_gain": {
+   "label": "Band 3 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_q": {
+   "label": "Band 3 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_3_shape": {
+   "label": "Band 3 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_3_slope": {
+   "label": "Band 3 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_3_stereo_placement": {
+   "label": "Band 3 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_3_speakers": {
+   "label": "Band 3 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_3_dynamic_range": {
+   "label": "Band 3 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_dynamics_enabled": {
+   "label": "Band 3 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_3_dynamics_auto": {
+   "label": "Band 3 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_3_threshold": {
+   "label": "Band 3 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_3_attack": {
+   "label": "Band 3 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_release": {
+   "label": "Band 3 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_external_side_chain": {
+   "label": "Band 3 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_3_side_chain_filtering": {
+   "label": "Band 3 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_3_side_chain_low_frequency": {
+   "label": "Band 3 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_side_chain_high_frequency": {
+   "label": "Band 3 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_side_chain_audition": {
+   "label": "Band 3 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_3_spectral_enabled": {
+   "label": "Band 3 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_3_spectral_density": {
+   "label": "Band 3 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_3_solo": {
+   "label": "Band 3 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_3_spectral_tilt": {
+   "label": "Band 3 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_4_used": {
+   "label": "Band 4 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_4_enabled": {
+   "label": "Band 4 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_4_frequency": {
+   "label": "Band 4 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_gain": {
+   "label": "Band 4 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_q": {
+   "label": "Band 4 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_4_shape": {
+   "label": "Band 4 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_4_slope": {
+   "label": "Band 4 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_4_stereo_placement": {
+   "label": "Band 4 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_4_speakers": {
+   "label": "Band 4 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_4_dynamic_range": {
+   "label": "Band 4 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_dynamics_enabled": {
+   "label": "Band 4 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_4_dynamics_auto": {
+   "label": "Band 4 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_4_threshold": {
+   "label": "Band 4 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_4_attack": {
+   "label": "Band 4 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_release": {
+   "label": "Band 4 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_external_side_chain": {
+   "label": "Band 4 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_4_side_chain_filtering": {
+   "label": "Band 4 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_4_side_chain_low_frequency": {
+   "label": "Band 4 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_side_chain_high_frequency": {
+   "label": "Band 4 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_side_chain_audition": {
+   "label": "Band 4 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_4_spectral_enabled": {
+   "label": "Band 4 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_4_spectral_density": {
+   "label": "Band 4 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_4_solo": {
+   "label": "Band 4 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_4_spectral_tilt": {
+   "label": "Band 4 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_5_used": {
+   "label": "Band 5 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_5_enabled": {
+   "label": "Band 5 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_5_frequency": {
+   "label": "Band 5 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_gain": {
+   "label": "Band 5 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_q": {
+   "label": "Band 5 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_5_shape": {
+   "label": "Band 5 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_5_slope": {
+   "label": "Band 5 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_5_stereo_placement": {
+   "label": "Band 5 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_5_speakers": {
+   "label": "Band 5 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_5_dynamic_range": {
+   "label": "Band 5 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_dynamics_enabled": {
+   "label": "Band 5 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_5_dynamics_auto": {
+   "label": "Band 5 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_5_threshold": {
+   "label": "Band 5 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_5_attack": {
+   "label": "Band 5 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_release": {
+   "label": "Band 5 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_external_side_chain": {
+   "label": "Band 5 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_5_side_chain_filtering": {
+   "label": "Band 5 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_5_side_chain_low_frequency": {
+   "label": "Band 5 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_side_chain_high_frequency": {
+   "label": "Band 5 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_side_chain_audition": {
+   "label": "Band 5 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_5_spectral_enabled": {
+   "label": "Band 5 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_5_spectral_density": {
+   "label": "Band 5 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_5_solo": {
+   "label": "Band 5 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_5_spectral_tilt": {
+   "label": "Band 5 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_6_used": {
+   "label": "Band 6 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_6_enabled": {
+   "label": "Band 6 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_6_frequency": {
+   "label": "Band 6 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_gain": {
+   "label": "Band 6 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_q": {
+   "label": "Band 6 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_6_shape": {
+   "label": "Band 6 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_6_slope": {
+   "label": "Band 6 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_6_stereo_placement": {
+   "label": "Band 6 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_6_speakers": {
+   "label": "Band 6 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_6_dynamic_range": {
+   "label": "Band 6 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_dynamics_enabled": {
+   "label": "Band 6 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_6_dynamics_auto": {
+   "label": "Band 6 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_6_threshold": {
+   "label": "Band 6 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_6_attack": {
+   "label": "Band 6 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_release": {
+   "label": "Band 6 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_external_side_chain": {
+   "label": "Band 6 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_6_side_chain_filtering": {
+   "label": "Band 6 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_6_side_chain_low_frequency": {
+   "label": "Band 6 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_side_chain_high_frequency": {
+   "label": "Band 6 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_side_chain_audition": {
+   "label": "Band 6 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_6_spectral_enabled": {
+   "label": "Band 6 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_6_spectral_density": {
+   "label": "Band 6 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_6_solo": {
+   "label": "Band 6 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_6_spectral_tilt": {
+   "label": "Band 6 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_7_used": {
+   "label": "Band 7 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_7_enabled": {
+   "label": "Band 7 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_7_frequency": {
+   "label": "Band 7 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_7_gain": {
+   "label": "Band 7 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_7_q": {
+   "label": "Band 7 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_7_shape": {
+   "label": "Band 7 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_7_slope": {
+   "label": "Band 7 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_7_stereo_placement": {
+   "label": "Band 7 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_7_speakers": {
+   "label": "Band 7 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_7_dynamic_range": {
+   "label": "Band 7 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_7_dynamics_enabled": {
+   "label": "Band 7 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_7_dynamics_auto": {
+   "label": "Band 7 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_7_threshold": {
+   "label": "Band 7 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_7_attack": {
+   "label": "Band 7 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_7_release": {
+   "label": "Band 7 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_7_external_side_chain": {
+   "label": "Band 7 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_7_side_chain_filtering": {
+   "label": "Band 7 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_7_side_chain_low_frequency": {
+   "label": "Band 7 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_7_side_chain_high_frequency": {
+   "label": "Band 7 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_7_side_chain_audition": {
+   "label": "Band 7 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_7_spectral_enabled": {
+   "label": "Band 7 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_7_spectral_density": {
+   "label": "Band 7 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_7_solo": {
+   "label": "Band 7 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_7_spectral_tilt": {
+   "label": "Band 7 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_8_used": {
+   "label": "Band 8 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_8_enabled": {
+   "label": "Band 8 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_8_frequency": {
+   "label": "Band 8 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_8_gain": {
+   "label": "Band 8 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_8_q": {
+   "label": "Band 8 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_8_shape": {
+   "label": "Band 8 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_8_slope": {
+   "label": "Band 8 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_8_stereo_placement": {
+   "label": "Band 8 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_8_speakers": {
+   "label": "Band 8 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_8_dynamic_range": {
+   "label": "Band 8 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_8_dynamics_enabled": {
+   "label": "Band 8 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_8_dynamics_auto": {
+   "label": "Band 8 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_8_threshold": {
+   "label": "Band 8 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_8_attack": {
+   "label": "Band 8 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_8_release": {
+   "label": "Band 8 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_8_external_side_chain": {
+   "label": "Band 8 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_8_side_chain_filtering": {
+   "label": "Band 8 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_8_side_chain_low_frequency": {
+   "label": "Band 8 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_8_side_chain_high_frequency": {
+   "label": "Band 8 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_8_side_chain_audition": {
+   "label": "Band 8 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_8_spectral_enabled": {
+   "label": "Band 8 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_8_spectral_density": {
+   "label": "Band 8 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_8_solo": {
+   "label": "Band 8 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_8_spectral_tilt": {
+   "label": "Band 8 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_9_used": {
+   "label": "Band 9 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_9_enabled": {
+   "label": "Band 9 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_9_frequency": {
+   "label": "Band 9 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_9_gain": {
+   "label": "Band 9 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_9_q": {
+   "label": "Band 9 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_9_shape": {
+   "label": "Band 9 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_9_slope": {
+   "label": "Band 9 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_9_stereo_placement": {
+   "label": "Band 9 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_9_speakers": {
+   "label": "Band 9 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_9_dynamic_range": {
+   "label": "Band 9 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_9_dynamics_enabled": {
+   "label": "Band 9 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_9_dynamics_auto": {
+   "label": "Band 9 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_9_threshold": {
+   "label": "Band 9 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_9_attack": {
+   "label": "Band 9 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_9_release": {
+   "label": "Band 9 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_9_external_side_chain": {
+   "label": "Band 9 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_9_side_chain_filtering": {
+   "label": "Band 9 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_9_side_chain_low_frequency": {
+   "label": "Band 9 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_9_side_chain_high_frequency": {
+   "label": "Band 9 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_9_side_chain_audition": {
+   "label": "Band 9 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_9_spectral_enabled": {
+   "label": "Band 9 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_9_spectral_density": {
+   "label": "Band 9 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_9_solo": {
+   "label": "Band 9 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_9_spectral_tilt": {
+   "label": "Band 9 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_10_used": {
+   "label": "Band 10 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_10_enabled": {
+   "label": "Band 10 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_10_frequency": {
+   "label": "Band 10 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_10_gain": {
+   "label": "Band 10 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_10_q": {
+   "label": "Band 10 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_10_shape": {
+   "label": "Band 10 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_10_slope": {
+   "label": "Band 10 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_10_stereo_placement": {
+   "label": "Band 10 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_10_speakers": {
+   "label": "Band 10 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_10_dynamic_range": {
+   "label": "Band 10 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_10_dynamics_enabled": {
+   "label": "Band 10 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_10_dynamics_auto": {
+   "label": "Band 10 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_10_threshold": {
+   "label": "Band 10 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_10_attack": {
+   "label": "Band 10 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_10_release": {
+   "label": "Band 10 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_10_external_side_chain": {
+   "label": "Band 10 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_10_side_chain_filtering": {
+   "label": "Band 10 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_10_side_chain_low_frequency": {
+   "label": "Band 10 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_10_side_chain_high_frequency": {
+   "label": "Band 10 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_10_side_chain_audition": {
+   "label": "Band 10 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_10_spectral_enabled": {
+   "label": "Band 10 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_10_spectral_density": {
+   "label": "Band 10 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_10_solo": {
+   "label": "Band 10 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_10_spectral_tilt": {
+   "label": "Band 10 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_11_used": {
+   "label": "Band 11 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_11_enabled": {
+   "label": "Band 11 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_11_frequency": {
+   "label": "Band 11 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_11_gain": {
+   "label": "Band 11 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_11_q": {
+   "label": "Band 11 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_11_shape": {
+   "label": "Band 11 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_11_slope": {
+   "label": "Band 11 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_11_stereo_placement": {
+   "label": "Band 11 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_11_speakers": {
+   "label": "Band 11 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_11_dynamic_range": {
+   "label": "Band 11 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_11_dynamics_enabled": {
+   "label": "Band 11 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_11_dynamics_auto": {
+   "label": "Band 11 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_11_threshold": {
+   "label": "Band 11 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_11_attack": {
+   "label": "Band 11 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_11_release": {
+   "label": "Band 11 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_11_external_side_chain": {
+   "label": "Band 11 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_11_side_chain_filtering": {
+   "label": "Band 11 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_11_side_chain_low_frequency": {
+   "label": "Band 11 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_11_side_chain_high_frequency": {
+   "label": "Band 11 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_11_side_chain_audition": {
+   "label": "Band 11 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_11_spectral_enabled": {
+   "label": "Band 11 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_11_spectral_density": {
+   "label": "Band 11 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_11_solo": {
+   "label": "Band 11 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_11_spectral_tilt": {
+   "label": "Band 11 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_12_used": {
+   "label": "Band 12 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_12_enabled": {
+   "label": "Band 12 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_12_frequency": {
+   "label": "Band 12 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_12_gain": {
+   "label": "Band 12 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_12_q": {
+   "label": "Band 12 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_12_shape": {
+   "label": "Band 12 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_12_slope": {
+   "label": "Band 12 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_12_stereo_placement": {
+   "label": "Band 12 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_12_speakers": {
+   "label": "Band 12 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_12_dynamic_range": {
+   "label": "Band 12 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_12_dynamics_enabled": {
+   "label": "Band 12 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_12_dynamics_auto": {
+   "label": "Band 12 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_12_threshold": {
+   "label": "Band 12 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_12_attack": {
+   "label": "Band 12 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_12_release": {
+   "label": "Band 12 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_12_external_side_chain": {
+   "label": "Band 12 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_12_side_chain_filtering": {
+   "label": "Band 12 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_12_side_chain_low_frequency": {
+   "label": "Band 12 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_12_side_chain_high_frequency": {
+   "label": "Band 12 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_12_side_chain_audition": {
+   "label": "Band 12 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_12_spectral_enabled": {
+   "label": "Band 12 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_12_spectral_density": {
+   "label": "Band 12 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_12_solo": {
+   "label": "Band 12 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_12_spectral_tilt": {
+   "label": "Band 12 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_13_used": {
+   "label": "Band 13 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_13_enabled": {
+   "label": "Band 13 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_13_frequency": {
+   "label": "Band 13 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_13_gain": {
+   "label": "Band 13 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_13_q": {
+   "label": "Band 13 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_13_shape": {
+   "label": "Band 13 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_13_slope": {
+   "label": "Band 13 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_13_stereo_placement": {
+   "label": "Band 13 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_13_speakers": {
+   "label": "Band 13 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_13_dynamic_range": {
+   "label": "Band 13 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_13_dynamics_enabled": {
+   "label": "Band 13 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_13_dynamics_auto": {
+   "label": "Band 13 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_13_threshold": {
+   "label": "Band 13 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_13_attack": {
+   "label": "Band 13 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_13_release": {
+   "label": "Band 13 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_13_external_side_chain": {
+   "label": "Band 13 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_13_side_chain_filtering": {
+   "label": "Band 13 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_13_side_chain_low_frequency": {
+   "label": "Band 13 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_13_side_chain_high_frequency": {
+   "label": "Band 13 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_13_side_chain_audition": {
+   "label": "Band 13 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_13_spectral_enabled": {
+   "label": "Band 13 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_13_spectral_density": {
+   "label": "Band 13 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_13_solo": {
+   "label": "Band 13 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_13_spectral_tilt": {
+   "label": "Band 13 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_14_used": {
+   "label": "Band 14 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_14_enabled": {
+   "label": "Band 14 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_14_frequency": {
+   "label": "Band 14 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_14_gain": {
+   "label": "Band 14 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_14_q": {
+   "label": "Band 14 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_14_shape": {
+   "label": "Band 14 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_14_slope": {
+   "label": "Band 14 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_14_stereo_placement": {
+   "label": "Band 14 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_14_speakers": {
+   "label": "Band 14 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_14_dynamic_range": {
+   "label": "Band 14 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_14_dynamics_enabled": {
+   "label": "Band 14 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_14_dynamics_auto": {
+   "label": "Band 14 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_14_threshold": {
+   "label": "Band 14 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_14_attack": {
+   "label": "Band 14 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_14_release": {
+   "label": "Band 14 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_14_external_side_chain": {
+   "label": "Band 14 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_14_side_chain_filtering": {
+   "label": "Band 14 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_14_side_chain_low_frequency": {
+   "label": "Band 14 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_14_side_chain_high_frequency": {
+   "label": "Band 14 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_14_side_chain_audition": {
+   "label": "Band 14 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_14_spectral_enabled": {
+   "label": "Band 14 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_14_spectral_density": {
+   "label": "Band 14 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_14_solo": {
+   "label": "Band 14 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_14_spectral_tilt": {
+   "label": "Band 14 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_15_used": {
+   "label": "Band 15 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_15_enabled": {
+   "label": "Band 15 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_15_frequency": {
+   "label": "Band 15 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_15_gain": {
+   "label": "Band 15 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_15_q": {
+   "label": "Band 15 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_15_shape": {
+   "label": "Band 15 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_15_slope": {
+   "label": "Band 15 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_15_stereo_placement": {
+   "label": "Band 15 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_15_speakers": {
+   "label": "Band 15 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_15_dynamic_range": {
+   "label": "Band 15 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_15_dynamics_enabled": {
+   "label": "Band 15 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_15_dynamics_auto": {
+   "label": "Band 15 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_15_threshold": {
+   "label": "Band 15 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_15_attack": {
+   "label": "Band 15 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_15_release": {
+   "label": "Band 15 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_15_external_side_chain": {
+   "label": "Band 15 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_15_side_chain_filtering": {
+   "label": "Band 15 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_15_side_chain_low_frequency": {
+   "label": "Band 15 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_15_side_chain_high_frequency": {
+   "label": "Band 15 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_15_side_chain_audition": {
+   "label": "Band 15 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_15_spectral_enabled": {
+   "label": "Band 15 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_15_spectral_density": {
+   "label": "Band 15 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_15_solo": {
+   "label": "Band 15 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_15_spectral_tilt": {
+   "label": "Band 15 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_16_used": {
+   "label": "Band 16 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_16_enabled": {
+   "label": "Band 16 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_16_frequency": {
+   "label": "Band 16 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_16_gain": {
+   "label": "Band 16 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_16_q": {
+   "label": "Band 16 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_16_shape": {
+   "label": "Band 16 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_16_slope": {
+   "label": "Band 16 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_16_stereo_placement": {
+   "label": "Band 16 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_16_speakers": {
+   "label": "Band 16 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_16_dynamic_range": {
+   "label": "Band 16 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_16_dynamics_enabled": {
+   "label": "Band 16 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_16_dynamics_auto": {
+   "label": "Band 16 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_16_threshold": {
+   "label": "Band 16 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_16_attack": {
+   "label": "Band 16 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_16_release": {
+   "label": "Band 16 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_16_external_side_chain": {
+   "label": "Band 16 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_16_side_chain_filtering": {
+   "label": "Band 16 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_16_side_chain_low_frequency": {
+   "label": "Band 16 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_16_side_chain_high_frequency": {
+   "label": "Band 16 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_16_side_chain_audition": {
+   "label": "Band 16 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_16_spectral_enabled": {
+   "label": "Band 16 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_16_spectral_density": {
+   "label": "Band 16 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_16_solo": {
+   "label": "Band 16 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_16_spectral_tilt": {
+   "label": "Band 16 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_17_used": {
+   "label": "Band 17 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_17_enabled": {
+   "label": "Band 17 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_17_frequency": {
+   "label": "Band 17 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_17_gain": {
+   "label": "Band 17 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_17_q": {
+   "label": "Band 17 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_17_shape": {
+   "label": "Band 17 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_17_slope": {
+   "label": "Band 17 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_17_stereo_placement": {
+   "label": "Band 17 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_17_speakers": {
+   "label": "Band 17 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_17_dynamic_range": {
+   "label": "Band 17 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_17_dynamics_enabled": {
+   "label": "Band 17 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_17_dynamics_auto": {
+   "label": "Band 17 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_17_threshold": {
+   "label": "Band 17 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_17_attack": {
+   "label": "Band 17 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_17_release": {
+   "label": "Band 17 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_17_external_side_chain": {
+   "label": "Band 17 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_17_side_chain_filtering": {
+   "label": "Band 17 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_17_side_chain_low_frequency": {
+   "label": "Band 17 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_17_side_chain_high_frequency": {
+   "label": "Band 17 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_17_side_chain_audition": {
+   "label": "Band 17 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_17_spectral_enabled": {
+   "label": "Band 17 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_17_spectral_density": {
+   "label": "Band 17 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_17_solo": {
+   "label": "Band 17 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_17_spectral_tilt": {
+   "label": "Band 17 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_18_used": {
+   "label": "Band 18 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_18_enabled": {
+   "label": "Band 18 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_18_frequency": {
+   "label": "Band 18 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_18_gain": {
+   "label": "Band 18 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_18_q": {
+   "label": "Band 18 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_18_shape": {
+   "label": "Band 18 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_18_slope": {
+   "label": "Band 18 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_18_stereo_placement": {
+   "label": "Band 18 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_18_speakers": {
+   "label": "Band 18 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_18_dynamic_range": {
+   "label": "Band 18 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_18_dynamics_enabled": {
+   "label": "Band 18 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_18_dynamics_auto": {
+   "label": "Band 18 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_18_threshold": {
+   "label": "Band 18 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_18_attack": {
+   "label": "Band 18 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_18_release": {
+   "label": "Band 18 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_18_external_side_chain": {
+   "label": "Band 18 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_18_side_chain_filtering": {
+   "label": "Band 18 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_18_side_chain_low_frequency": {
+   "label": "Band 18 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_18_side_chain_high_frequency": {
+   "label": "Band 18 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_18_side_chain_audition": {
+   "label": "Band 18 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_18_spectral_enabled": {
+   "label": "Band 18 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_18_spectral_density": {
+   "label": "Band 18 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_18_solo": {
+   "label": "Band 18 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_18_spectral_tilt": {
+   "label": "Band 18 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_19_used": {
+   "label": "Band 19 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_19_enabled": {
+   "label": "Band 19 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_19_frequency": {
+   "label": "Band 19 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_19_gain": {
+   "label": "Band 19 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_19_q": {
+   "label": "Band 19 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_19_shape": {
+   "label": "Band 19 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_19_slope": {
+   "label": "Band 19 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_19_stereo_placement": {
+   "label": "Band 19 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_19_speakers": {
+   "label": "Band 19 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_19_dynamic_range": {
+   "label": "Band 19 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_19_dynamics_enabled": {
+   "label": "Band 19 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_19_dynamics_auto": {
+   "label": "Band 19 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_19_threshold": {
+   "label": "Band 19 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_19_attack": {
+   "label": "Band 19 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_19_release": {
+   "label": "Band 19 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_19_external_side_chain": {
+   "label": "Band 19 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_19_side_chain_filtering": {
+   "label": "Band 19 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_19_side_chain_low_frequency": {
+   "label": "Band 19 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_19_side_chain_high_frequency": {
+   "label": "Band 19 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_19_side_chain_audition": {
+   "label": "Band 19 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_19_spectral_enabled": {
+   "label": "Band 19 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_19_spectral_density": {
+   "label": "Band 19 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_19_solo": {
+   "label": "Band 19 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_19_spectral_tilt": {
+   "label": "Band 19 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_20_used": {
+   "label": "Band 20 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_20_enabled": {
+   "label": "Band 20 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_20_frequency": {
+   "label": "Band 20 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_20_gain": {
+   "label": "Band 20 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_20_q": {
+   "label": "Band 20 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_20_shape": {
+   "label": "Band 20 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_20_slope": {
+   "label": "Band 20 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_20_stereo_placement": {
+   "label": "Band 20 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_20_speakers": {
+   "label": "Band 20 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_20_dynamic_range": {
+   "label": "Band 20 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_20_dynamics_enabled": {
+   "label": "Band 20 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_20_dynamics_auto": {
+   "label": "Band 20 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_20_threshold": {
+   "label": "Band 20 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_20_attack": {
+   "label": "Band 20 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_20_release": {
+   "label": "Band 20 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_20_external_side_chain": {
+   "label": "Band 20 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_20_side_chain_filtering": {
+   "label": "Band 20 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_20_side_chain_low_frequency": {
+   "label": "Band 20 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_20_side_chain_high_frequency": {
+   "label": "Band 20 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_20_side_chain_audition": {
+   "label": "Band 20 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_20_spectral_enabled": {
+   "label": "Band 20 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_20_spectral_density": {
+   "label": "Band 20 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_20_solo": {
+   "label": "Band 20 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_20_spectral_tilt": {
+   "label": "Band 20 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_21_used": {
+   "label": "Band 21 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_21_enabled": {
+   "label": "Band 21 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_21_frequency": {
+   "label": "Band 21 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_21_gain": {
+   "label": "Band 21 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_21_q": {
+   "label": "Band 21 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_21_shape": {
+   "label": "Band 21 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_21_slope": {
+   "label": "Band 21 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_21_stereo_placement": {
+   "label": "Band 21 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_21_speakers": {
+   "label": "Band 21 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_21_dynamic_range": {
+   "label": "Band 21 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_21_dynamics_enabled": {
+   "label": "Band 21 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_21_dynamics_auto": {
+   "label": "Band 21 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_21_threshold": {
+   "label": "Band 21 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_21_attack": {
+   "label": "Band 21 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_21_release": {
+   "label": "Band 21 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_21_external_side_chain": {
+   "label": "Band 21 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_21_side_chain_filtering": {
+   "label": "Band 21 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_21_side_chain_low_frequency": {
+   "label": "Band 21 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_21_side_chain_high_frequency": {
+   "label": "Band 21 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_21_side_chain_audition": {
+   "label": "Band 21 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_21_spectral_enabled": {
+   "label": "Band 21 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_21_spectral_density": {
+   "label": "Band 21 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_21_solo": {
+   "label": "Band 21 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_21_spectral_tilt": {
+   "label": "Band 21 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_22_used": {
+   "label": "Band 22 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_22_enabled": {
+   "label": "Band 22 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_22_frequency": {
+   "label": "Band 22 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_22_gain": {
+   "label": "Band 22 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_22_q": {
+   "label": "Band 22 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_22_shape": {
+   "label": "Band 22 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_22_slope": {
+   "label": "Band 22 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_22_stereo_placement": {
+   "label": "Band 22 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_22_speakers": {
+   "label": "Band 22 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_22_dynamic_range": {
+   "label": "Band 22 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_22_dynamics_enabled": {
+   "label": "Band 22 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_22_dynamics_auto": {
+   "label": "Band 22 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_22_threshold": {
+   "label": "Band 22 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_22_attack": {
+   "label": "Band 22 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_22_release": {
+   "label": "Band 22 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_22_external_side_chain": {
+   "label": "Band 22 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_22_side_chain_filtering": {
+   "label": "Band 22 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_22_side_chain_low_frequency": {
+   "label": "Band 22 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_22_side_chain_high_frequency": {
+   "label": "Band 22 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_22_side_chain_audition": {
+   "label": "Band 22 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_22_spectral_enabled": {
+   "label": "Band 22 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_22_spectral_density": {
+   "label": "Band 22 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_22_solo": {
+   "label": "Band 22 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_22_spectral_tilt": {
+   "label": "Band 22 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_23_used": {
+   "label": "Band 23 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_23_enabled": {
+   "label": "Band 23 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_23_frequency": {
+   "label": "Band 23 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_23_gain": {
+   "label": "Band 23 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_23_q": {
+   "label": "Band 23 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_23_shape": {
+   "label": "Band 23 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_23_slope": {
+   "label": "Band 23 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_23_stereo_placement": {
+   "label": "Band 23 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_23_speakers": {
+   "label": "Band 23 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_23_dynamic_range": {
+   "label": "Band 23 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_23_dynamics_enabled": {
+   "label": "Band 23 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_23_dynamics_auto": {
+   "label": "Band 23 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_23_threshold": {
+   "label": "Band 23 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_23_attack": {
+   "label": "Band 23 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_23_release": {
+   "label": "Band 23 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_23_external_side_chain": {
+   "label": "Band 23 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_23_side_chain_filtering": {
+   "label": "Band 23 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_23_side_chain_low_frequency": {
+   "label": "Band 23 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_23_side_chain_high_frequency": {
+   "label": "Band 23 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_23_side_chain_audition": {
+   "label": "Band 23 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_23_spectral_enabled": {
+   "label": "Band 23 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_23_spectral_density": {
+   "label": "Band 23 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_23_solo": {
+   "label": "Band 23 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_23_spectral_tilt": {
+   "label": "Band 23 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_24_used": {
+   "label": "Band 24 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_24_enabled": {
+   "label": "Band 24 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_24_frequency": {
+   "label": "Band 24 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_24_gain": {
+   "label": "Band 24 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_24_q": {
+   "label": "Band 24 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "band_24_shape": {
+   "label": "Band 24 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 10
+  },
+  "band_24_slope": {
+   "label": "Band 24 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.20000000298023224,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 662
+  },
+  "band_24_stereo_placement": {
+   "label": "Band 24 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "band_24_speakers": {
+   "label": "Band 24 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.0714285746216774,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 15
+  },
+  "band_24_dynamic_range": {
+   "label": "Band 24 Dynamic Range",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "band_24_dynamics_enabled": {
+   "label": "Band 24 Dynamics Enabled",
+   "value": "Dynamics Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_24_dynamics_auto": {
+   "label": "Band 24 Dynamics Auto",
+   "value": "Dynamics Manual",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_24_threshold": {
+   "label": "Band 24 Threshold",
+   "value": "-20.0 dB",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 681
+  },
+  "band_24_attack": {
+   "label": "Band 24 Attack",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_24_release": {
+   "label": "Band 24 Release",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_24_external_side_chain": {
+   "label": "Band 24 External Side Chain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_24_side_chain_filtering": {
+   "label": "Band 24 Side Chain Filtering",
+   "value": "Band",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "band_24_side_chain_low_frequency": {
+   "label": "Band 24 Side Chain Low Frequency",
+   "value": "10.000 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_24_side_chain_high_frequency": {
+   "label": "Band 24 Side Chain High Frequency",
+   "value": "20000 Hz",
+   "raw": 1.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "band_24_side_chain_audition": {
+   "label": "Band 24 Side Chain Audition",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_24_spectral_enabled": {
+   "label": "Band 24 Spectral Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_24_spectral_density": {
+   "label": "Band 24 Spectral Density",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "band_24_solo": {
+   "label": "Band 24 Solo",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "band_24_spectral_tilt": {
+   "label": "Band 24 Spectral Tilt",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "processing_mode": {
+   "label": "Processing Mode",
+   "value": "Zero Latency",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "processing_resolution": {
+   "label": "Processing Resolution",
+   "value": "Medium",
+   "raw": 0.25,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "character": {
+   "label": "Character",
+   "value": "Clean",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "gain_scale": {
+   "label": "Gain Scale",
+   "value": "100.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "200.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "output_level": {
+   "label": "Output Level",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "output_pan": {
+   "label": "Output Pan",
+   "value": "Left: 0 dB / Right: 0 dB",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "output_pan_mode": {
+   "label": "Output Pan Mode",
+   "value": "Left/Right",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "bypass": {
+   "label": "Bypass",
+   "value": "Not Bypassed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "output_invert_phase": {
+   "label": "Output Invert Phase",
+   "value": "Normal",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "auto_gain": {
+   "label": "Auto Gain",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "analyzer_show_pre_processing": {
+   "label": "Analyzer Show Pre-Processing",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "analyzer_show_post_processing": {
+   "label": "Analyzer Show Post-Processing",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "analyzer_show_external_spectrum": {
+   "label": "Analyzer Show External Spectrum",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "analyzer_external_spectrum": {
+   "label": "Analyzer External Spectrum",
+   "value": "-1",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "65536.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "analyzer_range": {
+   "label": "Analyzer Range",
+   "value": "90 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "60.0",
+    "120.0",
+    "30.0"
+   ],
+   "n_valid": 3
+  },
+  "analyzer_resolution": {
+   "label": "Analyzer Resolution",
+   "value": "High",
+   "raw": 0.6666666865348816,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "analyzer_speed": {
+   "label": "Analyzer Speed",
+   "value": "Medium",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "analyzer_tilt": {
+   "label": "Analyzer Tilt",
+   "value": "4.5 dB/oct",
+   "raw": 0.75,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "analyzer_freeze": {
+   "label": "Analyzer Freeze",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "analyzer_show_collisions": {
+   "label": "Analyzer Show Collisions",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "spectrum_grab": {
+   "label": "Spectrum Grab",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "display_range": {
+   "label": "Display Range",
+   "value": "12 dB",
+   "raw": 0.6666666865348816,
+   "units": "dB",
+   "range": [
+    "3.0",
+    "30.0",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "receive_midi": {
+   "label": "Receive Midi",
+   "value": "Enabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "solo_gain": {
+   "label": "Solo Gain",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-20.0",
+    "20.0",
+    "0.04"
+   ],
+   "n_valid": 1001
+  },
+  "host_bypass": {
+   "label": "Host Bypass",
+   "value": "Not Bypassed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "internal": {
+   "label": "Internal",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "midi_cc": {
+   "label": "MIDI CC",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "pitch_bend": {
+   "label": "Pitch Bend",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "channel_pressure": {
+   "label": "Channel Pressure",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  }
+ },
+ "out_rms_db": -20.43239402770996,
+ "in_rms_db": -20.43239402770996,
+ "click_at": 2400
+}

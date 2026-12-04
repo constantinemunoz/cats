@@ -1,0 +1,1703 @@
+{
+ "name": "Pro-R 2",
+ "load_s": 0.91,
+ "is_effect": true,
+ "latency": 0,
+ "params": {
+  "space": {
+   "label": "Space",
+   "value": "2.500 sec",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "1.005",
+    "1000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_rate": {
+   "label": "Decay Rate",
+   "value": "100.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "25.0",
+    "400.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "distance": {
+   "label": "Distance",
+   "value": "50.0%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "brightness": {
+   "label": "Brightness",
+   "value": "0.00%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "-100.0",
+    "100.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "style": {
+   "label": "Style",
+   "value": "Modern",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "character": {
+   "label": "Character",
+   "value": "30.0%",
+   "raw": 0.30000001192092896,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "thickness": {
+   "label": "Thickness",
+   "value": "0.00%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "-100.0",
+    "100.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "stereo_width": {
+   "label": "Stereo Width",
+   "value": "70.00%",
+   "raw": 0.5833333134651184,
+   "units": "%",
+   "range": [
+    "0.0",
+    "120.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "ducking": {
+   "label": "Ducking",
+   "value": "0.00 dB",
+   "raw": 0.0,
+   "units": "dB",
+   "range": [
+    "0.0",
+    "48.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "mix": {
+   "label": "Mix",
+   "value": "22.5%",
+   "raw": 0.22500869631767273,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "lock_mix": {
+   "label": "Lock Mix",
+   "value": "Unlocked",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "freeze": {
+   "label": "Freeze",
+   "value": "Freeze Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "auto_gate": {
+   "label": "Auto Gate",
+   "value": "250.0 ms",
+   "raw": 0.25,
+   "units": "None",
+   "range": [
+    "0.0",
+    "999.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "auto_gate_enabled": {
+   "label": "Auto Gate Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "auto_gate_offset": {
+   "label": "Auto Gate Offset",
+   "value": "100%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "50.0",
+    "200.0",
+    "None"
+   ],
+   "n_valid": 558
+  },
+  "auto_gate_sync": {
+   "label": "Auto Gate Sync",
+   "value": "Free",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "predelay": {
+   "label": "Predelay",
+   "value": "0.645 ms",
+   "raw": 0.06452777981758118,
+   "units": "ms",
+   "range": [
+    "0.0",
+    "500.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "predelay_offset": {
+   "label": "Predelay Offset",
+   "value": "100%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "50.0",
+    "200.0",
+    "None"
+   ],
+   "n_valid": 558
+  },
+  "predelay_sync": {
+   "label": "Predelay Sync",
+   "value": "Free",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "decay_eq_band_1_used": {
+   "label": "Decay EQ Band 1 Used",
+   "value": "Used",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_1_enabled": {
+   "label": "Decay EQ Band 1 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_1_frequency": {
+   "label": "Decay EQ Band 1 Frequency",
+   "value": "15.000 Hz",
+   "raw": 0.050642840564250946,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_1_rate": {
+   "label": "Decay EQ Band 1 Rate",
+   "value": "75.00%",
+   "raw": 0.6462405920028687,
+   "units": "%",
+   "range": [
+    "12.5",
+    "200.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_1_q": {
+   "label": "Decay EQ Band 1 Q",
+   "value": "0.450",
+   "raw": 0.3667258024215698,
+   "units": "None",
+   "range": [
+    "0.05",
+    "1.0",
+    "None"
+   ],
+   "n_valid": 417
+  },
+  "decay_eq_band_1_shape": {
+   "label": "Decay EQ Band 1 Shape",
+   "value": "Low Shelf",
+   "raw": 0.3333333432674408,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "decay_eq_band_1_speakers": {
+   "label": "Decay EQ Band 1 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "decay_eq_band_2_used": {
+   "label": "Decay EQ Band 2 Used",
+   "value": "Used",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_2_enabled": {
+   "label": "Decay EQ Band 2 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_2_frequency": {
+   "label": "Decay EQ Band 2 Frequency",
+   "value": "2200.0 Hz",
+   "raw": 0.6736673712730408,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_2_rate": {
+   "label": "Decay EQ Band 2 Rate",
+   "value": "77.00%",
+   "raw": 0.6557325720787048,
+   "units": "%",
+   "range": [
+    "12.5",
+    "200.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_2_q": {
+   "label": "Decay EQ Band 2 Q",
+   "value": "0.250",
+   "raw": 0.2686218023300171,
+   "units": "None",
+   "range": [
+    "0.05",
+    "20.0",
+    "None"
+   ],
+   "n_valid": 917
+  },
+  "decay_eq_band_2_shape": {
+   "label": "Decay EQ Band 2 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "decay_eq_band_2_speakers": {
+   "label": "Decay EQ Band 2 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "decay_eq_band_3_used": {
+   "label": "Decay EQ Band 3 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_3_enabled": {
+   "label": "Decay EQ Band 3 Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_3_frequency": {
+   "label": "Decay EQ Band 3 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_3_rate": {
+   "label": "Decay EQ Band 3 Rate",
+   "value": "100.0%",
+   "raw": 0.75,
+   "units": "%",
+   "range": [
+    "12.5",
+    "200.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_3_q": {
+   "label": "Decay EQ Band 3 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.05",
+    "20.0",
+    "None"
+   ],
+   "n_valid": 917
+  },
+  "decay_eq_band_3_shape": {
+   "label": "Decay EQ Band 3 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "decay_eq_band_3_speakers": {
+   "label": "Decay EQ Band 3 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "decay_eq_band_4_used": {
+   "label": "Decay EQ Band 4 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_4_enabled": {
+   "label": "Decay EQ Band 4 Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_4_frequency": {
+   "label": "Decay EQ Band 4 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_4_rate": {
+   "label": "Decay EQ Band 4 Rate",
+   "value": "100.0%",
+   "raw": 0.75,
+   "units": "%",
+   "range": [
+    "12.5",
+    "200.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_4_q": {
+   "label": "Decay EQ Band 4 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.05",
+    "20.0",
+    "None"
+   ],
+   "n_valid": 917
+  },
+  "decay_eq_band_4_shape": {
+   "label": "Decay EQ Band 4 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "decay_eq_band_4_speakers": {
+   "label": "Decay EQ Band 4 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "decay_eq_band_5_used": {
+   "label": "Decay EQ Band 5 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_5_enabled": {
+   "label": "Decay EQ Band 5 Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_5_frequency": {
+   "label": "Decay EQ Band 5 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_5_rate": {
+   "label": "Decay EQ Band 5 Rate",
+   "value": "100.0%",
+   "raw": 0.75,
+   "units": "%",
+   "range": [
+    "12.5",
+    "200.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_5_q": {
+   "label": "Decay EQ Band 5 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.05",
+    "20.0",
+    "None"
+   ],
+   "n_valid": 917
+  },
+  "decay_eq_band_5_shape": {
+   "label": "Decay EQ Band 5 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "decay_eq_band_5_speakers": {
+   "label": "Decay EQ Band 5 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "decay_eq_band_6_used": {
+   "label": "Decay EQ Band 6 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_6_enabled": {
+   "label": "Decay EQ Band 6 Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "decay_eq_band_6_frequency": {
+   "label": "Decay EQ Band 6 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_6_rate": {
+   "label": "Decay EQ Band 6 Rate",
+   "value": "100.0%",
+   "raw": 0.75,
+   "units": "%",
+   "range": [
+    "12.5",
+    "200.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "decay_eq_band_6_q": {
+   "label": "Decay EQ Band 6 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.05",
+    "20.0",
+    "None"
+   ],
+   "n_valid": 917
+  },
+  "decay_eq_band_6_shape": {
+   "label": "Decay EQ Band 6 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 4
+  },
+  "decay_eq_band_6_speakers": {
+   "label": "Decay EQ Band 6 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "post_eq_band_1_used": {
+   "label": "Post EQ Band 1 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_1_enabled": {
+   "label": "Post EQ Band 1 Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_1_frequency": {
+   "label": "Post EQ Band 1 Frequency",
+   "value": "2000.0 Hz",
+   "raw": 0.6617629528045654,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_1_gain": {
+   "label": "Post EQ Band 1 Gain",
+   "value": "-2.00 dB",
+   "raw": 0.46666666865348816,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_1_q": {
+   "label": "Post EQ Band 1 Q",
+   "value": "2.000",
+   "raw": 0.5939509272575378,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "post_eq_band_1_shape": {
+   "label": "Post EQ Band 1 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_1_slope": {
+   "label": "Post EQ Band 1 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.25,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_1_stereo_placement": {
+   "label": "Post EQ Band 1 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_1_speakers": {
+   "label": "Post EQ Band 1 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "post_eq_band_2_used": {
+   "label": "Post EQ Band 2 Used",
+   "value": "Used",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_2_enabled": {
+   "label": "Post EQ Band 2 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_2_frequency": {
+   "label": "Post EQ Band 2 Frequency",
+   "value": "12000 Hz",
+   "raw": 0.885554850101471,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_2_gain": {
+   "label": "Post EQ Band 2 Gain",
+   "value": "-2.00 dB",
+   "raw": 0.46666666865348816,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_2_q": {
+   "label": "Post EQ Band 2 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "post_eq_band_2_shape": {
+   "label": "Post EQ Band 2 Shape",
+   "value": "High Cut",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_2_slope": {
+   "label": "Post EQ Band 2 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.25,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_2_stereo_placement": {
+   "label": "Post EQ Band 2 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_2_speakers": {
+   "label": "Post EQ Band 2 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "post_eq_band_3_used": {
+   "label": "Post EQ Band 3 Used",
+   "value": "Used",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_3_enabled": {
+   "label": "Post EQ Band 3 Enabled",
+   "value": "Enabled",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_3_frequency": {
+   "label": "Post EQ Band 3 Frequency",
+   "value": "600.00 Hz",
+   "raw": 0.5113860964775085,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_3_gain": {
+   "label": "Post EQ Band 3 Gain",
+   "value": "-4.50 dB",
+   "raw": 0.42500001192092896,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_3_q": {
+   "label": "Post EQ Band 3 Q",
+   "value": "0.500",
+   "raw": 0.40604910254478455,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "post_eq_band_3_shape": {
+   "label": "Post EQ Band 3 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_3_slope": {
+   "label": "Post EQ Band 3 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.25,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_3_stereo_placement": {
+   "label": "Post EQ Band 3 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_3_speakers": {
+   "label": "Post EQ Band 3 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "post_eq_band_4_used": {
+   "label": "Post EQ Band 4 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_4_enabled": {
+   "label": "Post EQ Band 4 Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_4_frequency": {
+   "label": "Post EQ Band 4 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_4_gain": {
+   "label": "Post EQ Band 4 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_4_q": {
+   "label": "Post EQ Band 4 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "post_eq_band_4_shape": {
+   "label": "Post EQ Band 4 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_4_slope": {
+   "label": "Post EQ Band 4 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.25,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_4_stereo_placement": {
+   "label": "Post EQ Band 4 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_4_speakers": {
+   "label": "Post EQ Band 4 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "post_eq_band_5_used": {
+   "label": "Post EQ Band 5 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_5_enabled": {
+   "label": "Post EQ Band 5 Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_5_frequency": {
+   "label": "Post EQ Band 5 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_5_gain": {
+   "label": "Post EQ Band 5 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_5_q": {
+   "label": "Post EQ Band 5 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "post_eq_band_5_shape": {
+   "label": "Post EQ Band 5 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_5_slope": {
+   "label": "Post EQ Band 5 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.25,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_5_stereo_placement": {
+   "label": "Post EQ Band 5 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_5_speakers": {
+   "label": "Post EQ Band 5 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "post_eq_band_6_used": {
+   "label": "Post EQ Band 6 Used",
+   "value": "Unused",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_6_enabled": {
+   "label": "Post EQ Band 6 Enabled",
+   "value": "Disabled",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "post_eq_band_6_frequency": {
+   "label": "Post EQ Band 6 Frequency",
+   "value": "1000.0 Hz",
+   "raw": 0.5751884579658508,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "30000.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_6_gain": {
+   "label": "Post EQ Band 6 Gain",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-30.0",
+    "30.0",
+    "0.06"
+   ],
+   "n_valid": 1001
+  },
+  "post_eq_band_6_q": {
+   "label": "Post EQ Band 6 Q",
+   "value": "1.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "0.025",
+    "40.0",
+    "None"
+   ],
+   "n_valid": 882
+  },
+  "post_eq_band_6_shape": {
+   "label": "Post EQ Band 6 Shape",
+   "value": "Bell",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_6_slope": {
+   "label": "Post EQ Band 6 Slope",
+   "value": "12 dB/oct",
+   "raw": 0.25,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_6_stereo_placement": {
+   "label": "Post EQ Band 6 Stereo Placement",
+   "value": "Stereo",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 5
+  },
+  "post_eq_band_6_speakers": {
+   "label": "Post EQ Band 6 Speakers",
+   "value": "All (excl. LFE)",
+   "raw": 0.06666667014360428,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 16
+  },
+  "decay_rate_tilt": {
+   "label": "Decay Rate Tilt",
+   "value": "Balanced",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "distance_tilt": {
+   "label": "Distance Tilt",
+   "value": "Balanced",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "brightness_tilt": {
+   "label": "Brightness Tilt",
+   "value": "Balanced",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "character_tilt": {
+   "label": "Character Tilt",
+   "value": "Balanced",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "thickness_tilt": {
+   "label": "Thickness Tilt",
+   "value": "Balanced",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "stereo_width_tilt": {
+   "label": "Stereo Width Tilt",
+   "value": "Balanced",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "ducking_tilt": {
+   "label": "Ducking Tilt",
+   "value": "Balanced",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "mix_tilt": {
+   "label": "Mix Tilt",
+   "value": "Balanced",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "predelay_tilt": {
+   "label": "Predelay Tilt",
+   "value": "Balanced",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "lfe_level": {
+   "label": "LFE Level",
+   "value": "-INF dB",
+   "raw": 0.0,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "6.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "center_level": {
+   "label": "Center Level",
+   "value": "0.00 dB",
+   "raw": 0.800000011920929,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "6.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "top_level": {
+   "label": "Top Level",
+   "value": "0.00 dB",
+   "raw": 0.800000011920929,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "6.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "surround_cross_feed": {
+   "label": "Surround Cross Feed",
+   "value": "100%",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "200.0",
+    "None"
+   ],
+   "n_valid": 601
+  },
+  "input_level": {
+   "label": "Input Level",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "input_pan": {
+   "label": "Input Pan",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "output_level": {
+   "label": "Output Level",
+   "value": "0.00 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "36.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "output_pan": {
+   "label": "Output Pan",
+   "value": "0.000",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-1.0",
+    "1.0",
+    "0.002"
+   ],
+   "n_valid": 1001
+  },
+  "bypass": {
+   "label": "Bypass",
+   "value": "Not Bypassed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "analyzer_mode": {
+   "label": "Analyzer Mode",
+   "value": "Reverb+Post",
+   "raw": 1.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "display_range": {
+   "label": "Display Range",
+   "value": "18 dB",
+   "raw": 0.5,
+   "units": "dB",
+   "range": [
+    "9.0",
+    "30.0",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "midi_state": {
+   "label": "Midi State",
+   "value": "0",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "0.0",
+    "1.0",
+    "1.0"
+   ],
+   "n_valid": 2
+  },
+  "host_bypass": {
+   "label": "Host Bypass",
+   "value": "Not Bypassed",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 2
+  },
+  "internal": {
+   "label": "Internal",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "midi_cc": {
+   "label": "MIDI CC",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "pitch_bend": {
+   "label": "Pitch Bend",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  },
+  "channel_pressure": {
+   "label": "Channel Pressure",
+   "value": "-",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 1
+  }
+ },
+ "out_rms_db": -20.95476531982422,
+ "in_rms_db": -20.43239402770996,
+ "click_at": 2400
+}

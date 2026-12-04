@@ -1,0 +1,311 @@
+{
+ "name": "Ozone 12 Imager",
+ "load_s": 0.5,
+ "is_effect": true,
+ "latency": 0,
+ "params": {
+  "gain_input_l_locked_db": {
+   "label": "GAIN: Input L (Locked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "gain_input_l_unlocked_db": {
+   "label": "GAIN: Input L (Unlocked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "gain_input_r_unlocked_db": {
+   "label": "GAIN: Input R (Unlocked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "gain_output_l_locked_db": {
+   "label": "GAIN: Output L (Locked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "gain_output_l_unlocked_db": {
+   "label": "GAIN: Output L (Unlocked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "gain_output_r_unlocked_db": {
+   "label": "GAIN: Output R (Unlocked)",
+   "value": "0.00",
+   "raw": 0.9350649118423462,
+   "units": "dB",
+   "range": [
+    "-144.0",
+    "10.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "global_bypass": {
+   "label": "Global Bypass",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "img_bypass": {
+   "label": "IMG: Bypass",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "img_global_amount": {
+   "label": "IMG: Global Amount",
+   "value": "100.00",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "img_stereo_main_enable_stereoizer": {
+   "label": "IMG: Stereo/Main Enable Stereoizer",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "img_stereo_main_stereoizer_delay_ms": {
+   "label": "IMG: Stereo/Main Stereoizer Delay",
+   "value": "6.00",
+   "raw": 0.2631579041481018,
+   "units": "ms",
+   "range": [
+    "1.0",
+    "20.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "img_stereo_main_band_1_width_percent": {
+   "label": "IMG: Stereo/Main Band 1 Width Percent",
+   "value": "0.00",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-100.0",
+    "100.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "img_stereo_main_band_2_width_percent": {
+   "label": "IMG: Stereo/Main Band 2 Width Percent",
+   "value": "0.00",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-100.0",
+    "100.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "img_stereo_main_band_3_width_percent": {
+   "label": "IMG: Stereo/Main Band 3 Width Percent",
+   "value": "0.00",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-100.0",
+    "100.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "img_stereo_main_band_4_width_percent": {
+   "label": "IMG: Stereo/Main Band 4 Width Percent",
+   "value": "0.00",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-100.0",
+    "100.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "img_stereo_main_recover_sides_gain_db": {
+   "label": "IMG: Stereo/Main Recover Sides Gain",
+   "value": "0.00",
+   "raw": 0.9581429958343506,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "12.0",
+    "None"
+   ],
+   "n_valid": 938
+  },
+  "img_stereo_main_bypass": {
+   "label": "IMG: Stereo/Main Bypass",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "img_aux_enable_stereoizer": {
+   "label": "IMG: Aux Enable Stereoizer",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  },
+  "img_aux_stereoizer_delay_ms": {
+   "label": "IMG: Aux Stereoizer Delay",
+   "value": "6.00",
+   "raw": 0.2631579041481018,
+   "units": "ms",
+   "range": [
+    "1.0",
+    "20.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "img_aux_band_1_width_percent": {
+   "label": "IMG: Aux Band 1 Width Percent",
+   "value": "0.00",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-100.0",
+    "100.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "img_aux_band_2_width_percent": {
+   "label": "IMG: Aux Band 2 Width Percent",
+   "value": "0.00",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-100.0",
+    "100.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "img_aux_band_3_width_percent": {
+   "label": "IMG: Aux Band 3 Width Percent",
+   "value": "0.00",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-100.0",
+    "100.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "img_aux_band_4_width_percent": {
+   "label": "IMG: Aux Band 4 Width Percent",
+   "value": "0.00",
+   "raw": 0.5,
+   "units": "None",
+   "range": [
+    "-100.0",
+    "100.0",
+    "0.2"
+   ],
+   "n_valid": 1001
+  },
+  "img_aux_recover_sides_gain_db": {
+   "label": "IMG: Aux Recover Sides Gain",
+   "value": "0.00",
+   "raw": 0.9581429958343506,
+   "units": "dB",
+   "range": [
+    "-inf",
+    "12.0",
+    "None"
+   ],
+   "n_valid": 938
+  },
+  "img_aux_bypass": {
+   "label": "IMG: Aux Bypass",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  }
+ },
+ "out_rms_db": -20.43239402770996,
+ "in_rms_db": -20.43239402770996,
+ "click_at": 2400
+}

@@ -1,0 +1,90 @@
+CON_7089 21.70 22.50 1.24 0.50 0.45 [20 S4 F4 C4 E4 H4] Captain (A patch, CAT logo) red jersey stickhandling toward camera, fa
+CON_7089 15.20 16.00 1.03 0.50 0.49 [20 S4 F4 C4 E4 H4] Newman #20 skating hard with stick, number readable, clear background
+CON_7082 26.70 27.50 1.0 0.50 0.50 [20 S4 F4 C4 E4 H4] Red #58 skating hard, large in frame, moving toward the camera on the 
+CON_7116 73.70 74.50 1.24 0.40 0.60 [20 S4 F4 C4 E4 H4] Red Junior Cat skating hard toward the camera with stick, close and ce
+CON_7113 27.70 28.50 1.35 0.46 0.63 [20 S4 F4 C4 E4 H4] Red #9 GILLAN (name readable) skating toward camera with puck
+CON_7144 8.20 9.00 1.35 0.37 0.44 [20 S4 F4 C4 E4 H4] Red #86 ISREL skating away with stick, name and number readable, clean
+CON_7139 7.70 8.50 1.35 0.57 0.44 [20 S4 F4 C4 E4 H4] Red #13 skating hard toward the camera with stick in hand, large and c
+CON_7138 37.70 38.50 1.35 0.45 0.60 [20 S4 F4 C4 E4 H4] Red #20 in a full-stride skate across clean open ice, number partly vi
+CON_7153 24.20 25.00 1.35 0.57 0.39 [20 S5 F4 C4 E3 H4] Red #86 KOKORIN skating away across the ice, name and number clearly r
+CON_7171 25.70 26.50 1.27 0.61 0.39 [20 S4 F4 C4 E4 H4] Red #61 (WHITE) skating toward camera at mid-stride, large in frame
+CON_7180 13.20 14.00 1.35 0.63 0.44 [20 S4 F4 C4 E4 H4] Red #18 Junior Cat skating hard toward camera with stick raised, face 
+CON_7168 46.70 47.50 1.24 0.49 0.55 [20 S4 F4 C4 E4 H4] Red #22 captain skating hard, leaning forward with stick, coming towar
+CON_7191 26.70 27.50 1.24 0.60 0.55 [20 S5 F4 C3 E4 H4] Red #59 VALLEE skating hard toward the right side of the frame, large 
+CON_7077 28.20 29.00 1.24 0.40 0.57 [19 S4 F3 C4 E4 H4] Red #61 WHITE skating hard after the puck, body large in the frame, pu
+CON_7089 5.70 6.50 1.03 0.50 0.50 [19 S4 F3 C4 E4 H4] Red player (CAT logo) skating toward camera, helmet and face visible, 
+CON_7079 2.70 3.50 1.0 0.50 0.50 [19 S5 F4 C4 E3 H3] MORRIS #58 large and sharp from behind, name and number crisp, skating
+CON_7088 13.70 14.50 1.0 0.50 0.50 [19 S4 F3 C4 E4 H4] Red #86 skating hard toward the camera with helmet and JR CATS crest, 
+CON_7117 18.70 19.50 1.35 0.50 0.50 [19 S4 F4 C4 E3 H4] Red #20 NEWMAN skating toward the camera, helmet and number clearly vi
+CON_7123 14.70 15.50 1.35 0.63 0.55 [19 S4 F4 C4 E3 H4] Red #59 VALLEE in profile, skating with the puck along the boards, cle
+CON_7114 13.20 14.00 1.35 0.42 0.63 [19 S4 F4 C3 E4 H4] Red #61 WHITE skating hard toward camera, name and number readable, st
+CON_7109 14.20 15.00 1.35 0.37 0.63 [19 S4 F4 C3 E4 H4] Red #18 Kirchner in a close battle with white #74 near the camera, sti
+CON_7109 26.70 27.50 1.35 0.44 0.58 [19 S4 F4 C3 E4 H4] Red #18 Kirchner big in frame, battling white #65 at the boards with t
+CON_7120 20.70 21.50 1.35 0.50 0.60 [19 S4 F4 C3 E4 H4] Red #57 FURCI skating hard toward the camera across the ice, name and 
+CON_7113 9.20 10.00 1.24 0.42 0.60 [19 S4 F4 C4 E3 H4] Red #10 BUZZARD (name readable) skating toward camera, lower half of f
+CON_7111 28.70 29.50 1.35 0.43 0.57 [19 S4 F4 C4 E3 H4] Red 24 LOBRACH skating hard toward the camera at left-center, name and
+CON_7140 29.20 30.00 1.35 0.63 0.50 [19 S4 F3 C4 E4 H4] Red player in a clear, unobstructed frame skating toward the camera at
+CON_7140 13.70 14.50 1.35 0.41 0.55 [19 S4 F4 C4 E3 H4] Red #27 skating straight toward the camera in open ice with the stick 
+CON_7158 11.20 12.00 1.35 0.37 0.59 [19 S4 F4 C4 E3 H4] Single red Junior Cat (CATS crest on chest, helmet and gloves, stick i
+CON_7139 23.20 24.00 1.35 0.37 0.42 [19 S4 F4 C5 E3 H3] Red #27 or #22 skating with stick in open ice, clean background
+CON_7138 30.70 31.50 1.35 0.40 0.63 [19 S4 F4 C3 E4 H4] Red #20 NEWMAN skating hard with stick, name readable
+CON_7153 22.20 23.00 1.35 0.63 0.53 [19 S4 F4 C3 E4 H4] Red #86 KOKORIN skating toward camera with stick, number readable, goa
+CON_7153 32.70 33.50 1.35 0.63 0.44 [19 S4 F3 C4 E4 H4] Red #24 LORBACH coming toward camera with stick, helmet and cage visib
+CON_7173 10.70 11.50 1.24 0.40 0.60 [19 S4 F4 C3 E4 H4] Red #18 skating straight toward the camera with stick, helmet and jers
+CON_7174 16.70 17.50 1.24 0.55 0.50 [19 S4 F4 C4 E3 H4] Red #58 (Morris) skating hard toward the camera at mid-ice, helmet and
+CON_7175 8.20 9.00 1.24 0.40 0.42 [19 S4 F4 C4 E3 H4] Red #20 (NEWMAN) skating close to camera, number readable, clean open 
+CON_7175 19.20 20.00 1.35 0.39 0.63 [19 S4 F4 C3 E4 H4] Red #8 (GILLAN) in close, name and number readable, next to a red team
+CON_7177 23.70 24.50 1.32 0.38 0.40 [19 S4 F3 C4 E4 H4] Red #13 SHOOTS in a stick-and-body battle with a white #47 at close ra
+CON_7166 44.20 45.00 1.24 0.40 0.52 [19 S4 F4 C4 E3 H4] Kirchner #18 skating across the ice, number and name readable, clean b
+CON_7166 2.70 3.50 1.13 0.56 0.53 [19 S4 F3 C4 E4 H4] Kirchner #18 skating hard across the frame, legs in motion blur, stick
+CON_7172 43.20 44.00 1.35 0.44 0.42 [19 S4 F4 C4 E3 H4] Red #22 LAGERS skating with a stick, name and number readable, moving 
+CON_7191 23.20 24.00 1.35 0.63 0.50 [19 S4 F4 C4 E3 H4] Red #56 CARPENTER skating across the goal mouth with stick, clean back
+CON_7077 26.20 27.00 1.0 0.50 0.50 [18 S4 F3 C3 E4 H4] Red Cats player in motion with the puck, close, leaning in and handlin
+CON_7085 12.70 13.50 1.03 0.51 0.49 [18 S4 F4 C2 E4 H4] Red #59 VALLEE (name and number readable) in the foreground, skating p
+CON_7087 15.70 16.50 1.0 0.50 0.50 [18 S4 F4 C4 E3 H3] Red #18 KIRCHNER skating away from camera with stick, name and number 
+CON_7089 24.20 25.00 1.24 0.60 0.50 [18 S4 F4 C3 E4 H3] Newman #20 carrying the puck away from camera at right edge, number re
+CON_7082 39.70 40.50 1.0 0.50 0.50 [18 S4 F4 C4 E3 H3] Red Junior Cat in visor skating with stick across the ice, large and c
+CON_7086 11.70 12.50 1.24 0.46 0.40 [18 S4 F3 C3 E4 H4] #24 red jersey skating straight toward the camera, large in frame, num
+CON_7086 8.20 9.00 1.35 0.37 0.37 [18 S4 F3 C3 E4 H4] #58 Morris skating toward the camera with #77 Verges behind him, numbe
+CON_7110 3.70 4.50 1.03 0.49 0.51 [18 S4 F3 C4 E3 H4] Red #86 mid-stride, skating across the frame with stick, number 86 rea
+CON_7117 24.20 25.00 1.35 0.50 0.55 [18 S4 F3 C3 E4 H4] Red #58 MORRIS in the foreground with his back to the camera, number r
+CON_7123 12.70 13.50 1.35 0.57 0.63 [18 S4 F4 C2 E4 H4] Red #59 VALLEE in the foreground, skating toward the camera with the n
+CON_7123 17.70 18.50 1.35 0.63 0.60 [18 S4 F4 C4 E3 H3] Red #59 VALLEE skating with the stick along the glass, full body in fr
+CON_7116 29.70 30.50 1.35 0.55 0.54 [18 S3 F4 C5 E3 H3] #18 Kirchner skating away on clean ice, stick out
+CON_7111 52.20 53.00 1.35 0.37 0.55 [18 S4 F3 C3 E4 H4] Red 24 LOBRACH beside a green player who has gone down on the ice at l
+CON_7145 3.20 4.00 1.35 0.37 0.50 [18 S4 F4 C4 E3 H3] Red Junior Cat (number not readable) skating toward the camera in a re
+CON_7148 9.20 10.00 1.35 0.63 0.62 [18 S4 F4 C4 E3 H3] Red-jersey Junior Cat with navy shorts and stick, standing or skating 
+CON_7142 20.70 21.50 1.35 0.47 0.42 [18 S4 F3 C3 E4 H4] Red #10 skating hard across the ice with stick, large in frame, white 
+CON_7142 13.20 14.00 1.24 0.47 0.60 [18 S4 F3 C3 E4 H4] Red #27 driving toward the camera with stick, helmet visible, a second
+CON_7136 24.20 25.00 1.35 0.37 0.63 [18 S4 F4 C3 E3 H4] Red #5 MCGEE skating toward camera, name and number readable
+CON_7121 5.20 6.00 1.35 0.37 0.60 [18 S4 F4 C4 E3 H3] Red #22 skating hard across open ice, stick in hand, large in frame, c
+CON_7121 85.20 86.00 1.35 0.63 0.37 [18 S4 F3 C3 E4 H4] Red #86 skating across the ice with a white #22 opponent behind him
+CON_7141 18.70 19.50 1.35 0.46 0.50 [18 S3 F4 C4 E4 H3] Red Junior Cat skater with stick, skating hard across the ice, helmet 
+CON_7137 13.20 14.00 1.35 0.37 0.48 [18 S4 F4 C4 E3 H3] Red #86 Bokofin skating across the net front, face and number readable
+CON_7139 28.20 29.00 1.24 0.40 0.60 [18 S4 F4 C3 E3 H4] Red #13 skating forward with stick, big and sharp in the lower half of
+CON_7167 4.20 5.00 1.35 0.39 0.63 [18 S4 F3 C3 E4 H4] Red Junior Cat skater with helmet, gloves and stick coming toward the 
+CON_7174 21.70 22.50 1.35 0.63 0.60 [18 S4 F3 C3 E4 H4] Red #58 driving forward with stick low, coming toward the camera at th
+CON_7174 25.20 26.00 1.32 0.38 0.62 [18 S4 F3 C3 E4 H4] Red #58 MORRIS (name readable) in a battle at the front of a scrum wit
+CON_7171 24.20 25.00 1.35 0.37 0.45 [18 S4 F4 C4 E3 H3] Red #61 skating hard with stick, clean single subject
+CON_7171 5.70 6.50 1.35 0.37 0.58 [18 S4 F4 C3 E4 H3] Red player skating toward camera on the ice, bench-side rink view
+CON_7179 11.20 12.00 1.17 0.57 0.43 [18 S4 F3 C3 E4 H4] Red #18 (KIRCHNER) mid-stride with stick, skating across the frame in 
+CON_7177 27.20 28.00 1.35 0.37 0.37 [18 S4 F4 C4 E3 H3] Red #13 SHOOTS skating toward the camera at the left third, name and n
+CON_7177 39.70 40.50 1.24 0.45 0.52 [18 S4 F4 C4 E3 H3] Red #88 (partly readable) skating with the puck in the centre-left, st
+CON_7166 25.70 26.50 1.35 0.47 0.54 [18 S4 F3 C4 E3 H4] Kirchner #18 skating toward the camera-left, name and number readable,
+CON_7187 9.70 10.50 1.03 0.49 0.49 [18 S5 F4 C3 E3 H3] Red #5 McGEE seen from behind, skating hard toward the top of the fram
+CON_7181 21.70 22.50 1.35 0.63 0.43 [18 S4 F4 C4 E3 H3] Red #20 skating toward the camera on the right side of frame, full fig
+CON_7172 57.20 58.00 1.35 0.63 0.63 [18 S4 F3 C3 E4 H4] Red #5 McGee skating hard in the foreground, toward the camera side, w
+CON_7155 6.70 7.50 1.35 0.58 0.63 [18 S4 F4 C4 E3 H3] Red #86 Jokorin skating away from camera across open ice, name and num
+CON_7155 19.70 20.50 1.35 0.42 0.63 [18 S4 F4 C4 E3 H3] Red #96 Israel skating away from camera with stick, name and number cl
+CON_7155 23.20 24.00 1.35 0.37 0.50 [18 S4 F3 C3 E4 H4] Red #22 Lagos skating toward camera with stick, name readable
+CON_7155 44.70 45.50 1.35 0.56 0.45 [18 S4 F4 C3 E3 H4] Red #86 Jokorin skating away with stick, name and number readable, Bap
+CON_7182 12.20 13.00 1.35 0.63 0.50 [18 S3 F4 C3 E4 H4] #66 Bilotta skating in the foreground next to #27 near the red goalie 
+CON_7182 16.20 17.00 1.35 0.42 0.42 [18 S3 F3 C3 E5 H4] Red player in a close battle with white #23 in front of the net
+CON_7182 33.20 34.00 1.35 0.50 0.50 [18 S4 F4 C4 E3 H3] #66 Bilotta skating toward camera with stick, clean ice
+CON_7182 48.20 49.00 1.35 0.37 0.45 [18 S4 F3 C3 E4 H4] Red skater (number not readable) driving hard across the ice mid-strid
+CON_7188 18.20 19.00 1.35 0.37 0.63 [18 S4 F4 C2 E4 H4] Red skater (number partly visible) skating straight toward camera at b
+CON_7091 2.20 3.00 1.0 0.50 0.50 [17 S4 F3 C3 E4 H3] Red-jersey Junior Cat with dark helmet and cage skating toward the cam
+CON_7078 8.70 9.50 1.35 0.53 0.45 [17 S4 F3 C4 E3 H3] #27 ROSENBLATT in front of the goal, back to the camera, number and na
+CON_7087 29.20 30.00 1.0 0.50 0.50 [17 S4 F4 C3 E3 H3] Red player WHITE 61 skating across the frame with stick, number and na
+CON_7082 28.70 29.50 1.35 0.45 0.50 [17 S3 F4 C4 E3 H3] Red #57 Furci skating toward the camera, helmet and name readable
+CON_7108 11.20 12.00 1.11 0.45 0.45 [17 S4 F3 C4 E3 H3] Red-jersey skater with stick coming up the ice, full body visible, num

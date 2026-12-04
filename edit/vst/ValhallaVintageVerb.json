@@ -1,0 +1,227 @@
+{
+ "name": "ValhallaVintageVerb",
+ "load_s": 1.59,
+ "is_effect": true,
+ "latency": 0,
+ "params": {
+  "mix": {
+   "label": "Mix",
+   "value": "100.0 %",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "predelay": {
+   "label": "PreDelay",
+   "value": "20.00 ms",
+   "raw": 0.25,
+   "units": "ms",
+   "range": [
+    "0.0",
+    "500.0",
+    "None"
+   ],
+   "n_valid": 985
+  },
+  "decay": {
+   "label": "Decay",
+   "value": "4.00 s",
+   "raw": 0.42048031091690063,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 817
+  },
+  "size": {
+   "label": "Size",
+   "value": "100.0 %",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "attack": {
+   "label": "Attack",
+   "value": "50.0 %",
+   "raw": 0.5,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "bassmult": {
+   "label": "BassMult",
+   "value": "1.50 X",
+   "raw": 0.6230387687683105,
+   "units": "X",
+   "range": [
+    "0.25",
+    "4.0",
+    "0.01"
+   ],
+   "n_valid": 376
+  },
+  "bassxover": {
+   "label": "BassXover",
+   "value": "300 Hz",
+   "raw": 0.3810649514198303,
+   "units": "Hz",
+   "range": [
+    "100.0",
+    "10000.0",
+    "None"
+   ],
+   "n_valid": 524
+  },
+  "highshelf": {
+   "label": "HighShelf",
+   "value": "-24.00 dB",
+   "raw": 0.0,
+   "units": "dB",
+   "range": [
+    "-24.0",
+    "0.0",
+    "None"
+   ],
+   "n_valid": 1001
+  },
+  "highfreq": {
+   "label": "HighFreq",
+   "value": "6000 Hz",
+   "raw": 0.5,
+   "units": "Hz",
+   "range": [
+    "100.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 919
+  },
+  "earlydiffusion": {
+   "label": "EarlyDiffusion",
+   "value": "100.0 %",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "latediffusion": {
+   "label": "LateDiffusion",
+   "value": "100.0 %",
+   "raw": 1.0,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "modrate": {
+   "label": "ModRate",
+   "value": "2.53 Hz",
+   "raw": 0.2454545646905899,
+   "units": "Hz",
+   "range": [
+    "0.1",
+    "10.0",
+    "0.01"
+   ],
+   "n_valid": 991
+  },
+  "moddepth": {
+   "label": "ModDepth",
+   "value": "38.0 %",
+   "raw": 0.3799999952316284,
+   "units": "%",
+   "range": [
+    "0.0",
+    "100.0",
+    "0.1"
+   ],
+   "n_valid": 1001
+  },
+  "highcut": {
+   "label": "HighCut",
+   "value": "8000 Hz",
+   "raw": 0.5905388593673706,
+   "units": "Hz",
+   "range": [
+    "100.0",
+    "20000.0",
+    "None"
+   ],
+   "n_valid": 919
+  },
+  "lowcut": {
+   "label": "LowCut",
+   "value": "10 Hz",
+   "raw": 0.0,
+   "units": "Hz",
+   "range": [
+    "10.0",
+    "1500.0",
+    "10.0"
+   ],
+   "n_valid": 150
+  },
+  "colormode": {
+   "label": "ColorMode",
+   "value": "seventies",
+   "raw": 0.3333333432674408,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 3
+  },
+  "reverbmode": {
+   "label": "ReverbMode",
+   "value": "Concert Hall",
+   "raw": 0.0416666679084301,
+   "units": "None",
+   "range": [
+    "None",
+    "None",
+    "None"
+   ],
+   "n_valid": 23
+  },
+  "bypass": {
+   "label": "Bypass",
+   "value": "Off",
+   "raw": 0.0,
+   "units": "None",
+   "range": [
+    "False",
+    "True",
+    "1"
+   ],
+   "n_valid": 2
+  }
+ },
+ "out_rms_db": -28.585147857666016,
+ "in_rms_db": -20.43239402770996,
+ "click_at": 5612
+}

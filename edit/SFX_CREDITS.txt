@@ -1,0 +1,166 @@
+Sound effects in JRCATS_hype_edit (v6)
+======================================
+All recordings were found through Openverse (openverse.org) and are CC0 1.0 (public domain dedication):
+no attribution is required; this list is kept as a courtesy and so each one can be found again.
+Files: the 128 kbps previews Openverse links to (hosted by Freesound).
+
+burst_ed096d23.mp3
+    "Nikon D800 sequence 5x.wav" by hmilleo - CC0 1.0
+    https://freesound.org/people/hmilleo/sounds/404843
+    used for: burstframe, shutter_big
+
+hockey_20fefc86.mp3
+    "hockey outdoor player checked into boards +stick fall.flac" by kyles - CC0 1.0
+    https://freesound.org/people/kyles/sounds/450716
+    used for: impact_hit
+
+impact_2e291c8c.mp3
+    "Cinematic Impact" by Rizzard - CC0 1.0
+    https://freesound.org/people/Rizzard/sounds/559387
+    used for: impact, impact_hit
+
+punch_2651c4ac.mp3
+    "body_hit.wav" by insanity54 - CC0 1.0
+    https://freesound.org/people/insanity54/sounds/276600
+    used for: thump
+
+punch_c5e1b337.mp3
+    "Punch impact sound.wav" by ms107 - CC0 1.0
+    https://freesound.org/people/ms107/sounds/266823
+    used for: impact, impact_hit
+
+riser_466dddae.mp3
+    "Loud Noise Riser" by daan56 - CC0 1.0
+    https://freesound.org/people/daan56/sounds/466433
+    used for: riser
+
+shut_043daf6b.mp3
+    "Nikon D750 single shoot.wav" by hmilleo - CC0 1.0
+    https://freesound.org/people/hmilleo/sounds/412543
+    used for: shutter_big
+
+shut_0bf26df4.mp3
+    "DSLR Shutter fast 003.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539131
+    used for: shutter
+
+shut_20cf9ceb.mp3
+    "DSLR Shutter fast 002.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539132
+    used for: shutter
+
+shut_318d3f9f.mp3
+    "DSLR Shutter fast 005.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539137
+    used for: shutter
+
+shut_6dc74f1c.mp3
+    "DSLR Shutter fast 007.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539135
+    used for: shutter
+
+shut_6eadd45a.mp3
+    "DSLR Shutter fast 004.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539138
+    used for: shutter
+
+shut_a989371c.mp3
+    "DSLR Shutter fast 001.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539133
+    used for: shutter
+
+shut_b3fe5e5a.mp3
+    "DSLR Shutter fast 006.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539136
+    used for: shutter
+
+sub_6bd636ed.mp3
+    "TGN Boom FX 01.wav" by TGN.LiveOrganism - CC0 1.0
+    https://freesound.org/people/TGN.LiveOrganism/sounds/608429
+    used for: impact, impact_hit
+
+whoosh_24b9c60c.mp3
+    "Swishes_13_fast.wav" by videofueralle - CC0 1.0
+    https://freesound.org/people/videofueralle/sounds/614151
+    used for: swell
+
+whoosh_30084be0.mp3
+    "swoosh.wav" by vacuumfan7072 - CC0 1.0
+    https://freesound.org/people/vacuumfan7072/sounds/264591
+    used for: swish
+
+whoosh_34ba7605.mp3
+    "Whoosh #1" by Kinoton - CC0 1.0
+    https://freesound.org/people/Kinoton/sounds/427823
+    used for: whoosh, whoosh_big
+
+whoosh_416a411f.mp3
+    "13th Whoosh Swing Sound" by qubodup - CC0 1.0
+    https://freesound.org/people/qubodup/sounds/60000
+    used for: swish
+
+whoosh_518ead89.mp3
+    "Fast Sword Swing Sound" by qubodup - CC0 1.0
+    https://freesound.org/people/qubodup/sounds/60004
+    used for: whoosh
+
+whoosh_99eb6767.mp3
+    "Backwards Whoosh" by SlavicMagic - CC0 1.0
+    https://freesound.org/people/SlavicMagic/sounds/446010
+    used for: suck
+
+whoosh_b7ae7822.mp3
+    "Swipe Whoosh" by qubodup - CC0 1.0
+    https://freesound.org/people/qubodup/sounds/60007
+    used for: whoosh
+
+whoosh_c13b364e.mp3
+    "swosh-08.flac - 'stick cutting air'" by qubodup - CC0 1.0
+    https://freesound.org/people/qubodup/sounds/59995
+    used for: swish
+
+whoosh_c1b6b14f.mp3
+    "Clean fast Swoosh.aiff" by Danjocross - CC0 1.0
+    https://freesound.org/people/Danjocross/sounds/507466
+    used for: whoosh, whoosh_big
+
+whoosh_d6290f9e.mp3
+    "Fast whoosh, bamboo swoosh through air, version 2" by zapsplat.com - CC0 1.0
+    https://freesound.org/people/zapsplat.com/sounds/719637
+    used for: swish
+
+How each one-shot in sfx\ was made
+----------------------------------
+burstframe__1    <- burst_ed096d23.mp3: frame at 0.400 s, high-pass 160 Hz, soft clip of the spikes
+burstframe__2    <- burst_ed096d23.mp3: frame at 0.653 s, high-pass 160 Hz, soft clip of the spikes
+burstframe__3    <- burst_ed096d23.mp3: frame at 0.905 s, high-pass 160 Hz, soft clip of the spikes
+burstframe__4    <- burst_ed096d23.mp3: frame at 1.157 s, high-pass 160 Hz, soft clip of the spikes
+burstframe__5    <- burst_ed096d23.mp3: frame at 1.410 s, high-pass 160 Hz, soft clip of the spikes
+impact__1        <- punch_c5e1b337.mp3, impact_2e291c8c.mp3, sub_6bd636ed.mp3: punch (front) + cinematic impact (body, cut before its echoes) at -6 dB + sub boom below 130 Hz at -12 dB, soft saturation
+impact_hit__1    <- hockey_20fefc86.mp3, punch_c5e1b337.mp3, impact_2e291c8c.mp3, sub_6bd636ed.mp3: player checked into the boards (1.205-1.86 s) + punch front at -5 dB + cinematic body at -6 dB + sub at -10 dB, soft saturation
+riser__1         <- riser_466dddae.mp3: 6.20-7.25 s slowed to 75 %, its stepped level evened out, one smooth rise drawn to the end, stops dead
+shutter__1       <- shut_a989371c.mp3: trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room
+shutter__2       <- shut_20cf9ceb.mp3: trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room
+shutter__3       <- shut_0bf26df4.mp3: trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room
+shutter__4       <- shut_6eadd45a.mp3: trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room
+shutter__5       <- shut_318d3f9f.mp3: trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room
+shutter__6       <- shut_b3fe5e5a.mp3: trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room
+shutter__7       <- shut_6dc74f1c.mp3: trimmed, high-pass 260 Hz, soft clip of the spikes, short fades, a trace of small room
+shutter_big__1   <- burst_ed096d23.mp3: 0.400-0.652 s, high-pass 160 Hz, soft clip of the spikes, short fades, a trace of small room
+shutter_big__2   <- shut_043daf6b.mp3: 0.180-0.420 s, high-pass 160 Hz, soft clip of the spikes, short fades, a trace of small room
+shutter_big__3   <- burst_ed096d23.mp3: 0.905-1.157 s, high-pass 160 Hz, soft clip of the spikes, short fades, a trace of small room
+suck__1          <- whoosh_99eb6767.mp3: last 0.3 s of a reversed whoosh, high-pass 250 Hz, +12 dB shelf above 1.5 kHz
+swell__1         <- whoosh_24b9c60c.mp3: soft swish, high-pass 400 Hz, +6 dB shelf above 3 kHz, slow fades, short room
+swish__1         <- whoosh_c13b364e.mp3: 0.00-0.21 s, high-pass 300 Hz, +10 dB shelf above 2 kHz
+swish__2         <- whoosh_d6290f9e.mp3: 0.02-0.20 s, high-pass 300 Hz, +8 dB shelf above 2 kHz
+swish__3         <- whoosh_30084be0.mp3: 0.06-0.18 s, high-pass 350 Hz, +12 dB shelf above 2 kHz
+swish__4         <- whoosh_416a411f.mp3: 0.06-0.27 s, high-pass 300 Hz, +10 dB shelf above 2 kHz
+thump__1         <- punch_2651c4ac.mp3: first hit only, low-pass 1.8 kHz
+whoosh__1        <- whoosh_c1b6b14f.mp3: 0.20-0.50 s, high-pass 220 Hz, +7 dB shelf above 2500 Hz
+whoosh__2        <- whoosh_34ba7605.mp3: 0.11-0.47 s, high-pass 220 Hz, +9 dB shelf above 2000 Hz
+whoosh__3        <- whoosh_518ead89.mp3: 0.00-0.31 s, high-pass 250 Hz, +10 dB shelf above 2000 Hz
+whoosh__4        <- whoosh_b7ae7822.mp3: 0.00-0.30 s, high-pass 250 Hz, +10 dB shelf above 2000 Hz
+whoosh_big__1    <- whoosh_34ba7605.mp3, whoosh_c1b6b14f.mp3: slowed to 60 % and 72 %, stacked on their peaks, high-pass 150 Hz, +8/+6 dB shelf
+
+Processing: scripts ov_prep.py (cutting, EQ, layering) and sfx6.py (placement on the cut, levels, limiter).
+Rebuild the mix:   python -I sfx6.py edl_v6.json audio\jrcats_clean.wav audio audio\sfx
