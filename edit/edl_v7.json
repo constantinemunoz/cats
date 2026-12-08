@@ -3,7 +3,7 @@
  "drop_frame": 458,
  "total_frames": 945,
  "fade_out_frames": 21,
- "audio": "edit/audio6r/mix.wav",
+ "audio": "C:/Users/const/AppData/Local/Temp/claude/s/770134434055/scratchpad/edit/audio6r/mix.wav",
  "song_start": 15.304233333333332,
  "shots": [
   {
@@ -967,7 +967,7 @@
   },
   {
    "src": "CON_7182",
-   "in": 16.14917,
+   "in": 16.14167,
    "zoom": 1.5,
    "cx": 0.6,
    "cy": 0.5,
@@ -1001,11 +1001,11 @@
     ],
     [
      7,
-     0.35
+     0.5
     ],
     [
      13,
-     0.35
+     0.5
     ],
     [
      17,

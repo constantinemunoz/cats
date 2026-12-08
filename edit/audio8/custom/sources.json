@@ -1,0 +1,226 @@
+{
+ "shutter__1": {
+  "files": [
+   "shut_a989371c.mp3"
+  ],
+  "processing": "trimmed to the shutter, high-pass 260 Hz, soft clip of the spikes, short fades"
+ },
+ "shutter__2": {
+  "files": [
+   "shut_20cf9ceb.mp3"
+  ],
+  "processing": "trimmed to the shutter, high-pass 260 Hz, soft clip of the spikes, short fades"
+ },
+ "shutter__3": {
+  "files": [
+   "shut_0bf26df4.mp3"
+  ],
+  "processing": "trimmed to the shutter, high-pass 260 Hz, soft clip of the spikes, short fades"
+ },
+ "shutter__4": {
+  "files": [
+   "shut_6eadd45a.mp3"
+  ],
+  "processing": "trimmed to the shutter, high-pass 260 Hz, soft clip of the spikes, short fades"
+ },
+ "shutter__5": {
+  "files": [
+   "shut_318d3f9f.mp3"
+  ],
+  "processing": "trimmed to the shutter, high-pass 260 Hz, soft clip of the spikes, short fades"
+ },
+ "shutter__6": {
+  "files": [
+   "shut_b3fe5e5a.mp3"
+  ],
+  "processing": "trimmed to the shutter, high-pass 260 Hz, soft clip of the spikes, short fades"
+ },
+ "shutter__7": {
+  "files": [
+   "shut_6dc74f1c.mp3"
+  ],
+  "processing": "trimmed to the shutter, high-pass 260 Hz, soft clip of the spikes, short fades"
+ },
+ "shutter_big__1": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "0.400-0.652 s, high-pass 160 Hz, soft clip of the spikes, short fades"
+ },
+ "shutter_big__2": {
+  "files": [
+   "shut_043daf6b.mp3"
+  ],
+  "processing": "0.180-0.420 s, high-pass 160 Hz, soft clip of the spikes, short fades"
+ },
+ "shutter_big__3": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "0.905-1.157 s, high-pass 160 Hz, soft clip of the spikes, short fades"
+ },
+ "burstframe__1": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "single frame of the burst at 0.400 s, high-pass 160 Hz, soft clip of the spikes"
+ },
+ "burstframe__2": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "single frame of the burst at 0.653 s, high-pass 160 Hz, soft clip of the spikes"
+ },
+ "burstframe__3": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "single frame of the burst at 0.905 s, high-pass 160 Hz, soft clip of the spikes"
+ },
+ "burstframe__4": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "single frame of the burst at 1.157 s, high-pass 160 Hz, soft clip of the spikes"
+ },
+ "burstframe__5": {
+  "files": [
+   "burst_ed096d23.mp3"
+  ],
+  "processing": "single frame of the burst at 1.410 s, high-pass 160 Hz, soft clip of the spikes"
+ },
+ "whoosh__1": {
+  "files": [
+   "whoosh_c1b6b14f.mp3"
+  ],
+  "processing": "0.20-0.50 s, high-pass 220 Hz, +7 dB shelf above 2500 Hz"
+ },
+ "whoosh__2": {
+  "files": [
+   "whoosh_34ba7605.mp3"
+  ],
+  "processing": "0.11-0.47 s, high-pass 220 Hz, +9 dB shelf above 2000 Hz"
+ },
+ "whoosh__3": {
+  "files": [
+   "whoosh_518ead89.mp3"
+  ],
+  "processing": "0.00-0.31 s, high-pass 250 Hz, +10 dB shelf above 2000 Hz"
+ },
+ "whoosh__4": {
+  "files": [
+   "whoosh_b7ae7822.mp3"
+  ],
+  "processing": "0.00-0.30 s, high-pass 250 Hz, +10 dB shelf above 2000 Hz"
+ },
+ "whoosh_big__1": {
+  "files": [
+   "whoosh_34ba7605.mp3",
+   "whoosh_c1b6b14f.mp3"
+  ],
+  "processing": "slowed to 60 % and 72 %, stacked on their peaks, high-pass 150 Hz, +8/+6 dB shelf"
+ },
+ "riser__1": {
+  "files": [
+   "riser_466dddae.mp3"
+  ],
+  "processing": "6.20-7.25 s slowed to 75 %, its stepped level evened out, one smooth rise drawn to the end, stops dead"
+ },
+ "suck__1": {
+  "files": [
+   "whoosh_99eb6767.mp3"
+  ],
+  "processing": "last 0.3 s of a backwards whoosh, high-pass 250 Hz, +12 dB shelf above 1.5 kHz, stops dead"
+ },
+ "ramp__1": {
+  "files": [
+   "whoosh_99eb6767.mp3"
+  ],
+  "processing": "0.05-0.515 s (the climb of a backwards whoosh), high-pass 250 Hz, +10 dB shelf above 1.5 kHz, climb evened by a quarter, stops dead"
+ },
+ "ramp__2": {
+  "files": [
+   "whoosh_c1b6b14f.mp3"
+  ],
+  "processing": "0.275-0.700 s (the die-away) reversed, high-pass 220 Hz, +7 dB shelf above 2500 Hz, climb evened, stops dead"
+ },
+ "ramp__3": {
+  "files": [
+   "whoosh_34ba7605.mp3"
+  ],
+  "processing": "0.195-0.560 s (the die-away) reversed, high-pass 220 Hz, +9 dB shelf above 2000 Hz, climb evened, stops dead"
+ },
+ "ramp__4": {
+  "files": [
+   "whoosh_f1dc6045.mp3"
+  ],
+  "processing": "0.060-0.440 s (the die-away) reversed, high-pass 280 Hz, +10 dB shelf above 2000 Hz, climb evened, stops dead"
+ },
+ "impact__1": {
+  "files": [
+   "punch_c5e1b337.mp3",
+   "impact_2e291c8c.mp3",
+   "sub_6bd636ed.mp3"
+  ],
+  "processing": "punch (front) + cinematic impact from 0.332 s (body from the top of its swell, cut before its echoes) at -7 dB + sub boom below 130 Hz at -13 dB, soft clip"
+ },
+ "bodycheck__1": {
+  "files": [
+   "hockey_20fefc86.mp3",
+   "hockey_855eb185.mp3",
+   "punch_c5e1b337.mp3",
+   "impact_2e291c8c.mp3",
+   "sub_6bd636ed.mp3"
+  ],
+  "processing": "player checked into the boards (1.241-1.86 s, from the contact; what follows it 4 dB lower) + arena body check (4.735-5.02 s, high-pass 180 Hz, crowd faded out) at -7 dB + punch front at -3 dB + cinematic body at -7 dB + sub at -11 dB, soft clip"
+ },
+ "boom__1": {
+  "files": [
+   "impact_0468b911.mp3"
+  ],
+  "processing": "first 0.62 s, low-pass 240 Hz, die-away shortened"
+ },
+ "lowswell__1": {
+  "files": [
+   "impact_2e291c8c.mp3"
+  ],
+  "processing": "0.47-1.42 s (the tail) reversed, 75-420 Hz, level evened out, last 0.56 s, one smooth rise drawn to the end, stops dead"
+ },
+ "sizzle__1": {
+  "files": [
+   "elec_8ad1a9f1.mp3",
+   "elec_86bf1748.mp3",
+   "elec_4155a188.mp3"
+  ],
+  "processing": "arc welding 2.74-3.36 s (soft clip of the spikes) + road flare sizzle 1.42-2.04 s at -5 dB + two electric zaps at -7/-5 dB, all high-passed at 1.5-2.5 kHz; level steady (the rise is drawn in the mix)"
+ },
+ "ignite__1": {
+  "files": [
+   "fire_6e4c3844.mp3",
+   "fire_a3609751.mp3",
+   "fire_f9f4f88c.mp3"
+  ],
+  "processing": "gas-flame burst (front) + barbecue igniting from 0.026 s at -2 dB + flame whoosh from 0.045 s at -5 dB, die-away shortened"
+ },
+ "firebed__1": {
+  "files": [
+   "bed_541caae3.mp3",
+   "bed_4079f51d.mp3"
+  ],
+  "processing": "flame roar 3.30-4.20 s (high-pass 110 Hz) + fire crackle 5.70-6.60 s left and 3.72-4.62 s right at -9/-10 dB (soft clip of the pops)"
+ },
+ "titlefire__1": {
+  "files": [
+   "fire_f9f4f88c.mp3",
+   "fire_a3609751.mp3"
+  ],
+  "processing": "flame whoosh from 0.045 s, easing off after 0.2 s, + barbecue igniting at -4 dB for the front"
+ },
+ "embers__1": {
+  "files": [
+   "ember_8df3561a.mp3",
+   "bed_4079f51d.mp3"
+  ],
+  "processing": "match sizzle 0.085-1.16 s (high-pass 1.2 kHz, its die-away slowed to a quarter) + fire crackle pops 5.70-6.75 s at -6 dB; the fade with the picture is drawn in the mix"
+ }
+}

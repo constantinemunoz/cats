@@ -111,7 +111,7 @@ s.update({"f0": 601, "f1": 629, "in": 35.02, "speed": 0.5, "ae": "saber", "note"
 shots.append(s)
 
 s = plain(at(v6, 629)); s.pop("trans", None)                            # THE HIT: fast in, slow ON the contact, released
-ramped(s, [[0, 1.6], [4, 1.6], [7, 0.35], [13, 0.35], [17, 1.0], [22, 1.0]], 7, 16.46, "THE HIT: ramp, slow on the contact")
+ramped(s, [[0, 1.6], [4, 1.6], [7, 0.5], [13, 0.5], [17, 1.0], [22, 1.0]], 7, 16.46, "THE HIT: ramp, slow on the contact")
 s["fx"] = [dict(type="flash", at=7, len=5, stops=2.4)]
 shots.append(s)
 for f0 in (651, 658, 665):

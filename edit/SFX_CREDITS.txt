@@ -164,3 +164,133 @@ whoosh_big__1    <- whoosh_34ba7605.mp3, whoosh_c1b6b14f.mp3: slowed to 60 % and
 
 Processing: scripts ov_prep.py (cutting, EQ, layering) and sfx6.py (placement on the cut, levels, limiter).
 Rebuild the mix:   python -I sfx6.py edl_v6.json audio\jrcats_clean.wav audio audio\sfx
+
+
+Sound effects in JRCATS_hype_edit (v8)
+======================================
+Same source and licence as above: Openverse search, CC0 1.0 / public domain, Freesound previews.
+Processed with FabFilter Pro-Q 4, Saturn 2, ValhallaRoom and Pro-L 2 (settings in edit/audio8/chain.json).
+
+bed_4079f51d.mp3
+    "Fire crackling" by cyberthilop - CC0 1.0
+    https://freesound.org/people/cyberthilop/sounds/558983
+
+bed_541caae3.mp3
+    "flamewind.wav" by scarbelly25 - CC0 1.0
+    https://freesound.org/people/scarbelly25/sounds/33943
+
+burst_ed096d23.mp3
+    "Nikon D800 sequence 5x.wav" by hmilleo - CC0 1.0
+    https://freesound.org/people/hmilleo/sounds/404843
+
+elec_4155a188.mp3
+    "Electricity Sound" by NachtmahrTV - CC0 1.0
+    https://freesound.org/people/NachtmahrTV/sounds/556717
+
+elec_86bf1748.mp3
+    "road flare ignite burns.wav" by frankelmedico - CC0 1.0
+    https://freesound.org/people/frankelmedico/sounds/348767
+
+elec_8ad1a9f1.mp3
+    "Welding_Electric Sparks.wav" by weaveofkev - CC0 1.0
+    https://freesound.org/people/weaveofkev/sounds/396240
+
+ember_8df3561a.mp3
+    "Match Sizzle 02" by squareal - CC0 1.0
+    https://freesound.org/people/squareal/sounds/237407
+
+fire_6e4c3844.mp3
+    "Fire Burst Flash" by Za-Games - CC0 1.0
+    https://freesound.org/people/Za-Games/sounds/539972
+
+fire_a3609751.mp3
+    "flame burst ignite bbq barbecue.flac" by kyles - CC0 1.0
+    https://freesound.org/people/kyles/sounds/637533
+
+fire_f9f4f88c.mp3
+    "ESE - WHOOSH - CALM - Fire Flame.wav" by EpicSoundEffects - CC0 1.0
+    https://freesound.org/people/EpicSoundEffects/sounds/475879
+
+hockey_20fefc86.mp3
+    "hockey outdoor player checked into boards +stick fall.flac" by kyles - CC0 1.0
+    https://freesound.org/people/kyles/sounds/450716
+
+hockey_855eb185.mp3
+    "Hockey - Huge Body Check Hit Into Boards" by producerdan - CC0 1.0
+    https://freesound.org/people/producerdan/sounds/161996
+
+impact_0468b911.mp3
+    "Cinematic impact.wav" by Wax_vibe - CC0 1.0
+    https://freesound.org/people/Wax_vibe/sounds/546622
+
+impact_2e291c8c.mp3
+    "Cinematic Impact" by Rizzard - CC0 1.0
+    https://freesound.org/people/Rizzard/sounds/559387
+
+punch_c5e1b337.mp3
+    "Punch impact sound.wav" by ms107 - CC0 1.0
+    https://freesound.org/people/ms107/sounds/266823
+
+riser_466dddae.mp3
+    "Loud Noise Riser" by daan56 - CC0 1.0
+    https://freesound.org/people/daan56/sounds/466433
+
+shut_043daf6b.mp3
+    "Nikon D750 single shoot.wav" by hmilleo - CC0 1.0
+    https://freesound.org/people/hmilleo/sounds/412543
+
+shut_0bf26df4.mp3
+    "DSLR Shutter fast 003.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539131
+
+shut_20cf9ceb.mp3
+    "DSLR Shutter fast 002.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539132
+
+shut_318d3f9f.mp3
+    "DSLR Shutter fast 005.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539137
+
+shut_6dc74f1c.mp3
+    "DSLR Shutter fast 007.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539135
+
+shut_6eadd45a.mp3
+    "DSLR Shutter fast 004.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539138
+
+shut_a989371c.mp3
+    "DSLR Shutter fast 001.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539133
+
+shut_b3fe5e5a.mp3
+    "DSLR Shutter fast 006.wav" by ristooooo1 - CC0 1.0
+    https://freesound.org/people/ristooooo1/sounds/539136
+
+sub_6bd636ed.mp3
+    "TGN Boom FX 01.wav" by TGN.LiveOrganism - CC0 1.0
+    https://freesound.org/people/TGN.LiveOrganism/sounds/608429
+
+whoosh_34ba7605.mp3
+    "Whoosh #1" by Kinoton - CC0 1.0
+    https://freesound.org/people/Kinoton/sounds/427823
+
+whoosh_518ead89.mp3
+    "Fast Sword Swing Sound" by qubodup - CC0 1.0
+    https://freesound.org/people/qubodup/sounds/60004
+
+whoosh_99eb6767.mp3
+    "Backwards Whoosh" by SlavicMagic - CC0 1.0
+    https://freesound.org/people/SlavicMagic/sounds/446010
+
+whoosh_b7ae7822.mp3
+    "Swipe Whoosh" by qubodup - CC0 1.0
+    https://freesound.org/people/qubodup/sounds/60007
+
+whoosh_c1b6b14f.mp3
+    "Clean fast Swoosh.aiff" by Danjocross - CC0 1.0
+    https://freesound.org/people/Danjocross/sounds/507466
+
+whoosh_f1dc6045.mp3
+    "Swosh swoosh whoosh air sound, free, high quality" by qubodup - CC0 1.0
+    https://freesound.org/people/qubodup/sounds/60026

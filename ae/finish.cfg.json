@@ -1,0 +1,233 @@
+{
+ "conform": "../edit/v8/conform.mov",
+ "events": "../edit/v8_events.json",
+ "path": "matte_prep/path.json",
+ "out_dir": "fin_out",
+ "project": "JRCATS_finish.aep",
+ "mode": "final",
+ "final_template": "High Quality",
+ "final_file": "fin_out/JRCATS_v8_picture.mov",
+ "extra_flashes": [
+  {
+   "f": 629,
+   "len": 5,
+   "stops": 1.4
+  },
+  {
+   "f": 844,
+   "len": 5,
+   "stops": 1.3
+  },
+  {
+   "f": 58,
+   "len": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 115,
+   "len": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 172,
+   "len": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 230,
+   "len": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 287,
+   "len": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 344,
+   "len": 5,
+   "stops": 0.9
+  }
+ ],
+ "shakes": [
+  {
+   "f": 458,
+   "len": 10,
+   "zoom": 0.06
+  },
+  {
+   "f": 515,
+   "len": 6,
+   "zoom": 0.022
+  },
+  {
+   "f": 615,
+   "len": 8,
+   "zoom": 0.04
+  },
+  {
+   "f": 629,
+   "len": 6,
+   "zoom": 0.022
+  },
+  {
+   "f": 636,
+   "len": 9,
+   "zoom": 0.05
+  },
+  {
+   "f": 744,
+   "len": 6,
+   "zoom": 0.022
+  },
+  {
+   "f": 844,
+   "len": 6,
+   "zoom": 0.022
+  },
+  {
+   "f": 858,
+   "len": 6,
+   "zoom": 0.022
+  },
+  {
+   "f": 901,
+   "len": 10,
+   "zoom": 0.05
+  }
+ ],
+ "shake_shutter": 180,
+ "look": {
+  "sh": [
+   -7,
+   1,
+   9
+  ],
+  "mid": [
+   0,
+   0,
+   0
+  ],
+  "hi": [
+   5,
+   1,
+   -6
+  ],
+  "in_black": 0.012,
+  "in_white": 1.0,
+  "gamma": 0.94,
+  "contrast": 12,
+  "vibrance": 14,
+  "saturation": 0,
+  "sharpen": 35,
+  "sharpen_radius": 1.1,
+  "vignette": 22,
+  "vignette_angle": 45,
+  "grain": 3.2,
+  "flash_gain": 0.24,
+  "flash_glow": 0.35,
+  "flash_glow_threshold": 88,
+  "flash_glow_radius": 110,
+  "bw_brightness": -4,
+  "bw_contrast": 28,
+  "bw_glow": 0.55,
+  "bw_glow_threshold": 62,
+  "bw_glow_radius": 70,
+  "flash_white": 11,
+  "flash_decay": 1.7
+ },
+ "saber": {
+  "ignite": 14,
+  "color": [
+   1.0,
+   0.46,
+   0.06
+  ],
+  "tracer_preset": 15,
+  "fire_preset": 11,
+  "erupt_preset": 23,
+  "tracer_glow": 1.0,
+  "fire_glow": 0.75,
+  "fire_pulse": 0.7,
+  "erupt_glow": 0.8,
+  "erupt_len": 7,
+  "streak_len": 240,
+  "streak_opacity": 32,
+  "rink_dark": -4.2,
+  "rink_pre": -3.5,
+  "rink_lit": -3.0,
+  "rink_pulse": 1.0,
+  "night_black": [
+   0.0,
+   0.008,
+   0.02
+  ],
+  "night_white": [
+   0.42,
+   0.72,
+   1.0
+  ],
+  "night_amount": 70,
+  "warm": 12,
+  "spill": 20,
+  "spill_pre": 3,
+  "spill_feather": 260,
+  "spill_expand": 40,
+  "matte_choke": 1.5,
+  "player_pre0": -2.6,
+  "player_pre1": -1.5,
+  "player_lit": -0.05,
+  "player_pulse": 0.3,
+  "wrap": 45,
+  "wrap_blur": 28,
+  "front": 16,
+  "wrap_pulse": 0.4,
+  "front_pulse": 0.8
+ },
+ "title": {
+  "enabled": true,
+  "start": 901,
+  "ignite": 14,
+  "fade": 6,
+  "dim_stops": -1.7,
+  "text": "JR CATS",
+  "font": "BebasNeue-Regular",
+  "size": 320,
+  "tracking": 40,
+  "y": 1470,
+  "preset": 9,
+  "glow": 0.5,
+  "pulse": 0.3,
+  "streak_len": 300,
+  "streak_opacity": 14,
+  "sub": "CORAL SPRINGS",
+  "sub_font": "Bahnschrift-SemiBoldCondensed",
+  "sub_size": 66,
+  "sub_tracking": 520,
+  "sub_y": 1180,
+  "sub_opacity": 88,
+  "write": 10,
+  "erupt_preset": 11,
+  "erupt_len": 7,
+  "erupt_opacity": 60,
+  "stroke_color": [
+   0.16,
+   0.04,
+   0.0
+  ],
+  "stroke_width": 5
+ },
+ "matte": "../../edit_project/v8/premiere/hero_matte_4444.mov",
+ "tag": "s",
+ "frames": [
+  458,
+  615,
+  620,
+  636,
+  925
+ ],
+ "range": [
+  601,
+  629
+ ]
+}

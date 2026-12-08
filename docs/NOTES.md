@@ -55,3 +55,21 @@ For sound design the user wants sourced, professional sound effects, "especially
 - Hype: all v6 effects removed (impact frames, parallax freezes, clone trail, roto fades, shakes). The clone trail is no
   longer kept. New effects follow the reference video (not its crops at the end): full-frame only.
 - A shot made in After Effects with Saber.
+
+## v8 (2026-12-07): rebuilt with the Adobe apps
+
+Instructions of that day: Saber installed in After Effects 2027; "You must use my native Premiere Pro and After
+Effects"; everything may be reset "except for my hard in place guidelines of the pacing and the music"; the bar is
+"a professional quality sports hype video, Marvel if you will"; and "For the Saber, use Premiere Pro automatic masking".
+
+What v8 is:
+- Same cut, pacing and music as v7 (intro shots double length with ramps, the huddle untouched, drop on the hi-hats).
+- Python only conforms. All light effects are native After Effects: exposure flashes with a white wash and bloom,
+  dims before the hits, a black-and-white breath over the second bass gap, motion-blurred impact punch-ins, one grade
+  (teal shadows, warm highlights), grain.
+- The Saber shot (frames 601-628): the rink falls to night, an electric line traces the hero player, and when the bass
+  returns it ignites into fire. The player's matte and outline come from Premiere Pro's Object Mask (tracked), so the
+  fire sits behind him and wraps him with light.
+- The title "CORAL SPRINGS / JR CATS": Saber writes the letters in fire over the last shot, crisp letters on top.
+- Premiere Pro assembles picture, music and the SFX stem on separate tracks and exports the master.
+- Any mask or outline of a player comes from Premiere's Object Mask, never from home-made silhouette code.

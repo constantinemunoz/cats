@@ -1,0 +1,15 @@
+# Premiere Pro settings for v8. Relative paths are relative to this file (the repo sits in JRCATS/cats).
+# --- hero-player matte (mask_setup.jsx, mask_export.jsx)
+mask_project=../../edit_project/v8/premiere/JRCATS_v8_hero_mask.prproj
+plate=../../edit_project/v8/premiere/hero_plate.mov
+matte=../../edit_project/v8/premiere/hero_matte_4444.mov
+alpha_preset=C:/Program Files/Adobe/Adobe Media Encoder 2027/MediaIO/systempresets/3F3F3F3F_4D6F6F56/Apple ProRes 4444 with alpha.epr
+# --- master timeline and export (assemble.jsx)
+project=../../edit_project/v8/premiere/JRCATS_v8.prproj
+sequence=JRCATS_v8_MASTER
+picture=../ae/fin_out/JRCATS_v8_picture.mov
+mix=../edit/audio8/mix.wav
+music=../edit/audio8/music_stem.wav
+sfx=../edit/audio8/sfx_stem.wav
+preset=../../edit_project/v8/premiere/JRCATS_h264_master.epr
+out=../../edit_project/v8/premiere/JRCATS_v8_premiere_export.mp4

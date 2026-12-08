@@ -26,3 +26,15 @@ edit/audio6/mix.wav
 edit/audio6/sfx_stem.wav
 edit/audio6r/mix.wav
 edit/audio6r/sfx_stem.wav
+# v8 build products
+ae/matte_prep/
+ae/fin_out/
+edit/v8/
+edit/audio8/mix.wav
+edit/audio8/sfx_stem.wav
+edit/audio8/music_stem.wav
+*.prproj
+*.prin
+*.prmf
+*.epr
+*_out.txt

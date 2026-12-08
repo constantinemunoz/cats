@@ -1,0 +1,2554 @@
+{
+ "files": {
+  "mix.wav": {
+   "codec": "pcm_s24le",
+   "sample_rate": 48000,
+   "channels": 2,
+   "samples": 1512000,
+   "seconds": 31.5
+  },
+  "sfx_stem.wav": {
+   "codec": "pcm_s24le",
+   "sample_rate": 48000,
+   "channels": 2,
+   "samples": 1512000,
+   "seconds": 31.5
+  },
+  "music_stem.wav": {
+   "codec": "pcm_s24le",
+   "sample_rate": 48000,
+   "channels": 2,
+   "samples": 1512000,
+   "seconds": 31.5
+  },
+  "all_48k_stereo_1512000_samples": true
+ },
+ "loudness": {
+  "mix_integrated_lufs": -10.89,
+  "mix_integrated_lufs_ffmpeg": -10.9,
+  "reference_v6_mix_lufs": -11.11,
+  "reference_v6_mix_lufs_ffmpeg": -11.1,
+  "mix_true_peak_dbtp": -1.2,
+  "mix_true_peak_dbtp_ffmpeg": -1.2,
+  "mix_sample_peak_dbfs": -1.2,
+  "sfx_stem_lufs": -21.33,
+  "music_stem_lufs": -11.15,
+  "sfx_stem_sample_peak_dbfs": -1.69,
+  "difference_to_v6_lu": 0.22,
+  "pass_loudness_within_0.5_lu": true,
+  "pass_true_peak_at_most_minus_1_dbtp": true
+ },
+ "music_alignment": {
+  "whole_piece_lag_samples": 0,
+  "whole_piece_correlation": 0.9793,
+  "windows": [
+   {
+    "frames": [
+     30,
+     60
+    ],
+    "lag_samples_mix": 0,
+    "correlation_mix": 0.9877,
+    "lag_samples_music_stem": 0,
+    "music_gain_in_mix_db": -2.0,
+    "music_stem_gain_db": -2.0
+   },
+   {
+    "frames": [
+     150,
+     180
+    ],
+    "lag_samples_mix": 0,
+    "correlation_mix": 0.9928,
+    "lag_samples_music_stem": 0,
+    "music_gain_in_mix_db": -2.01,
+    "music_stem_gain_db": -2.0
+   },
+   {
+    "frames": [
+     300,
+     330
+    ],
+    "lag_samples_mix": 0,
+    "correlation_mix": 0.9794,
+    "lag_samples_music_stem": 0,
+    "music_gain_in_mix_db": -1.97,
+    "music_stem_gain_db": -2.0
+   },
+   {
+    "frames": [
+     470,
+     500
+    ],
+    "lag_samples_mix": 0,
+    "correlation_mix": 0.994,
+    "lag_samples_music_stem": 0,
+    "music_gain_in_mix_db": -2.02,
+    "music_stem_gain_db": -2.0
+   },
+   {
+    "frames": [
+     560,
+     590
+    ],
+    "lag_samples_mix": 0,
+    "correlation_mix": 0.9963,
+    "lag_samples_music_stem": 0,
+    "music_gain_in_mix_db": -2.01,
+    "music_stem_gain_db": -2.0
+   },
+   {
+    "frames": [
+     640,
+     670
+    ],
+    "lag_samples_mix": 0,
+    "correlation_mix": 0.9882,
+    "lag_samples_music_stem": 0,
+    "music_gain_in_mix_db": -2.02,
+    "music_stem_gain_db": -2.0
+   },
+   {
+    "frames": [
+     700,
+     730
+    ],
+    "lag_samples_mix": 0,
+    "correlation_mix": 0.9978,
+    "lag_samples_music_stem": 0,
+    "music_gain_in_mix_db": -2.0,
+    "music_stem_gain_db": -2.0
+   },
+   {
+    "frames": [
+     780,
+     810
+    ],
+    "lag_samples_mix": 0,
+    "correlation_mix": 0.9961,
+    "lag_samples_music_stem": 0,
+    "music_gain_in_mix_db": -2.0,
+    "music_stem_gain_db": -2.0
+   },
+   {
+    "frames": [
+     860,
+     890
+    ],
+    "lag_samples_mix": 0,
+    "correlation_mix": 0.9876,
+    "lag_samples_music_stem": 0,
+    "music_gain_in_mix_db": -2.0,
+    "music_stem_gain_db": -2.0
+   },
+   {
+    "frames": [
+     905,
+     935
+    ],
+    "lag_samples_mix": 0,
+    "correlation_mix": 0.9579,
+    "lag_samples_music_stem": 0,
+    "music_gain_in_mix_db": -2.06,
+    "music_stem_gain_db": -2.149
+   }
+  ],
+  "all_lags_zero": true,
+  "music_stem_gain_db": -2.0,
+  "music_stem_minus_scaled_source_max_abs": 1.1967904756104986e-07,
+  "music_stem_is_scaled_source_within_24bit": true,
+  "final_fade": {
+   "starts_frame": 924.0,
+   "level_re_unfaded_at_frames": {
+    "924": -0.0,
+    "930": -2.9,
+    "935": -6.6,
+    "940": -12.5,
+    "944": -27.2
+   },
+   "last_sample_abs_mix": 5.7220458984375e-06,
+   "last_10ms_peak_mix_dbfs": -40.9
+  },
+  "stems_sum_vs_mix": {
+   "rms_of_difference_db_re_mix": -41.1,
+   "largest_difference_dbfs": -9.1,
+   "note": "difference = what the limiter did"
+  }
+ },
+ "event_timing": {
+  "tolerance_frames": 1.0,
+  "key_events": [
+   {
+    "event": "opening flash",
+    "intended_frame": 0,
+    "sounds": [
+     "shutter_big"
+    ],
+    "onset_measured_as": "steepest rise of level",
+    "measured_onset_frame": 0.38,
+    "onset_error_frames": 0.38,
+    "within_1_frame": true,
+    "loudest_5ms_frame_for_information": 0.49,
+    "loudest_5ms_level_dbfs": -19.1,
+    "level_first_frame_dbfs_rms": -22.9,
+    "level_second_frame_dbfs_rms": -24.5,
+    "level_frame_before_dbfs_rms": -37.6
+   },
+   {
+    "event": "the drop",
+    "intended_frame": 458,
+    "sounds": [
+     "impact",
+     "shutter_big"
+    ],
+    "onset_measured_as": "50-250 Hz level passes 20 % of its peak",
+    "measured_onset_frame": 458.03,
+    "onset_error_frames": 0.03,
+    "within_1_frame": true,
+    "loudest_5ms_frame_for_information": 459.78,
+    "loudest_5ms_level_dbfs": -8.0,
+    "level_first_frame_dbfs_rms": -11.6,
+    "level_second_frame_dbfs_rms": -10.4,
+    "level_frame_before_dbfs_rms": -16.8
+   },
+   {
+    "event": "fire ignition + low hit",
+    "intended_frame": 615,
+    "sounds": [
+     "boom",
+     "ignite"
+    ],
+    "onset_measured_as": "50-250 Hz level passes 20 % of its peak",
+    "measured_onset_frame": 615.16,
+    "onset_error_frames": 0.16,
+    "within_1_frame": true,
+    "loudest_5ms_frame_for_information": 615.77,
+    "loudest_5ms_level_dbfs": -12.3,
+    "level_first_frame_dbfs_rms": -12.3,
+    "level_second_frame_dbfs_rms": -12.1,
+    "level_frame_before_dbfs_rms": -24.2
+   },
+   {
+    "event": "the hit (body check)",
+    "intended_frame": 636,
+    "sounds": [
+     "bodycheck",
+     "shutter_big"
+    ],
+    "onset_measured_as": "50-250 Hz level passes 20 % of its peak",
+    "measured_onset_frame": 636.1,
+    "onset_error_frames": 0.1,
+    "within_1_frame": true,
+    "loudest_5ms_frame_for_information": 636.56,
+    "loudest_5ms_level_dbfs": -9.2,
+    "level_first_frame_dbfs_rms": -8.9,
+    "level_second_frame_dbfs_rms": -10.6,
+    "level_frame_before_dbfs_rms": -17.8
+   },
+   {
+    "event": "last hit",
+    "intended_frame": 901,
+    "sounds": [
+     "impact",
+     "shutter_big"
+    ],
+    "onset_measured_as": "50-250 Hz level passes 20 % of its peak",
+    "measured_onset_frame": 901.03,
+    "onset_error_frames": 0.03,
+    "within_1_frame": true,
+    "loudest_5ms_frame_for_information": 902.78,
+    "loudest_5ms_level_dbfs": -9.8,
+    "level_first_frame_dbfs_rms": -13.5,
+    "level_second_frame_dbfs_rms": -12.5,
+    "level_frame_before_dbfs_rms": -22.4
+   },
+   {
+    "event": "title ignition",
+    "intended_frame": 915,
+    "sounds": [
+     "titlefire"
+    ],
+    "onset_measured_as": "steepest rise of level",
+    "measured_onset_frame": 915.0,
+    "onset_error_frames": -0.0,
+    "within_1_frame": true,
+    "loudest_5ms_frame_for_information": 916.94,
+    "loudest_5ms_level_dbfs": -20.8,
+    "level_first_frame_dbfs_rms": -20.9,
+    "level_second_frame_dbfs_rms": -21.0,
+    "level_frame_before_dbfs_rms": -39.9
+   },
+   {
+    "event": "whip pan at cut 458 (whoosh_big)",
+    "intended_frame": 453.38,
+    "intended_is": "centre of the whip (fastest travel), as in v6",
+    "measured_peak_frame_20ms": 453.54,
+    "peak_error_frames": 0.16,
+    "error_against_the_cut_frames": -4.46,
+    "within_1_frame": true
+   },
+   {
+    "event": "whip pan at cut 487 (whoosh)",
+    "intended_frame": 486.0,
+    "intended_is": "centre of the whip (fastest travel), as in v6",
+    "measured_peak_frame_20ms": 485.94,
+    "peak_error_frames": -0.06,
+    "error_against_the_cut_frames": -1.06,
+    "within_1_frame": true
+   },
+   {
+    "event": "whip pan at cut 544 (whoosh)",
+    "intended_frame": 543.0,
+    "intended_is": "centre of the whip (fastest travel), as in v6",
+    "measured_peak_frame_20ms": 543.0,
+    "peak_error_frames": 0.0,
+    "error_against_the_cut_frames": -1.0,
+    "within_1_frame": true
+   },
+   {
+    "event": "whip pan at cut 572 (whoosh)",
+    "intended_frame": 571.0,
+    "intended_is": "centre of the whip (fastest travel), as in v6",
+    "measured_peak_frame_20ms": 570.8,
+    "peak_error_frames": -0.2,
+    "error_against_the_cut_frames": -1.2,
+    "within_1_frame": true
+   },
+   {
+    "event": "whip pan at cut 658 (whoosh)",
+    "intended_frame": 657.0,
+    "intended_is": "centre of the whip (fastest travel), as in v6",
+    "measured_peak_frame_20ms": 657.3,
+    "peak_error_frames": 0.3,
+    "error_against_the_cut_frames": -0.7,
+    "within_1_frame": true
+   },
+   {
+    "event": "whip pan at cut 686 (whoosh)",
+    "intended_frame": 685.0,
+    "intended_is": "centre of the whip (fastest travel), as in v6",
+    "measured_peak_frame_20ms": 685.12,
+    "peak_error_frames": 0.12,
+    "error_against_the_cut_frames": -0.88,
+    "within_1_frame": true
+   },
+   {
+    "event": "whip pan at cut 772 (whoosh)",
+    "intended_frame": 771.0,
+    "intended_is": "centre of the whip (fastest travel), as in v6",
+    "measured_peak_frame_20ms": 771.04,
+    "peak_error_frames": 0.04,
+    "error_against_the_cut_frames": -0.96,
+    "within_1_frame": true
+   },
+   {
+    "event": "whip pan at cut 801 (whoosh)",
+    "intended_frame": 800.0,
+    "intended_is": "centre of the whip (fastest travel), as in v6",
+    "measured_peak_frame_20ms": 799.8,
+    "peak_error_frames": -0.2,
+    "error_against_the_cut_frames": -1.2,
+    "within_1_frame": true
+   },
+   {
+    "event": "whip pan at cut 886 (whoosh)",
+    "intended_frame": 885.0,
+    "intended_is": "centre of the whip (fastest travel), as in v6",
+    "measured_peak_frame_20ms": 885.19,
+    "peak_error_frames": 0.19,
+    "error_against_the_cut_frames": -0.81,
+    "within_1_frame": true
+   }
+  ],
+  "key_events_all_within_tolerance": true,
+  "worst_key_event_error_frames": 0.38,
+  "all_placed_sounds": [
+   {
+    "name": "shutter_big",
+    "intended_frame": 0,
+    "placement": "onset",
+    "gain_db": -13.0,
+    "measured": "onset (steepest rise of level)",
+    "measured_frame": 0.38,
+    "error_frames": 0.38,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -13.2,
+    "loudness_400ms_effects_lufs": -26.7,
+    "loudness_400ms_music_lufs": -17.6,
+    "effects_under_music_lu": 9.1,
+    "music_level_there_dbfs_rms": -33.2
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 30,
+    "placement": "end",
+    "gain_db": -11.5,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 29.95,
+    "error_frames": -0.05,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -12.0,
+    "loudness_400ms_effects_lufs": -22.8,
+    "loudness_400ms_music_lufs": -12.3,
+    "effects_under_music_lu": 10.5,
+    "music_level_there_dbfs_rms": -15.5
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 58,
+    "placement": "main",
+    "gain_db": -6.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 58.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -5.9,
+    "loudness_400ms_effects_lufs": -23.0,
+    "loudness_400ms_music_lufs": -16.8,
+    "effects_under_music_lu": 6.2,
+    "music_level_there_dbfs_rms": -20.0
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 87,
+    "placement": "end",
+    "gain_db": -8.6,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 86.97,
+    "error_frames": -0.03,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -8.5,
+    "loudness_400ms_effects_lufs": -23.9,
+    "loudness_400ms_music_lufs": -11.7,
+    "effects_under_music_lu": 12.2,
+    "music_level_there_dbfs_rms": -15.4
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 115,
+    "placement": "main",
+    "gain_db": -6.1,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 115.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -5.8,
+    "loudness_400ms_effects_lufs": -23.3,
+    "loudness_400ms_music_lufs": -17.7,
+    "effects_under_music_lu": 5.6,
+    "music_level_there_dbfs_rms": -22.3
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 144,
+    "placement": "end",
+    "gain_db": -8.0,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 143.96,
+    "error_frames": -0.04,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -10.0,
+    "loudness_400ms_effects_lufs": -24.4,
+    "loudness_400ms_music_lufs": -12.8,
+    "effects_under_music_lu": 11.6,
+    "music_level_there_dbfs_rms": -17.9
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 172,
+    "placement": "main",
+    "gain_db": -5.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 172.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -4.9,
+    "loudness_400ms_effects_lufs": -25.7,
+    "loudness_400ms_music_lufs": -10.0,
+    "effects_under_music_lu": 15.7,
+    "music_level_there_dbfs_rms": -15.3
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 201,
+    "placement": "end",
+    "gain_db": -8.0,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 200.91,
+    "error_frames": -0.09,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -11.3,
+    "loudness_400ms_effects_lufs": -19.8,
+    "loudness_400ms_music_lufs": -11.2,
+    "effects_under_music_lu": 8.6,
+    "music_level_there_dbfs_rms": -17.4
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 230,
+    "placement": "main",
+    "gain_db": -5.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 230.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -5.1,
+    "loudness_400ms_effects_lufs": -26.3,
+    "loudness_400ms_music_lufs": -16.1,
+    "effects_under_music_lu": 10.2,
+    "music_level_there_dbfs_rms": -20.5
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 258,
+    "placement": "end",
+    "gain_db": -9.1,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 257.95,
+    "error_frames": -0.05,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -8.4,
+    "loudness_400ms_effects_lufs": -20.4,
+    "loudness_400ms_music_lufs": -12.2,
+    "effects_under_music_lu": 8.2,
+    "music_level_there_dbfs_rms": -15.8
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 287,
+    "placement": "main",
+    "gain_db": -5.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 287.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -4.5,
+    "loudness_400ms_effects_lufs": -21.9,
+    "loudness_400ms_music_lufs": -16.3,
+    "effects_under_music_lu": 5.6,
+    "music_level_there_dbfs_rms": -18.8
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 315,
+    "placement": "end",
+    "gain_db": -8.0,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 314.88,
+    "error_frames": -0.12,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -7.8,
+    "loudness_400ms_effects_lufs": -23.5,
+    "loudness_400ms_music_lufs": -12.5,
+    "effects_under_music_lu": 11.0,
+    "music_level_there_dbfs_rms": -15.7
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 344,
+    "placement": "main",
+    "gain_db": -5.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 344.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -5.0,
+    "loudness_400ms_effects_lufs": -23.3,
+    "loudness_400ms_music_lufs": -16.6,
+    "effects_under_music_lu": 6.7,
+    "music_level_there_dbfs_rms": -19.6
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 372,
+    "placement": "end",
+    "gain_db": -8.0,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 371.95,
+    "error_frames": -0.05,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -9.4,
+    "loudness_400ms_effects_lufs": -24.3,
+    "loudness_400ms_music_lufs": -11.7,
+    "effects_under_music_lu": 12.6,
+    "music_level_there_dbfs_rms": -16.7
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 401,
+    "placement": "main",
+    "gain_db": -5.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 401.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -5.3,
+    "loudness_400ms_effects_lufs": -22.5,
+    "loudness_400ms_music_lufs": -10.2,
+    "effects_under_music_lu": 12.3,
+    "music_level_there_dbfs_rms": -15.3
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 431,
+    "placement": "end",
+    "gain_db": -8.0,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 430.91,
+    "error_frames": -0.09,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -10.0,
+    "loudness_400ms_effects_lufs": -19.8,
+    "loudness_400ms_music_lufs": -11.1,
+    "effects_under_music_lu": 8.7,
+    "music_level_there_dbfs_rms": -15.4
+   },
+   {
+    "name": "whoosh_big",
+    "intended_frame": 453.38,
+    "placement": "peak",
+    "gain_db": -4.0,
+    "measured": "peak (20 ms level)",
+    "measured_frame": 453.54,
+    "whip_cut_frame": 458,
+    "error_frames": 0.16,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -3.6,
+    "loudness_400ms_effects_lufs": -14.2,
+    "loudness_400ms_music_lufs": -9.8,
+    "effects_under_music_lu": 4.4,
+    "music_level_there_dbfs_rms": -16.3
+   },
+   {
+    "name": "impact",
+    "intended_frame": 458,
+    "placement": "onset",
+    "gain_db": -2.5,
+    "measured": "onset (50-250 Hz level passes 20 % of its peak)",
+    "measured_frame": 458.03,
+    "error_frames": 0.03,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -1.7,
+    "loudness_400ms_effects_lufs": -16.7,
+    "loudness_400ms_music_lufs": -9.9,
+    "effects_under_music_lu": 6.8,
+    "music_level_there_dbfs_rms": -10.3
+   },
+   {
+    "name": "riser",
+    "intended_frame": 458,
+    "placement": "end",
+    "gain_db": -13.2,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 458.16,
+    "error_frames": 0.16,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -1.7,
+    "loudness_400ms_effects_lufs": -13.6,
+    "loudness_400ms_music_lufs": -9.9,
+    "effects_under_music_lu": 3.7,
+    "music_level_there_dbfs_rms": -10.3
+   },
+   {
+    "name": "shutter_big",
+    "intended_frame": 458,
+    "placement": "main",
+    "gain_db": -7.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 458.02,
+    "error_frames": 0.02,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -1.7,
+    "loudness_400ms_effects_lufs": -16.7,
+    "loudness_400ms_music_lufs": -9.9,
+    "effects_under_music_lu": 6.8,
+    "music_level_there_dbfs_rms": -10.3
+   },
+   {
+    "name": "whoosh",
+    "intended_frame": 486.0,
+    "placement": "peak",
+    "gain_db": -7.8,
+    "measured": "peak (20 ms level)",
+    "measured_frame": 485.94,
+    "whip_cut_frame": 487,
+    "error_frames": -0.06,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -7.7,
+    "loudness_400ms_effects_lufs": -23.1,
+    "loudness_400ms_music_lufs": -11.3,
+    "effects_under_music_lu": 11.8,
+    "music_level_there_dbfs_rms": -11.3
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 501,
+    "placement": "end",
+    "gain_db": -14.0,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 500.94,
+    "error_frames": -0.06,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -13.6,
+    "loudness_400ms_effects_lufs": -25.2,
+    "loudness_400ms_music_lufs": -10.6,
+    "effects_under_music_lu": 14.6,
+    "music_level_there_dbfs_rms": -10.3
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 515,
+    "placement": "main",
+    "gain_db": -5.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 515.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -5.3,
+    "loudness_400ms_effects_lufs": -22.1,
+    "loudness_400ms_music_lufs": -10.0,
+    "effects_under_music_lu": 12.1,
+    "music_level_there_dbfs_rms": -9.7
+   },
+   {
+    "name": "whoosh",
+    "intended_frame": 543.0,
+    "placement": "peak",
+    "gain_db": -5.0,
+    "measured": "peak (20 ms level)",
+    "measured_frame": 543.0,
+    "whip_cut_frame": 544,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -6.3,
+    "loudness_400ms_effects_lufs": -21.5,
+    "loudness_400ms_music_lufs": -10.4,
+    "effects_under_music_lu": 11.1,
+    "music_level_there_dbfs_rms": -11.4
+   },
+   {
+    "name": "whoosh",
+    "intended_frame": 571.0,
+    "placement": "peak",
+    "gain_db": -5.5,
+    "measured": "peak (20 ms level)",
+    "measured_frame": 570.8,
+    "whip_cut_frame": 572,
+    "error_frames": -0.2,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -6.7,
+    "loudness_400ms_effects_lufs": -24.3,
+    "loudness_400ms_music_lufs": -10.4,
+    "effects_under_music_lu": 13.9,
+    "music_level_there_dbfs_rms": -11.3
+   },
+   {
+    "name": "suck",
+    "intended_frame": 601,
+    "placement": "end",
+    "gain_db": -10.0,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 600.9,
+    "error_frames": -0.1,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -13.9,
+    "loudness_400ms_effects_lufs": -21.9,
+    "loudness_400ms_music_lufs": -11.1,
+    "effects_under_music_lu": 10.8,
+    "music_level_there_dbfs_rms": -12.2
+   },
+   {
+    "name": "boom",
+    "intended_frame": 615,
+    "placement": "onset",
+    "gain_db": -11.5,
+    "measured": "onset (50-250 Hz level passes 20 % of its peak)",
+    "measured_frame": 615.16,
+    "error_frames": 0.16,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -6.0,
+    "loudness_400ms_effects_lufs": -16.6,
+    "loudness_400ms_music_lufs": -10.4,
+    "effects_under_music_lu": 6.2,
+    "music_level_there_dbfs_rms": -11.6
+   },
+   {
+    "name": "firebed",
+    "intended_frame": 615,
+    "placement": "start",
+    "gain_db": -10.5,
+    "measured": "start (first sound of the bed)",
+    "measured_frame": null,
+    "stem_peak_dbfs_within_1.5_frames": -6.0,
+    "loudness_400ms_effects_lufs": -16.6,
+    "loudness_400ms_music_lufs": -10.4,
+    "effects_under_music_lu": 6.2,
+    "music_level_there_dbfs_rms": -11.6
+   },
+   {
+    "name": "ignite",
+    "intended_frame": 615,
+    "placement": "onset",
+    "gain_db": -9.0,
+    "measured": "onset (50-250 Hz level passes 20 % of its peak)",
+    "measured_frame": 615.16,
+    "error_frames": 0.16,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -6.0,
+    "loudness_400ms_effects_lufs": -16.6,
+    "loudness_400ms_music_lufs": -10.4,
+    "effects_under_music_lu": 6.2,
+    "music_level_there_dbfs_rms": -11.6
+   },
+   {
+    "name": "sizzle",
+    "intended_frame": 615,
+    "placement": "end",
+    "gain_db": -7.0,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 614.82,
+    "error_frames": -0.18,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -6.0,
+    "loudness_400ms_effects_lufs": -17.2,
+    "loudness_400ms_music_lufs": -10.5,
+    "effects_under_music_lu": 6.7,
+    "music_level_there_dbfs_rms": -11.6
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 629,
+    "placement": "main",
+    "gain_db": -5.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 629.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -4.3,
+    "loudness_400ms_effects_lufs": -13.3,
+    "loudness_400ms_music_lufs": -10.3,
+    "effects_under_music_lu": 3.0,
+    "music_level_there_dbfs_rms": -11.0
+   },
+   {
+    "name": "bodycheck",
+    "intended_frame": 636,
+    "placement": "onset",
+    "gain_db": -5.0,
+    "measured": "onset (50-250 Hz level passes 20 % of its peak)",
+    "measured_frame": 636.1,
+    "error_frames": 0.1,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -2.9,
+    "loudness_400ms_effects_lufs": -14.1,
+    "loudness_400ms_music_lufs": -10.4,
+    "effects_under_music_lu": 3.7,
+    "music_level_there_dbfs_rms": -11.4
+   },
+   {
+    "name": "shutter_big",
+    "intended_frame": 636,
+    "placement": "main",
+    "gain_db": -7.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 636.55,
+    "error_frames": 0.55,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -2.9,
+    "loudness_400ms_effects_lufs": -14.1,
+    "loudness_400ms_music_lufs": -10.4,
+    "effects_under_music_lu": 3.7,
+    "music_level_there_dbfs_rms": -11.4
+   },
+   {
+    "name": "suck",
+    "intended_frame": 636,
+    "placement": "end",
+    "gain_db": -8.7,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 635.72,
+    "error_frames": -0.28,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -2.9,
+    "loudness_400ms_effects_lufs": -13.4,
+    "loudness_400ms_music_lufs": -10.8,
+    "effects_under_music_lu": 2.6,
+    "music_level_there_dbfs_rms": -11.4
+   },
+   {
+    "name": "whoosh",
+    "intended_frame": 657.0,
+    "placement": "peak",
+    "gain_db": -7.3,
+    "measured": "peak (20 ms level)",
+    "measured_frame": 657.3,
+    "whip_cut_frame": 658,
+    "error_frames": 0.3,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -7.3,
+    "loudness_400ms_effects_lufs": -24.8,
+    "loudness_400ms_music_lufs": -8.8,
+    "effects_under_music_lu": 16.0,
+    "music_level_there_dbfs_rms": -10.1
+   },
+   {
+    "name": "strobe",
+    "intended_frame": 672,
+    "placement": "onset",
+    "gain_db": -10.8,
+    "measured": "onset (steepest rise of level)",
+    "measured_frame": 672.0,
+    "clicks": [
+     {
+      "intended_frame": 672,
+      "measured_onset_frame": 672.0
+     },
+     {
+      "intended_frame": 676,
+      "measured_onset_frame": 675.88
+     },
+     {
+      "intended_frame": 680,
+      "measured_onset_frame": 679.94
+     }
+    ],
+    "clicks_within_tolerance": true,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -10.2,
+    "loudness_400ms_effects_lufs": -20.7,
+    "loudness_400ms_music_lufs": -9.8,
+    "effects_under_music_lu": 10.9,
+    "music_level_there_dbfs_rms": -10.2
+   },
+   {
+    "name": "whoosh",
+    "intended_frame": 685.0,
+    "placement": "peak",
+    "gain_db": -7.1,
+    "measured": "peak (20 ms level)",
+    "measured_frame": 685.12,
+    "whip_cut_frame": 686,
+    "error_frames": 0.12,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -6.6,
+    "loudness_400ms_effects_lufs": -20.9,
+    "loudness_400ms_music_lufs": -9.7,
+    "effects_under_music_lu": 11.2,
+    "music_level_there_dbfs_rms": -10.7
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 729,
+    "placement": "end",
+    "gain_db": -11.2,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 728.89,
+    "error_frames": -0.11,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -11.0,
+    "loudness_400ms_effects_lufs": -26.7,
+    "loudness_400ms_music_lufs": -10.6,
+    "effects_under_music_lu": 16.1,
+    "music_level_there_dbfs_rms": -10.6
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 744,
+    "placement": "main",
+    "gain_db": -5.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 744.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -5.0,
+    "loudness_400ms_effects_lufs": -25.8,
+    "loudness_400ms_music_lufs": -10.5,
+    "effects_under_music_lu": 15.3,
+    "music_level_there_dbfs_rms": -11.1
+   },
+   {
+    "name": "whoosh",
+    "intended_frame": 771.0,
+    "placement": "peak",
+    "gain_db": -5.0,
+    "measured": "peak (20 ms level)",
+    "measured_frame": 771.04,
+    "whip_cut_frame": 772,
+    "error_frames": 0.04,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -5.7,
+    "loudness_400ms_effects_lufs": -21.3,
+    "loudness_400ms_music_lufs": -10.3,
+    "effects_under_music_lu": 11.0,
+    "music_level_there_dbfs_rms": -11.4
+   },
+   {
+    "name": "whoosh",
+    "intended_frame": 800.0,
+    "placement": "peak",
+    "gain_db": -5.0,
+    "measured": "peak (20 ms level)",
+    "measured_frame": 799.8,
+    "whip_cut_frame": 801,
+    "error_frames": -0.2,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -5.7,
+    "loudness_400ms_effects_lufs": -24.0,
+    "loudness_400ms_music_lufs": -10.3,
+    "effects_under_music_lu": 13.7,
+    "music_level_there_dbfs_rms": -10.9
+   },
+   {
+    "name": "suck",
+    "intended_frame": 829,
+    "placement": "end",
+    "gain_db": -10.9,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 828.91,
+    "error_frames": -0.09,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -15.3,
+    "loudness_400ms_effects_lufs": -22.9,
+    "loudness_400ms_music_lufs": -11.3,
+    "effects_under_music_lu": 11.6,
+    "music_level_there_dbfs_rms": -10.5
+   },
+   {
+    "name": "lowswell",
+    "intended_frame": 844,
+    "placement": "end",
+    "gain_db": -14.1,
+    "measured": "end (steepest fall of the 60-250 Hz level)",
+    "measured_frame": 844.04,
+    "level_60_250hz_dbfs": {
+     "834": -45.8,
+     "837": -36.9,
+     "840": -29.0,
+     "843": -26.8
+    },
+    "error_frames": 0.04,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -9.5,
+    "loudness_400ms_effects_lufs": -19.7,
+    "loudness_400ms_music_lufs": -10.1,
+    "effects_under_music_lu": 9.6,
+    "music_level_there_dbfs_rms": -10.4
+   },
+   {
+    "name": "strobe",
+    "intended_frame": 844,
+    "placement": "onset",
+    "gain_db": -8.5,
+    "measured": "onset (steepest rise of level)",
+    "measured_frame": 844.32,
+    "clicks": [
+     {
+      "intended_frame": 844,
+      "measured_onset_frame": 844.32
+     },
+     {
+      "intended_frame": 848,
+      "measured_onset_frame": 847.93
+     },
+     {
+      "intended_frame": 852,
+      "measured_onset_frame": 851.88
+     }
+    ],
+    "clicks_within_tolerance": true,
+    "error_frames": 0.32,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -9.5,
+    "loudness_400ms_effects_lufs": -18.8,
+    "loudness_400ms_music_lufs": -10.4,
+    "effects_under_music_lu": 8.4,
+    "music_level_there_dbfs_rms": -10.4
+   },
+   {
+    "name": "shutter",
+    "intended_frame": 858,
+    "placement": "main",
+    "gain_db": -5.0,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 858.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -4.9,
+    "loudness_400ms_effects_lufs": -23.2,
+    "loudness_400ms_music_lufs": -10.2,
+    "effects_under_music_lu": 13.0,
+    "music_level_there_dbfs_rms": -10.4
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 866,
+    "placement": "end",
+    "gain_db": -9.8,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 865.96,
+    "error_frames": -0.04,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -11.1,
+    "loudness_400ms_effects_lufs": -26.1,
+    "loudness_400ms_music_lufs": -11.3,
+    "effects_under_music_lu": 14.8,
+    "music_level_there_dbfs_rms": -11.4
+   },
+   {
+    "name": "ramp",
+    "intended_frame": 880,
+    "placement": "end",
+    "gain_db": -8.0,
+    "measured": "end (steepest fall of level)",
+    "measured_frame": 879.91,
+    "error_frames": -0.09,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -10.6,
+    "loudness_400ms_effects_lufs": -19.5,
+    "loudness_400ms_music_lufs": -10.1,
+    "effects_under_music_lu": 9.4,
+    "music_level_there_dbfs_rms": -10.1
+   },
+   {
+    "name": "whoosh",
+    "intended_frame": 885.0,
+    "placement": "peak",
+    "gain_db": -8.6,
+    "measured": "peak (20 ms level)",
+    "measured_frame": 885.19,
+    "whip_cut_frame": 886,
+    "error_frames": 0.19,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -9.0,
+    "loudness_400ms_effects_lufs": -24.2,
+    "loudness_400ms_music_lufs": -9.0,
+    "effects_under_music_lu": 15.2,
+    "music_level_there_dbfs_rms": -10.5
+   },
+   {
+    "name": "impact",
+    "intended_frame": 901,
+    "placement": "onset",
+    "gain_db": -5.0,
+    "measured": "onset (50-250 Hz level passes 20 % of its peak)",
+    "measured_frame": 901.03,
+    "error_frames": 0.03,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -2.8,
+    "loudness_400ms_effects_lufs": -18.8,
+    "loudness_400ms_music_lufs": -9.6,
+    "effects_under_music_lu": 9.2,
+    "music_level_there_dbfs_rms": -9.8
+   },
+   {
+    "name": "shutter_big",
+    "intended_frame": 901,
+    "placement": "main",
+    "gain_db": -10.3,
+    "measured": "peak (loudest clack: 5 ms level, 2-9 kHz)",
+    "measured_frame": 901.02,
+    "error_frames": 0.02,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -2.8,
+    "loudness_400ms_effects_lufs": -18.8,
+    "loudness_400ms_music_lufs": -9.6,
+    "effects_under_music_lu": 9.2,
+    "music_level_there_dbfs_rms": -9.8
+   },
+   {
+    "name": "embers",
+    "intended_frame": 915,
+    "placement": "start",
+    "gain_db": -9.0,
+    "measured": "start (first sound of the bed)",
+    "measured_frame": null,
+    "stem_peak_dbfs_within_1.5_frames": -12.5,
+    "loudness_400ms_effects_lufs": -18.4,
+    "loudness_400ms_music_lufs": -11.1,
+    "effects_under_music_lu": 7.3,
+    "music_level_there_dbfs_rms": -12.8
+   },
+   {
+    "name": "titlefire",
+    "intended_frame": 915,
+    "placement": "onset",
+    "gain_db": -8.3,
+    "measured": "onset (steepest rise of level)",
+    "measured_frame": 915.0,
+    "error_frames": 0.0,
+    "within_tolerance": true,
+    "stem_peak_dbfs_within_1.5_frames": -12.5,
+    "loudness_400ms_effects_lufs": -18.4,
+    "loudness_400ms_music_lufs": -11.1,
+    "effects_under_music_lu": 7.3,
+    "music_level_there_dbfs_rms": -12.8
+   }
+  ],
+  "all_measured_sounds_within_tolerance": true,
+  "worst_error_any_sound_frames": 0.55,
+  "sounds_placed": 52,
+  "weight_of_the_hits": {
+   "hits": {
+    "the drop": {
+     "frame": 458,
+     "rms_100ms_dbfs": -11.1,
+     "rms_400ms_dbfs": -15.3,
+     "low_30_200hz_100ms_dbfs": -11.6,
+     "peak_dbfs": -1.7
+    },
+    "fire ignition": {
+     "frame": 615,
+     "rms_100ms_dbfs": -12.7,
+     "rms_400ms_dbfs": -15.6,
+     "low_30_200hz_100ms_dbfs": -14.1,
+     "peak_dbfs": -5.6
+    },
+    "the hit (body check)": {
+     "frame": 636,
+     "rms_100ms_dbfs": -10.6,
+     "rms_400ms_dbfs": -14.6,
+     "low_30_200hz_100ms_dbfs": -14.5,
+     "peak_dbfs": -2.9
+    },
+    "last hit": {
+     "frame": 901,
+     "rms_100ms_dbfs": -13.2,
+     "rms_400ms_dbfs": -17.5,
+     "low_30_200hz_100ms_dbfs": -14.1,
+     "peak_dbfs": -2.8
+    },
+    "title ignition": {
+     "frame": 915,
+     "rms_100ms_dbfs": -20.3,
+     "rms_400ms_dbfs": -18.5,
+     "low_30_200hz_100ms_dbfs": -26.3,
+     "peak_dbfs": -10.2
+    }
+   },
+   "loudest_100ms_of_the_stem_before_the_drop": [
+    -16.9,
+    197.0
+   ],
+   "between_drop_and_hit": [
+    -12.5,
+    615.2
+   ],
+   "after_the_hit": [
+    -13.1,
+    900.9
+   ],
+   "drop_at_least_as_heavy_as_the_hit": true,
+   "hit_heavier_than_everything_but_the_drop": true,
+   "measured_as": "unweighted level of both channels of sfx_stem.wav from the frame on (100 ms, 400 ms), its 30-200 Hz part, and the sample peak"
+  },
+  "note": "Hits are judged by their onset, whooshes by their peak, sounds that stop dead by their end. The loudest 5 ms of a hit is listed for information only: at the drop and the last hit it falls on a later cycle of the sub body (one cycle at 50 Hz lasts 20 ms and the body holds for about 100 ms), not on a second hit."
+ },
+ "fire_shot": {
+  "frames": {
+   "line_starts": 601,
+   "ignition": 615,
+   "cut": 629
+  },
+  "sizzle_level_2k_12k_dbfs": {
+   "602": -50.1,
+   "605": -46.9,
+   "608": -34.5,
+   "611": -30.9,
+   "614": -27.7
+  },
+  "sizzle_rises": true,
+  "fire_body_100_220hz_before_cut_dbfs": -29.9,
+  "after_cut_dbfs": -52.8,
+  "drop_db": 23.0,
+  "fallen_20_db_ms_after_cut": 1.4,
+  "fire_bus_in_the_mixer": {
+   "cut_frame": 629,
+   "fade_ms": 10,
+   "largest_sample_after_cut": 0.0,
+   "level_10ms_before_cut_dbfs": -12.8
+  },
+  "pass_clean_cut": true
+ },
+ "title": {
+  "frames": {
+   "ignition": 915,
+   "picture_fade_starts": 924,
+   "end": 945
+  },
+  "ember_level_2k_12k_dbfs": {
+   "917": -34.3,
+   "920": -30.5,
+   "924": -31.1,
+   "930": -42.2,
+   "935": -49.4,
+   "940": -58.0,
+   "944": -73.3
+  },
+  "stem_last_sample_abs": 0.0
+ },
+ "recordings": {
+  "source": "Openverse audio search (api.openverse.org), licence filter cc0,pdm; files are the Freesound previews",
+  "credits_file": "ov/credits_all.json",
+  "newly_downloaded_for_v8": [
+   {
+    "file": "fire_5c19a506.mp3",
+    "title": "fire-whoosh.wav",
+    "creator": "hnhnh",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/hnhnh/sounds/244926",
+    "openverse": "https://api.openverse.org/v1/audio/5c19a506-bfd8-4233-9381-bf5e9c854805/",
+    "bytes": 91488,
+    "used_in_mix": false
+   },
+   {
+    "file": "fire_a3609751.mp3",
+    "title": "flame burst ignite bbq barbecue.flac",
+    "creator": "kyles",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/kyles/sounds/637533",
+    "openverse": "https://api.openverse.org/v1/audio/a3609751-997e-4991-8681-2cbb3e1cf850/",
+    "bytes": 26016,
+    "used_in_mix": true
+   },
+   {
+    "file": "fire_6e4c3844.mp3",
+    "title": "Fire Burst Flash",
+    "creator": "Za-Games",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/Za-Games/sounds/539972",
+    "openverse": "https://api.openverse.org/v1/audio/6e4c3844-a1f2-48f3-b966-9bde418b9c60/",
+    "bytes": 19308,
+    "used_in_mix": true
+   },
+   {
+    "file": "fire_dc169791.mp3",
+    "title": "Fire.wav",
+    "creator": "danielpodlovics",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/danielpodlovics/sounds/530355",
+    "openverse": "https://api.openverse.org/v1/audio/dc169791-d3a0-4a7d-8f56-c65bb901bd3c/",
+    "bytes": 18684,
+    "used_in_mix": false
+   },
+   {
+    "file": "fire_ede28a5e.mp3",
+    "title": "fire_spray-2.wav",
+    "creator": "13FPanska_Kolar_Jan",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/13FPanska_Kolar_Jan/sounds/378638",
+    "openverse": "https://api.openverse.org/v1/audio/ede28a5e-489c-4cc0-9421-58047d158164/",
+    "bytes": 26400,
+    "used_in_mix": false
+   },
+   {
+    "file": "fire_f9f4f88c.mp3",
+    "title": "ESE - WHOOSH - CALM - Fire Flame.wav",
+    "creator": "EpicSoundEffects",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/EpicSoundEffects/sounds/475879",
+    "openverse": "https://api.openverse.org/v1/audio/f9f4f88c-00fa-4804-a5c7-5a255f93d640/",
+    "bytes": 55872,
+    "used_in_mix": true
+   },
+   {
+    "file": "fire_5352de88.mp3",
+    "title": "S31-09 Flare whoosh.wav",
+    "creator": "craigsmith",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/craigsmith/sounds/675772",
+    "openverse": "https://api.openverse.org/v1/audio/5352de88-ea5d-4abc-aeb4-a2dbcea770f6/",
+    "bytes": 68832,
+    "used_in_mix": false
+   },
+   {
+    "file": "bed_3c5c59e2.mp3",
+    "title": "Fire Crackling",
+    "creator": "AntumDeluge",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/AntumDeluge/sounds/188038",
+    "openverse": "https://api.openverse.org/v1/audio/3c5c59e2-5bc8-4431-be4a-800a3a5a872b/",
+    "bytes": 69615,
+    "used_in_mix": false
+   },
+   {
+    "file": "bed_12d69b79.mp3",
+    "title": "Fire.ogg",
+    "creator": "egomassive",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/egomassive/sounds/536783",
+    "openverse": "https://api.openverse.org/v1/audio/12d69b79-7af4-4e34-ae44-35f38622af32/",
+    "bytes": 82512,
+    "used_in_mix": false
+   },
+   {
+    "file": "bed_4079f51d.mp3",
+    "title": "Fire crackling",
+    "creator": "cyberthilop",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/cyberthilop/sounds/558983",
+    "openverse": "https://api.openverse.org/v1/audio/4079f51d-7949-42eb-a277-4f18f224967e/",
+    "bytes": 242612,
+    "used_in_mix": true
+   },
+   {
+    "file": "bed_be065cf7.mp3",
+    "title": "Fire Crackling",
+    "creator": "StevenMyat_",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/StevenMyat_/sounds/676385",
+    "openverse": "https://api.openverse.org/v1/audio/be065cf7-4d28-4860-abbb-405d1343ef38/",
+    "bytes": 316997,
+    "used_in_mix": false
+   },
+   {
+    "file": "bed_13a039a7.mp3",
+    "title": "Fire: Burning Coal",
+    "creator": "qubodup",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/qubodup/sounds/147252",
+    "openverse": "https://api.openverse.org/v1/audio/13a039a7-bdaa-4a15-9317-8c6d7c33d707/",
+    "bytes": 171340,
+    "used_in_mix": false
+   },
+   {
+    "file": "bed_0c4714cb.mp3",
+    "title": "Flamethrower",
+    "creator": "SamsterBirdies",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/SamsterBirdies/sounds/490166",
+    "openverse": "https://api.openverse.org/v1/audio/0c4714cb-f16f-4772-8806-13bb31a95fcf/",
+    "bytes": 306487,
+    "used_in_mix": false
+   },
+   {
+    "file": "bed_541caae3.mp3",
+    "title": "flamewind.wav",
+    "creator": "scarbelly25",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/scarbelly25/sounds/33943",
+    "openverse": "https://api.openverse.org/v1/audio/541caae3-d7bd-47b0-86c1-8a5dde3ba0a4/",
+    "bytes": 247349,
+    "used_in_mix": true
+   },
+   {
+    "file": "elec_4155a188.mp3",
+    "title": "Electricity Sound",
+    "creator": "NachtmahrTV",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/NachtmahrTV/sounds/556717",
+    "openverse": "https://api.openverse.org/v1/audio/4155a188-6c07-4c39-a20c-287c4f714d00/",
+    "bytes": 70768,
+    "used_in_mix": true
+   },
+   {
+    "file": "elec_126d473e.mp3",
+    "title": "Electricity 4",
+    "creator": "PureAudioNinja",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/PureAudioNinja/sounds/341612",
+    "openverse": "https://api.openverse.org/v1/audio/126d473e-cca8-4afb-a9f2-2654a07bf730/",
+    "bytes": 90048,
+    "used_in_mix": false
+   },
+   {
+    "file": "elec_8ad1a9f1.mp3",
+    "title": "Welding_Electric Sparks.wav",
+    "creator": "weaveofkev",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/weaveofkev/sounds/396240",
+    "openverse": "https://api.openverse.org/v1/audio/8ad1a9f1-d498-4883-a753-e27aaa7989e3/",
+    "bytes": 114576,
+    "used_in_mix": true
+   },
+   {
+    "file": "elec_54fc8ab1.mp3",
+    "title": "highvoltagearc.wav",
+    "creator": "Sclolex",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/Sclolex/sounds/210878",
+    "openverse": "https://api.openverse.org/v1/audio/54fc8ab1-f7fd-4c5a-b504-9b271805a78a/",
+    "bytes": 139776,
+    "used_in_mix": false
+   },
+   {
+    "file": "elec_4ba5212a.mp3",
+    "title": "Taser/High Voltage discharge",
+    "creator": "The_Chemical_Workshop",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/The_Chemical_Workshop/sounds/403252",
+    "openverse": "https://api.openverse.org/v1/audio/4ba5212a-fc93-4aec-8848-c45d8c3ff6af/",
+    "bytes": 78269,
+    "used_in_mix": false
+   },
+   {
+    "file": "elec_a7230fef.mp3",
+    "title": "electric noise 2.wav",
+    "creator": "RutgerMuller",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/RutgerMuller/sounds/51269",
+    "openverse": "https://api.openverse.org/v1/audio/a7230fef-d82f-44fa-8285-586810177fff/",
+    "bytes": 57139,
+    "used_in_mix": false
+   },
+   {
+    "file": "elec_f6cdd2a5.mp3",
+    "title": "1.5_sparkler.wav",
+    "creator": "15GKovacovaJulie",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/15GKovacovaJulie/sounds/461085",
+    "openverse": "https://api.openverse.org/v1/audio/f6cdd2a5-e251-4169-a5b0-0b0b30a0c24b/",
+    "bytes": 187968,
+    "used_in_mix": false
+   },
+   {
+    "file": "elec_5e7d84e0.mp3",
+    "title": "FUSE.wav",
+    "creator": "Seidolon",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/Seidolon/sounds/372186",
+    "openverse": "https://api.openverse.org/v1/audio/5e7d84e0-c49f-4da9-b7d6-7325dde84041/",
+    "bytes": 124512,
+    "used_in_mix": false
+   },
+   {
+    "file": "elec_31e463a2.mp3",
+    "title": "S22-09 Fuse burning.wav",
+    "creator": "craigsmith",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/craigsmith/sounds/675769",
+    "openverse": "https://api.openverse.org/v1/audio/31e463a2-8592-4434-ba60-07c635e441f1/",
+    "bytes": 174816,
+    "used_in_mix": false
+   },
+   {
+    "file": "elec_86bf1748.mp3",
+    "title": "road flare ignite burns.wav",
+    "creator": "frankelmedico",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/frankelmedico/sounds/348767",
+    "openverse": "https://api.openverse.org/v1/audio/86bf1748-915a-4fb0-ae25-1c707a220791/",
+    "bytes": 151296,
+    "used_in_mix": true
+   },
+   {
+    "file": "ember_434f7fb2.mp3",
+    "title": "Fire crackle",
+    "creator": "MaoDin204",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/MaoDin204/sounds/717527",
+    "openverse": "https://api.openverse.org/v1/audio/434f7fb2-13b6-41d9-bc0f-e16909dcf09a/",
+    "bytes": 79920,
+    "used_in_mix": false
+   },
+   {
+    "file": "ember_8df3561a.mp3",
+    "title": "Match Sizzle 02",
+    "creator": "squareal",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/squareal/sounds/237407",
+    "openverse": "https://api.openverse.org/v1/audio/8df3561a-841b-4347-a734-905e22408737/",
+    "bytes": 64800,
+    "used_in_mix": true
+   }
+  ],
+  "all_used_in_mix": [
+   {
+    "file": "bed_4079f51d.mp3",
+    "title": "Fire crackling",
+    "creator": "cyberthilop",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/cyberthilop/sounds/558983",
+    "new": true
+   },
+   {
+    "file": "bed_541caae3.mp3",
+    "title": "flamewind.wav",
+    "creator": "scarbelly25",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/scarbelly25/sounds/33943",
+    "new": true
+   },
+   {
+    "file": "burst_ed096d23.mp3",
+    "title": "Nikon D800 sequence 5x.wav",
+    "creator": "hmilleo",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/hmilleo/sounds/404843",
+    "new": false
+   },
+   {
+    "file": "elec_4155a188.mp3",
+    "title": "Electricity Sound",
+    "creator": "NachtmahrTV",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/NachtmahrTV/sounds/556717",
+    "new": true
+   },
+   {
+    "file": "elec_86bf1748.mp3",
+    "title": "road flare ignite burns.wav",
+    "creator": "frankelmedico",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/frankelmedico/sounds/348767",
+    "new": true
+   },
+   {
+    "file": "elec_8ad1a9f1.mp3",
+    "title": "Welding_Electric Sparks.wav",
+    "creator": "weaveofkev",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/weaveofkev/sounds/396240",
+    "new": true
+   },
+   {
+    "file": "ember_8df3561a.mp3",
+    "title": "Match Sizzle 02",
+    "creator": "squareal",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/squareal/sounds/237407",
+    "new": true
+   },
+   {
+    "file": "fire_6e4c3844.mp3",
+    "title": "Fire Burst Flash",
+    "creator": "Za-Games",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/Za-Games/sounds/539972",
+    "new": true
+   },
+   {
+    "file": "fire_a3609751.mp3",
+    "title": "flame burst ignite bbq barbecue.flac",
+    "creator": "kyles",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/kyles/sounds/637533",
+    "new": true
+   },
+   {
+    "file": "fire_f9f4f88c.mp3",
+    "title": "ESE - WHOOSH - CALM - Fire Flame.wav",
+    "creator": "EpicSoundEffects",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/EpicSoundEffects/sounds/475879",
+    "new": true
+   },
+   {
+    "file": "hockey_20fefc86.mp3",
+    "title": "hockey outdoor player checked into boards +stick fall.flac",
+    "creator": "kyles",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/kyles/sounds/450716",
+    "new": false
+   },
+   {
+    "file": "hockey_855eb185.mp3",
+    "title": "Hockey - Huge Body Check Hit Into Boards",
+    "creator": "producerdan",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/producerdan/sounds/161996",
+    "new": false
+   },
+   {
+    "file": "impact_0468b911.mp3",
+    "title": "Cinematic impact.wav",
+    "creator": "Wax_vibe",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/Wax_vibe/sounds/546622",
+    "new": false
+   },
+   {
+    "file": "impact_2e291c8c.mp3",
+    "title": "Cinematic Impact",
+    "creator": "Rizzard",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/Rizzard/sounds/559387",
+    "new": false
+   },
+   {
+    "file": "punch_c5e1b337.mp3",
+    "title": "Punch impact sound.wav",
+    "creator": "ms107",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/ms107/sounds/266823",
+    "new": false
+   },
+   {
+    "file": "riser_466dddae.mp3",
+    "title": "Loud Noise Riser",
+    "creator": "daan56",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/daan56/sounds/466433",
+    "new": false
+   },
+   {
+    "file": "shut_043daf6b.mp3",
+    "title": "Nikon D750 single shoot.wav",
+    "creator": "hmilleo",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/hmilleo/sounds/412543",
+    "new": false
+   },
+   {
+    "file": "shut_0bf26df4.mp3",
+    "title": "DSLR Shutter fast 003.wav",
+    "creator": "ristooooo1",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/ristooooo1/sounds/539131",
+    "new": false
+   },
+   {
+    "file": "shut_20cf9ceb.mp3",
+    "title": "DSLR Shutter fast 002.wav",
+    "creator": "ristooooo1",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/ristooooo1/sounds/539132",
+    "new": false
+   },
+   {
+    "file": "shut_318d3f9f.mp3",
+    "title": "DSLR Shutter fast 005.wav",
+    "creator": "ristooooo1",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/ristooooo1/sounds/539137",
+    "new": false
+   },
+   {
+    "file": "shut_6dc74f1c.mp3",
+    "title": "DSLR Shutter fast 007.wav",
+    "creator": "ristooooo1",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/ristooooo1/sounds/539135",
+    "new": false
+   },
+   {
+    "file": "shut_6eadd45a.mp3",
+    "title": "DSLR Shutter fast 004.wav",
+    "creator": "ristooooo1",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/ristooooo1/sounds/539138",
+    "new": false
+   },
+   {
+    "file": "shut_a989371c.mp3",
+    "title": "DSLR Shutter fast 001.wav",
+    "creator": "ristooooo1",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/ristooooo1/sounds/539133",
+    "new": false
+   },
+   {
+    "file": "shut_b3fe5e5a.mp3",
+    "title": "DSLR Shutter fast 006.wav",
+    "creator": "ristooooo1",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/ristooooo1/sounds/539136",
+    "new": false
+   },
+   {
+    "file": "sub_6bd636ed.mp3",
+    "title": "TGN Boom FX 01.wav",
+    "creator": "TGN.LiveOrganism",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/TGN.LiveOrganism/sounds/608429",
+    "new": false
+   },
+   {
+    "file": "whoosh_34ba7605.mp3",
+    "title": "Whoosh #1",
+    "creator": "Kinoton",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/Kinoton/sounds/427823",
+    "new": false
+   },
+   {
+    "file": "whoosh_518ead89.mp3",
+    "title": "Fast Sword Swing Sound",
+    "creator": "qubodup",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/qubodup/sounds/60004",
+    "new": false
+   },
+   {
+    "file": "whoosh_99eb6767.mp3",
+    "title": "Backwards Whoosh",
+    "creator": "SlavicMagic",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/SlavicMagic/sounds/446010",
+    "new": false
+   },
+   {
+    "file": "whoosh_b7ae7822.mp3",
+    "title": "Swipe Whoosh",
+    "creator": "qubodup",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/qubodup/sounds/60007",
+    "new": false
+   },
+   {
+    "file": "whoosh_c1b6b14f.mp3",
+    "title": "Clean fast Swoosh.aiff",
+    "creator": "Danjocross",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/Danjocross/sounds/507466",
+    "new": false
+   },
+   {
+    "file": "whoosh_f1dc6045.mp3",
+    "title": "Swosh swoosh whoosh air sound, free, high quality",
+    "creator": "qubodup",
+    "licence": "CC0 1.0",
+    "url": "https://freesound.org/people/qubodup/sounds/60026",
+    "new": false
+   }
+  ],
+  "all_used_are_cc0_or_public_domain": true
+ },
+ "processing": {
+  "host": "pedalboard 0.9.26",
+  "plugins": {
+   "eq": "FabFilter Pro-Q 4.vst3",
+   "sat": "FabFilter Saturn 2.vst3",
+   "room": "ValhallaRoom.vst3",
+   "lim": "FabFilter Pro-L 2.vst3"
+  },
+  "eq_sat": {
+   "shutter": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 320,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 1400,
+      "gain_db": -2.0,
+      "q": 1.2,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -78.7,
+     "63": -55.9,
+     "125": -33.0,
+     "250": -11.6,
+     "500": -2.0,
+     "1000": -1.8,
+     "2000": -1.5,
+     "4000": -0.4,
+     "8000": -0.1,
+     "16000": -0.0
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 15
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.61,
+    "saturation_gain_db_at_minus6dBFS": 0.38
+   },
+   "shutter_big": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 240,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 1400,
+      "gain_db": -2.0,
+      "q": 1.2,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -69.6,
+     "63": -46.3,
+     "125": -23.6,
+     "250": -5.5,
+     "500": -1.2,
+     "1000": -1.6,
+     "2000": -1.5,
+     "4000": -0.4,
+     "8000": -0.1,
+     "16000": -0.0
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 15
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.61,
+    "saturation_gain_db_at_minus6dBFS": 0.38
+   },
+   "burstframe": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 320,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 1400,
+      "gain_db": -2.0,
+      "q": 1.2,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -78.7,
+     "63": -55.9,
+     "125": -33.0,
+     "250": -11.6,
+     "500": -2.0,
+     "1000": -1.8,
+     "2000": -1.5,
+     "4000": -0.4,
+     "8000": -0.1,
+     "16000": -0.0
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 15
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.61,
+    "saturation_gain_db_at_minus6dBFS": 0.38
+   },
+   "whoosh": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 300,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 800,
+      "gain_db": -3.0,
+      "q": 0.9,
+      "slope": null
+     },
+     {
+      "shape": "High Shelf",
+      "hz": 5000,
+      "gain_db": 3.0,
+      "q": 0.7,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -76.7,
+     "63": -53.8,
+     "125": -31.0,
+     "250": -10.6,
+     "500": -3.5,
+     "1000": -3.0,
+     "2000": -0.9,
+     "4000": 0.7,
+     "8000": 2.3,
+     "16000": 2.9
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 15
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.61,
+    "saturation_gain_db_at_minus6dBFS": 0.38
+   },
+   "whoosh_big": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 220,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 800,
+      "gain_db": -3.0,
+      "q": 0.9,
+      "slope": null
+     },
+     {
+      "shape": "High Shelf",
+      "hz": 5000,
+      "gain_db": 3.0,
+      "q": 0.7,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -66.8,
+     "63": -43.4,
+     "125": -20.9,
+     "250": -4.9,
+     "500": -2.8,
+     "1000": -2.9,
+     "2000": -0.9,
+     "4000": 0.7,
+     "8000": 2.3,
+     "16000": 2.9
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 15
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.61,
+    "saturation_gain_db_at_minus6dBFS": 0.38
+   },
+   "ramp": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 320,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 800,
+      "gain_db": -3.0,
+      "q": 0.9,
+      "slope": null
+     },
+     {
+      "shape": "High Shelf",
+      "hz": 5000,
+      "gain_db": 3.0,
+      "q": 0.7,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -78.7,
+     "63": -55.9,
+     "125": -33.2,
+     "250": -12.2,
+     "500": -3.8,
+     "1000": -3.0,
+     "2000": -0.9,
+     "4000": 0.7,
+     "8000": 2.3,
+     "16000": 2.9
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 15
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.61,
+    "saturation_gain_db_at_minus6dBFS": 0.38
+   },
+   "suck": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 320,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 800,
+      "gain_db": -3.0,
+      "q": 0.9,
+      "slope": null
+     },
+     {
+      "shape": "High Shelf",
+      "hz": 5000,
+      "gain_db": 3.0,
+      "q": 0.7,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -78.7,
+     "63": -55.9,
+     "125": -33.2,
+     "250": -12.2,
+     "500": -3.8,
+     "1000": -3.0,
+     "2000": -0.9,
+     "4000": 0.7,
+     "8000": 2.3,
+     "16000": 2.9
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 15
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.61,
+    "saturation_gain_db_at_minus6dBFS": 0.38
+   },
+   "riser": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 900,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -108.5,
+     "63": -88.5,
+     "125": -67.3,
+     "250": -44.3,
+     "500": -21.5,
+     "1000": -4.5,
+     "2000": -0.7,
+     "4000": -0.1,
+     "8000": -0.0,
+     "16000": -0.0
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 10
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.18,
+    "saturation_gain_db_at_minus6dBFS": 0.48
+   },
+   "impact": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 45,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "18 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 280,
+      "gain_db": -3.0,
+      "q": 1.0,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -12.4,
+     "63": -3.2,
+     "125": -1.8,
+     "250": -3.1,
+     "500": -1.7,
+     "1000": -0.5,
+     "2000": -0.1,
+     "4000": -0.0,
+     "8000": -0.0,
+     "16000": -0.0
+    },
+    "saturn_2": {
+     "style": "Warm Tape",
+     "drive_pct": 25
+    },
+    "saturation_thd_pct_at_minus6dBFS": 5.02,
+    "saturation_gain_db_at_minus6dBFS": 0.69
+   },
+   "bodycheck": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 45,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "18 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 300,
+      "gain_db": -2.0,
+      "q": 1.0,
+      "slope": null
+     },
+     {
+      "shape": "Bell",
+      "hz": 2500,
+      "gain_db": 2.0,
+      "q": 0.8,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -12.4,
+     "63": -3.0,
+     "125": -1.3,
+     "250": -1.9,
+     "500": -1.1,
+     "1000": 0.5,
+     "2000": 1.8,
+     "4000": 1.5,
+     "8000": 0.5,
+     "16000": 0.1
+    },
+    "saturn_2": {
+     "style": "Warm Tape",
+     "drive_pct": 25
+    },
+    "saturation_thd_pct_at_minus6dBFS": 5.02,
+    "saturation_gain_db_at_minus6dBFS": 0.69
+   },
+   "lowswell": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 75,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "18 dB/oct"
+     },
+     {
+      "shape": "High Cut",
+      "hz": 350,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "12 dB/oct"
+     }
+    ],
+    "eq_delay_samples": 12,
+    "eq_response_db": {
+     "31": -23.8,
+     "63": -9.0,
+     "125": -3.0,
+     "250": -4.0,
+     "500": -9.7,
+     "1000": -18.8,
+     "2000": -28.7,
+     "4000": -37.6,
+     "8000": -45.0,
+     "16000": -52.0
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 10
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.18,
+    "saturation_gain_db_at_minus6dBFS": 0.48
+   },
+   "boom": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 42,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     },
+     {
+      "shape": "High Cut",
+      "hz": 260,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "12 dB/oct"
+     }
+    ],
+    "eq_delay_samples": 16,
+    "eq_response_db": {
+     "31": -13.1,
+     "63": -2.4,
+     "125": -2.2,
+     "250": -5.8,
+     "500": -13.2,
+     "1000": -23.1,
+     "2000": -32.7,
+     "4000": -40.8,
+     "8000": -47.8,
+     "16000": -54.6
+    },
+    "saturn_2": {
+     "style": "Warm Tape",
+     "drive_pct": 20
+    },
+    "saturation_thd_pct_at_minus6dBFS": 3.89,
+    "saturation_gain_db_at_minus6dBFS": 0.94
+   },
+   "sizzle": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 1800,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -127.1,
+     "63": -108.2,
+     "125": -88.8,
+     "250": -67.4,
+     "500": -44.4,
+     "1000": -21.6,
+     "2000": -4.5,
+     "4000": -0.7,
+     "8000": -0.1,
+     "16000": -0.0
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 10
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.18,
+    "saturation_gain_db_at_minus6dBFS": 0.48
+   },
+   "ignite": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 90,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "18 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 700,
+      "gain_db": -2.5,
+      "q": 1.0,
+      "slope": null
+     },
+     {
+      "shape": "High Shelf",
+      "hz": 4000,
+      "gain_db": 3.0,
+      "q": 0.7,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -28.1,
+     "63": -12.0,
+     "125": -3.1,
+     "250": -1.2,
+     "500": -2.1,
+     "1000": -1.9,
+     "2000": -0.2,
+     "4000": 1.3,
+     "8000": 2.6,
+     "16000": 2.9
+    },
+    "saturn_2": {
+     "style": "Warm Tape",
+     "drive_pct": 20
+    },
+    "saturation_thd_pct_at_minus6dBFS": 3.89,
+    "saturation_gain_db_at_minus6dBFS": 0.94
+   },
+   "firebed": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 150,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "18 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 800,
+      "gain_db": -3.0,
+      "q": 0.8,
+      "slope": null
+     },
+     {
+      "shape": "High Shelf",
+      "hz": 3500,
+      "gain_db": 4.0,
+      "q": 0.7,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -40.7,
+     "63": -23.4,
+     "125": -9.0,
+     "250": -2.7,
+     "500": -2.7,
+     "1000": -2.8,
+     "2000": -0.6,
+     "4000": 2.0,
+     "8000": 3.6,
+     "16000": 3.9
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 15
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.61,
+    "saturation_gain_db_at_minus6dBFS": 0.38
+   },
+   "titlefire": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 110,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "18 dB/oct"
+     },
+     {
+      "shape": "Bell",
+      "hz": 700,
+      "gain_db": -2.0,
+      "q": 1.0,
+      "slope": null
+     },
+     {
+      "shape": "High Shelf",
+      "hz": 4000,
+      "gain_db": 3.0,
+      "q": 0.7,
+      "slope": null
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -33.1,
+     "63": -16.2,
+     "125": -4.7,
+     "250": -1.4,
+     "500": -1.8,
+     "1000": -1.5,
+     "2000": -0.1,
+     "4000": 1.4,
+     "8000": 2.6,
+     "16000": 2.9
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 15
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.61,
+    "saturation_gain_db_at_minus6dBFS": 0.38
+   },
+   "embers": {
+    "pro_q_4": [
+     {
+      "shape": "Low Cut",
+      "hz": 1500,
+      "gain_db": 0,
+      "q": 0.7,
+      "slope": "24 dB/oct"
+     }
+    ],
+    "eq_delay_samples": 0,
+    "eq_response_db": {
+     "31": -122.3,
+     "63": -103.1,
+     "125": -83.3,
+     "250": -61.4,
+     "500": -38.3,
+     "1000": -15.9,
+     "2000": -2.6,
+     "4000": -0.4,
+     "8000": -0.1,
+     "16000": -0.0
+    },
+    "saturn_2": {
+     "style": "Gentle Saturation",
+     "drive_pct": 10
+    },
+    "saturation_thd_pct_at_minus6dBFS": 2.18,
+    "saturation_gain_db_at_minus6dBFS": 0.48
+   }
+  },
+  "room": {
+   "type": "Dense Room",
+   "decay": "0.40 s",
+   "predelay_ms": 0.0,
+   "hicut_hz": 8995.3,
+   "locut_hz": 250.0,
+   "mix": "100 % wet, used as a send",
+   "measured": {
+    "silent_before_the_impulse": true,
+    "first_sound_ms": 1.48,
+    "minus60dB_after_ms": 359.0,
+    "wet_energy_db_re_dry": -6.3
+   }
+  },
+  "limiter": {
+   "pro_l_2": {
+    "style": "Modern",
+    "oversampling": "4x",
+    "true_peak_limiting": true,
+    "gain_db": 1.2,
+    "output_level_dbtp": -1.2,
+    "lookahead_ms": 0.18
+   },
+   "gain_below_the_ceiling_db": -0.001,
+   "ceiling_set_dbtp": -1.2,
+   "true_peak_measured_dbtp": -1.2,
+   "deepest_gain_change_db": -0.82,
+   "share_of_time_more_than_half_a_db": 0.0003
+  },
+  "music_gain_db": -2.0,
+  "final_fade_frames": 21,
+  "room_send_db": {
+   "click": -13.0,
+   "air": -12.0,
+   "hit": -17.0,
+   "hero": -12.0,
+   "title": -10.0
+  },
+  "key_frames": {
+   "hero": [
+    601,
+    615,
+    629
+   ],
+   "title": [
+    915,
+    924,
+    945
+   ],
+   "hit": 636,
+   "drop": 458
+  },
+  "fire_bus_after_the_cut": {
+   "cut_frame": 629,
+   "fade_ms": 10,
+   "largest_sample_after_cut": 0.0,
+   "level_10ms_before_cut_dbfs": -12.8
+  }
+ },
+ "checks": {
+  "files_format": true,
+  "loudness_within_0_5_lu_of_v6": true,
+  "true_peak_at_most_minus_1_dbtp": true,
+  "music_sample_aligned_lag_0": true,
+  "music_stem_is_scaled_source": true,
+  "key_events_within_1_frame": true,
+  "every_measured_sound_within_1_frame": true,
+  "fire_cut_clean": true,
+  "drop_heaviest_then_the_body_check": true,
+  "recordings_cc0": true,
+  "all_pass": true
+ },
+ "how_measured": "Loudness: ITU-R BS.1770-4 integrated (own implementation, cross-checked with ffmpeg ebur128). True peak: 8x oversampled maximum (and ffmpeg's). Music alignment: cross-correlation of the mix (and of the music stem) with the source excerpt, whole piece and ten one-second windows. Event timing, all from sfx_stem.wav: onset of a hit = where its 50-250 Hz level (3 ms) first passes 20 % of its peak (that band is free of the risers, swishes and sizzle that lead into the hits); onset of a click = steepest rise of level (6 ms after against 6 ms before) within 2.5 frames of the intended frame, refined to the first sample over 10 % of the local peak; peak = maximum of the 5 ms level in 2-9 kHz (shutters: the loud clack) or of the 20 ms level (whooshes); end = steepest fall of level (sounds that stop dead). Errors are measured minus intended, in frames at 30 fps. The 400 ms loudness figures are K-weighted (BS.1770 momentary measure) for effects and music over the same stretch."
+}

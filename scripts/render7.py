@@ -236,6 +236,34 @@ def main(edl_path, out_path, preview=False, fs=0, fe=None):
     print("wrote", out_path)
 
 
+def conform(edl_path, out_path, fs=0, fe=None):
+    """The whole edit as a picture-only ProRes 422 HQ master (no sound, no effects): the plate After Effects finishes."""
+    edl, shots, vias = load(edl_path)
+    nfr = edl["total_frames"]
+    fe = nfr if fe is None else fe
+    enc = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+           "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv422p10le",
+           "-c:v", "prores_ks", "-profile:v", "3", "-vendor", "apl0", "-qscale:v", "5",
+           "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", out_path]
+    encp = subprocess.Popen(enc, stdin=subprocess.PIPE)
+    i = 0
+    for f in range(fs, fe):
+        while i + 1 < len(shots) and shots[i + 1].f0 <= f:
+            i += 1
+        encp.stdin.write(np.ascontiguousarray(frame_at(shots, vias, i, f)).tobytes())
+        for s in shots[:max(0, i - 1)]:
+            s.close()
+        if f % 60 == 0:
+            print(f"frame {f}/{nfr}", flush=True)
+    for s in shots:
+        s.close()
+    for vs in vias.values():
+        for v in vs:
+            v.close()
+    encp.stdin.close(); encp.wait()
+    print("wrote", out_path)
+
+
 def export(edl_path, f0, out_dir, pad=0):
     """Graded frames of one shot, exactly as they sit in the edit before any effect."""
     edl = json.load(open(edl_path))
@@ -264,7 +292,9 @@ def stills(edl_path, prefix, frames):
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "export":
+    if sys.argv[1] == "conform":
+        conform(sys.argv[2], sys.argv[3], *[int(x) for x in sys.argv[4:6]])
+    elif sys.argv[1] == "export":
         export(sys.argv[2], int(sys.argv[3]), sys.argv[4], int(sys.argv[5]) if len(sys.argv) > 5 else 0)
     elif sys.argv[1] == "still":
         stills(sys.argv[2], sys.argv[3], [int(x) for x in sys.argv[4:]])
