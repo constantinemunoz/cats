@@ -1,0 +1,134 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Strudel offline renderer</title>
+</head>
+<body style="font:13px monospace;background:#111;color:#ddd">
+<h3>Strudel -&gt; WAV renderer (offline, OfflineAudioContext)</h3>
+<div id="state">loading</div>
+<pre id="log"></pre>
+<script>
+/* Renders Strudel patterns to float PCM with Strudel's own engine (superdough) on an OfflineAudioContext and posts the
+   samples to the local server. No user gesture is needed (nothing is played), and it does not matter whether the pane is visible.
+   Job: {id, name, code, seconds, cycles, cps, sr, lead}
+     code    : Strudel code exactly as typed into strudel.cc (transpiled by Strudel's own transpiler: "double quoted" = mini-notation, $: ..., setcps())
+     cps     : tempo used unless the code calls setcps() itself (the value really used is reported)
+     cycles  : only events whose onset lies in [0, cycles) are rendered (default: every cycle that starts inside `seconds`)
+     seconds : length of the result counted from cycle 0 (tails included)
+     lead    : silence rendered before cycle 0 (default 0.25 s); cycle 0 sits exactly at sample round(lead*sr) of the file     */
+const logEl = document.getElementById('log');
+const stateEl = document.getElementById('state');
+function log(...a) {
+  const s = a.map((x) => (typeof x === 'string' ? x : JSON.stringify(x))).join(' ');
+  logEl.textContent = (s + '\n' + logEl.textContent).slice(0, 20000);
+  fetch('/log', { method: 'POST', body: s }).catch(() => {});
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+window.R = { ready: false, errors: [], strudelLog: [], busy: false, done: 0 };
+window.addEventListener('error', (e) => { R.errors.push(String(e.message)); });
+window.addEventListener('unhandledrejection', (e) => { R.errors.push(String(e.reason)); });
+document.addEventListener('strudel.log', (e) => { R.strudelLog.push(String(e.detail && e.detail.message)); if (R.strudelLog.length > 400) R.strudelLog.shift(); });
+
+async function boot() {
+  const cfg = await (await fetch('/config')).json();
+  R.cfg = cfg;
+  await new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = cfg.strudel_url;
+    s.onload = res;
+    s.onerror = () => rej(new Error('cannot load ' + cfg.strudel_url));
+    document.head.appendChild(s);
+  });
+  try {
+    const pk = await (await fetch(cfg.strudel_url.replace(/\/?$/, '/package.json'))).json();
+    R.version = { name: pk.name, version: pk.version, dependencies: pk.dependencies };
+  } catch (e) { R.version = { name: cfg.strudel_url, version: 'unknown (' + e + ')' }; }
+  R.repl = await initStrudel();        // Strudel's documented embed entry point; puts note(), s(), ... on window
+  R.ready = true;
+  stateEl.textContent = 'ready: ' + JSON.stringify(R.version);
+  log('ready', R.version);
+}
+
+async function renderJob(job) {
+  const S = window.strudel;
+  const sr = job.sr || 48000;
+  const lead = job.lead ?? 0.25;
+  const t0 = performance.now();
+  const logStart = R.strudelLog.length;
+  // 1. code -> pattern, the way the REPL does it, without starting the scheduler
+  R.repl.setCps(job.cps ?? 0.5);
+  const pattern = await R.repl.evaluate(job.code, false);
+  if (!pattern) throw new Error('evaluation failed: ' + (R.repl.state && R.repl.state.evalError ? R.repl.state.evalError.message : R.strudelLog.slice(logStart).join(' | ')));
+  const cps = R.repl.scheduler.cps;
+  const cycles = job.cycles ?? Math.max(1, Math.ceil(job.seconds * cps - 1e-9));
+  // 2. offline context with Strudel's engine attached to it
+  const total = Math.round((lead + job.seconds) * sr);
+  const ctx = new OfflineAudioContext(2, total, sr);
+  ctx.close = async () => {};
+  S.setAudioContext(ctx);
+  S.setSuperdoughAudioController(null);
+  await S.initAudio({ maxPolyphony: 8192 });
+  const ctl = S.getSuperdoughAudioController();
+  // 3. schedule every event at its exact time (cycle 0 = lead seconds)
+  const haps = pattern.queryArc(0, cycles, { _cps: cps }).filter((h) => h.hasOnset() && h.whole.begin.valueOf() < cycles)
+    .sort((a, b) => a.whole.begin.valueOf() - b.whole.begin.valueOf());
+  let scheduled = 0;
+  const hapErrors = [];
+  const first = [];
+  for (const hap of haps) {
+    const begin = hap.whole.begin.valueOf();
+    hap.ensureObjectValue();
+    if (first.length < 3) first.push({ cycle: begin, value: JSON.parse(JSON.stringify(hap.value)) });
+    try {
+      await S.superdough(hap.value, lead + begin / cps, hap.duration / cps, cps, begin);
+      scheduled++;
+    } catch (e) { hapErrors.push(String(e && e.message || e)); }
+  }
+  // 4. reverb impulse responses are generated asynchronously: wait until every orbit that has a reverb has its buffer
+  let waited = 0;
+  const pending = () => Object.values(ctl.nodes || {}).some((o) => o.reverbNode && !o.reverbNode.buffer);
+  while (pending() && waited < 8000) { await sleep(25); waited += 25; }
+  await sleep(30);
+  // 5. render, measure, post
+  const buf = await ctx.startRendering();
+  const L = buf.getChannelData(0), Rr = buf.getChannelData(1);
+  const inter = new Float32Array(buf.length * 2);
+  let peak = 0, bad = 0;
+  for (let i = 0; i < buf.length; i++) {
+    const a = L[i], b = Rr[i];
+    if (!(a === a) || !(b === b) || !isFinite(a) || !isFinite(b)) bad++;
+    inter[2 * i] = a; inter[2 * i + 1] = b;
+    const m = Math.max(Math.abs(a), Math.abs(b));
+    if (m > peak) peak = m;
+  }
+  const r = await fetch('/save?id=' + job.id + '&name=' + encodeURIComponent(job.name) + '&sr=' + sr + '&ch=2', { method: 'POST', headers: { 'Content-Type': 'application/octet-stream' }, body: inter.buffer });
+  const saved = await r.json();
+  const sdLog = R.strudelLog.slice(logStart).filter((m) => /error|not found|skip|cannot|warn/i.test(m)).slice(0, 12);
+  return { engine: R.version, sr, lead_s: lead, lead_samples: Math.round(lead * sr), cps, cycles, seconds: job.seconds, frames: buf.length, frames_saved: saved.frames,
+    events: haps.length, scheduled, hap_errors: hapErrors.slice(0, 8), strudel_messages: sdLog, reverb_wait_ms: waited, peak, non_finite: bad,
+    render_wall_ms: Math.round(performance.now() - t0), offline: true, visibility: document.visibilityState, first_events: first };
+}
+
+async function worker() {
+  R.workerId = Math.random().toString(36).slice(2, 8);
+  for (;;) {
+    let job = null;
+    try { job = await (await fetch('/next?worker=' + R.workerId)).json(); } catch (e) { await sleep(1000); continue; }
+    if (!job || !job.id) continue;
+    R.busy = true;
+    stateEl.textContent = 'rendering ' + job.name;
+    let res = { id: job.id, name: job.name, ok: false };
+    try { res.meta = await renderJob(job); res.ok = res.meta.scheduled > 0 && res.meta.non_finite === 0; if (!res.ok) res.error = 'nothing scheduled or non-finite samples'; }
+    catch (e) { res.error = String(e && e.stack || e); }
+    try { await fetch('/done', { method: 'POST', body: JSON.stringify(res) }); } catch (e) {}
+    R.done++;
+    R.busy = false;
+    stateEl.textContent = 'ready (' + R.done + ' rendered, last: ' + job.name + (res.ok ? ' ok' : ' FAILED') + ')';
+    log(job.name, res.ok ? 'ok' : 'FAILED ' + res.error, res.meta ? { ev: res.meta.events, ms: res.meta.render_wall_ms, peak: +res.meta.peak.toFixed(4) } : '');
+  }
+}
+boot().then(worker).catch((e) => { R.errors.push(String(e)); stateEl.textContent = 'boot failed: ' + e; log('boot failed: ' + e); });
+</script>
+</body>
+</html>

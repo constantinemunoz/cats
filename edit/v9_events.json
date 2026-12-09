@@ -1,0 +1,916 @@
+{
+ "fps": 30,
+ "frames": 945,
+ "drop": 458,
+ "trumpet_hits": [
+  0,
+  58,
+  115,
+  172,
+  230,
+  287,
+  344,
+  401
+ ],
+ "bars": [
+  458,
+  515,
+  572,
+  629,
+  686,
+  744,
+  801,
+  858
+ ],
+ "bass_gaps": [
+  {
+   "f0": 601,
+   "f1": 615,
+   "picture": "luma fade into the hero contra-zoom: player in colour, rink black and white, all snaps back on 615"
+  },
+  {
+   "f0": 829,
+   "f1": 844,
+   "picture": "luma fade into black and white; negative flash on 844 as the bass returns"
+  }
+ ],
+ "cg": {
+  "cg1_lights_strike": {
+   "lamps_strike": [
+    19,
+    27
+   ],
+   "hit": 30,
+   "note": "dark blue rink, the house lamps strike on toward the camera; full light by 27, hit on 30"
+  },
+  "cg2_crest_ignite": 144,
+  "cg2_crest_write_on": [
+   142,
+   144
+  ],
+  "cg3_look_up": {
+   "tilt_whip": [
+    364,
+    368
+   ],
+   "hit": 372,
+   "hold": [
+    369,
+    400
+   ],
+   "note": "camera whips up into the ceiling lights, light pulse on 372, slow push-in, lamps breathe on the hi-hats 380/387/394, cut to the huddle (also looking up) on 401",
+   "push_in": [
+    366,
+    400
+   ],
+   "lamp_breaths": [
+    372,
+    380,
+    387,
+    394
+   ]
+  },
+  "cg2_lights_down": {
+   "frames": [
+    136,
+    141
+   ],
+   "note": "rotational whip as the house lights go down (local 21-26)"
+  }
+ },
+ "cuts": [
+  {
+   "f": 0,
+   "t": 0.0,
+   "shot": "cg1",
+   "note": "CG: the house lights strike on, chase toward the camera"
+  },
+  {
+   "f": 58,
+   "t": 1.933,
+   "shot": "i058",
+   "note": "skating out, back view (no faces): wide rink -> #75's back"
+  },
+  {
+   "f": 115,
+   "t": 3.833,
+   "shot": "cg2",
+   "note": "CG: centre-ice logo, Saber ignites on the hit"
+  },
+  {
+   "f": 172,
+   "t": 5.733,
+   "shot": "i172",
+   "note": "camera whip from the far crease to goalie #33"
+  },
+  {
+   "f": 230,
+   "t": 7.667,
+   "shot": "i230",
+   "note": "player passes the lens: front -> name and number"
+  },
+  {
+   "f": 287,
+   "t": 9.567,
+   "shot": "i287",
+   "note": "the captain skates up to the lens"
+  },
+  {
+   "f": 344,
+   "t": 11.467,
+   "shot": "cg3",
+   "note": "CG: centre ice, the camera tilts up into the lights"
+  },
+  {
+   "f": 401,
+   "t": 13.367,
+   "shot": "huddle",
+   "note": "HUDDLE with its ramp and the whip into the drop: the v8 frames, untouched (ends on player A, 458-465)"
+  },
+  {
+   "f": 458,
+   "t": 15.267,
+   "shot": "huddle",
+   "note": "THE DROP: the huddle whip (449-457, v8 frames) lands on player A; flash + shake"
+  },
+  {
+   "f": 465,
+   "t": 15.5,
+   "shot": "s465",
+   "note": "#27 at camera"
+  },
+  {
+   "f": 472,
+   "t": 15.733,
+   "shot": "s472",
+   "note": "#58 toward camera"
+  },
+  {
+   "f": 479,
+   "t": 15.967,
+   "shot": "s479",
+   "note": "A stickhandling at camera"
+  },
+  {
+   "f": 487,
+   "t": 16.233,
+   "shot": "s487",
+   "note": "RAMP: #86 charges the camera"
+  },
+  {
+   "f": 515,
+   "t": 17.167,
+   "shot": "s515",
+   "note": "player stride"
+  },
+  {
+   "f": 522,
+   "t": 17.4,
+   "shot": "s522",
+   "note": "player profile"
+  },
+  {
+   "f": 529,
+   "t": 17.633,
+   "shot": "s529",
+   "note": "chased stride"
+  },
+  {
+   "f": 537,
+   "t": 17.9,
+   "shot": "s537",
+   "note": "A facing"
+  },
+  {
+   "f": 544,
+   "t": 18.133,
+   "shot": "s544",
+   "note": "WHITE"
+  },
+  {
+   "f": 572,
+   "t": 19.067,
+   "shot": "s572",
+   "note": "player back"
+  },
+  {
+   "f": 579,
+   "t": 19.3,
+   "shot": "s579",
+   "note": "WHITE back"
+  },
+  {
+   "f": 587,
+   "t": 19.567,
+   "shot": "s587",
+   "note": "player back"
+  },
+  {
+   "f": 594,
+   "t": 19.8,
+   "shot": "s594",
+   "note": "player"
+  },
+  {
+   "f": 601,
+   "t": 20.033,
+   "shot": "s601",
+   "note": "SABER (After Effects): #86 in slow motion"
+  },
+  {
+   "f": 629,
+   "t": 20.967,
+   "shot": "s629",
+   "note": "THE HIT: ramp, slow on the contact"
+  },
+  {
+   "f": 651,
+   "t": 21.7,
+   "shot": "s651",
+   "note": "player"
+  },
+  {
+   "f": 658,
+   "t": 21.933,
+   "shot": "s658",
+   "note": "#24 A at camera"
+  },
+  {
+   "f": 665,
+   "t": 22.167,
+   "shot": "s665",
+   "note": "two Cats at the net"
+  },
+  {
+   "f": 672,
+   "t": 22.4,
+   "shot": "s672",
+   "note": "STROBE: net scramble x player net front"
+  },
+  {
+   "f": 686,
+   "t": 22.867,
+   "shot": "s686",
+   "note": "net scramble"
+  },
+  {
+   "f": 694,
+   "t": 23.133,
+   "shot": "s694",
+   "note": "#18 facing"
+  },
+  {
+   "f": 701,
+   "t": 23.367,
+   "shot": "s701",
+   "note": "crease"
+  },
+  {
+   "f": 708,
+   "t": 23.6,
+   "shot": "s708",
+   "note": "player + player"
+  },
+  {
+   "f": 715,
+   "t": 23.833,
+   "shot": "s715",
+   "note": "RAMP: toward the camera"
+  },
+  {
+   "f": 744,
+   "t": 24.8,
+   "shot": "s744",
+   "note": "player profile"
+  },
+  {
+   "f": 751,
+   "t": 25.033,
+   "shot": "s751",
+   "note": "#66 toward camera"
+  },
+  {
+   "f": 758,
+   "t": 25.267,
+   "shot": "s758",
+   "note": "#55 toward camera"
+  },
+  {
+   "f": 765,
+   "t": 25.5,
+   "shot": "s765",
+   "note": "player skating hard"
+  },
+  {
+   "f": 772,
+   "t": 25.733,
+   "shot": "s772",
+   "note": "player back"
+  },
+  {
+   "f": 779,
+   "t": 25.967,
+   "shot": "s779",
+   "note": "#56 crouched"
+  },
+  {
+   "f": 786,
+   "t": 26.2,
+   "shot": "s786",
+   "note": "player back"
+  },
+  {
+   "f": 794,
+   "t": 26.467,
+   "shot": "s794",
+   "note": "player stride"
+  },
+  {
+   "f": 801,
+   "t": 26.7,
+   "shot": "s801",
+   "note": "#27 profile"
+  },
+  {
+   "f": 808,
+   "t": 26.933,
+   "shot": "s808",
+   "note": "#10 at camera"
+  },
+  {
+   "f": 815,
+   "t": 27.167,
+   "shot": "s815",
+   "note": "player + player battle"
+  },
+  {
+   "f": 822,
+   "t": 27.4,
+   "shot": "s822",
+   "note": "#86 leaning into a turn"
+  },
+  {
+   "f": 829,
+   "t": 27.633,
+   "shot": "s829",
+   "note": "BASS GAP: #56 through the cage, black and white"
+  },
+  {
+   "f": 844,
+   "t": 28.133,
+   "shot": "s844",
+   "note": "STROBE: player x #22"
+  },
+  {
+   "f": 858,
+   "t": 28.6,
+   "shot": "s858",
+   "note": "RAMP: player on the goalie"
+  },
+  {
+   "f": 872,
+   "t": 29.067,
+   "shot": "s872",
+   "note": "RAMP: goalie down, Cat skates away"
+  },
+  {
+   "f": 886,
+   "t": 29.533,
+   "shot": "s886",
+   "note": "GOAL: the line celebrates"
+  },
+  {
+   "f": 901,
+   "t": 30.033,
+   "shot": "s901",
+   "note": "FINAL: scorer, stick in the air"
+  }
+ ],
+ "transitions": [
+  {
+   "f": 458,
+   "t": 15.267,
+   "type": "whip pan into the drop (part of the v8 huddle frames)",
+   "direction": "horizontal",
+   "window": [
+    449,
+    458
+   ]
+  },
+  {
+   "f": 465,
+   "t": 15.5,
+   "type": "punch",
+   "window": [
+    465,
+    470
+   ]
+  },
+  {
+   "f": 472,
+   "t": 15.733,
+   "type": "rgb",
+   "window": [
+    472,
+    476
+   ]
+  },
+  {
+   "f": 487,
+   "t": 16.233,
+   "type": "zoom",
+   "direction": "push in",
+   "window": [
+    483,
+    492
+   ]
+  },
+  {
+   "f": 515,
+   "t": 17.167,
+   "type": "warp",
+   "window": [
+    511,
+    520
+   ]
+  },
+  {
+   "f": 537,
+   "t": 17.9,
+   "type": "slide",
+   "direction": "picture moves right to left (whip left)",
+   "window": [
+    534,
+    540
+   ]
+  },
+  {
+   "f": 544,
+   "t": 18.133,
+   "type": "glitch",
+   "window": [
+    544,
+    547
+   ]
+  },
+  {
+   "f": 551,
+   "t": 18.367,
+   "type": "split panels",
+   "direction": "",
+   "window": [
+    551,
+    555
+   ]
+  },
+  {
+   "f": 558,
+   "t": 18.6,
+   "type": "panel push-in",
+   "direction": "new strip slides in from the right",
+   "window": [
+    558,
+    562
+   ]
+  },
+  {
+   "f": 565,
+   "t": 18.833,
+   "type": "panel push-in",
+   "direction": "new strip slides in from the right",
+   "window": [
+    565,
+    569
+   ]
+  },
+  {
+   "f": 572,
+   "t": 19.067,
+   "type": "spin",
+   "direction": "clockwise",
+   "window": [
+    569,
+    576
+   ]
+  },
+  {
+   "f": 587,
+   "t": 19.567,
+   "type": "stretch",
+   "direction": "horizontal stretch",
+   "window": [
+    584,
+    590
+   ]
+  },
+  {
+   "f": 594,
+   "t": 19.8,
+   "type": "punch",
+   "window": [
+    594,
+    599
+   ]
+  },
+  {
+   "f": 601,
+   "t": 20.033,
+   "type": "lumafade",
+   "window": [
+    601,
+    607
+   ]
+  },
+  {
+   "f": 629,
+   "t": 20.967,
+   "type": "zoomblur",
+   "window": [
+    625,
+    632
+   ]
+  },
+  {
+   "f": 636,
+   "t": 21.2,
+   "type": "rgb",
+   "window": [
+    636,
+    641
+   ]
+  },
+  {
+   "f": 651,
+   "t": 21.7,
+   "type": "slide",
+   "direction": "picture moves left to right (whip right)",
+   "window": [
+    648,
+    654
+   ]
+  },
+  {
+   "f": 658,
+   "t": 21.933,
+   "type": "punch",
+   "window": [
+    658,
+    663
+   ]
+  },
+  {
+   "f": 686,
+   "t": 22.867,
+   "type": "zoom",
+   "direction": "pull out",
+   "window": [
+    683,
+    690
+   ]
+  },
+  {
+   "f": 701,
+   "t": 23.367,
+   "type": "glitch",
+   "window": [
+    701,
+    704
+   ]
+  },
+  {
+   "f": 715,
+   "t": 23.833,
+   "type": "slide",
+   "direction": "picture moves right to left (whip left)",
+   "window": [
+    712,
+    719
+   ]
+  },
+  {
+   "f": 744,
+   "t": 24.8,
+   "type": "body wipe",
+   "direction": "a red jersey crosses the lens right to left",
+   "window": [
+    739,
+    749
+   ]
+  },
+  {
+   "f": 751,
+   "t": 25.033,
+   "type": "punch",
+   "window": [
+    751,
+    756
+   ]
+  },
+  {
+   "f": 765,
+   "t": 25.5,
+   "type": "slide",
+   "direction": "picture moves left to right (whip right)",
+   "window": [
+    762,
+    768
+   ]
+  },
+  {
+   "f": 772,
+   "t": 25.733,
+   "type": "rgb",
+   "window": [
+    772,
+    776
+   ]
+  },
+  {
+   "f": 801,
+   "t": 26.7,
+   "type": "spin",
+   "direction": "counter-clockwise",
+   "window": [
+    797,
+    805
+   ]
+  },
+  {
+   "f": 829,
+   "t": 27.633,
+   "type": "lumafade",
+   "window": [
+    829,
+    835
+   ]
+  },
+  {
+   "f": 844,
+   "t": 28.133,
+   "type": "invert",
+   "window": [
+    844,
+    845
+   ]
+  },
+  {
+   "f": 858,
+   "t": 28.6,
+   "type": "zoom",
+   "direction": "push in",
+   "window": [
+    855,
+    862
+   ]
+  },
+  {
+   "f": 872,
+   "t": 29.067,
+   "type": "slide",
+   "direction": "picture moves right to left (whip left)",
+   "window": [
+    869,
+    875
+   ]
+  },
+  {
+   "f": 886,
+   "t": 29.533,
+   "type": "warp",
+   "window": [
+    883,
+    891
+   ]
+  },
+  {
+   "f": 901,
+   "t": 30.033,
+   "type": "zoomblur",
+   "window": [
+    898,
+    905
+   ]
+  }
+ ],
+ "flashes": [
+  {
+   "f": 58,
+   "t": 1.933,
+   "frames": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 115,
+   "t": 3.833,
+   "frames": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 172,
+   "t": 5.733,
+   "frames": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 230,
+   "t": 7.667,
+   "frames": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 287,
+   "t": 9.567,
+   "frames": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 344,
+   "t": 11.467,
+   "frames": 5,
+   "stops": 0.9
+  },
+  {
+   "f": 144,
+   "t": 4.8,
+   "frames": 6,
+   "stops": 0.35
+  },
+  {
+   "f": 30,
+   "t": 1.0,
+   "frames": 6,
+   "stops": 0.6
+  },
+  {
+   "f": 372,
+   "t": 12.4,
+   "frames": 6,
+   "stops": 0.6
+  },
+  {
+   "f": 458,
+   "t": 15.267,
+   "frames": 7,
+   "stops": 2.8
+  },
+  {
+   "f": 515,
+   "t": 17.167,
+   "frames": 6,
+   "stops": 1.4
+  },
+  {
+   "f": 615,
+   "t": 20.5,
+   "frames": 6,
+   "stops": 1.8
+  },
+  {
+   "f": 636,
+   "t": 21.2,
+   "frames": 5,
+   "stops": 2.4
+  },
+  {
+   "f": 686,
+   "t": 22.867,
+   "frames": 5,
+   "stops": 1.2
+  },
+  {
+   "f": 801,
+   "t": 26.7,
+   "frames": 5,
+   "stops": 1.2
+  },
+  {
+   "f": 858,
+   "t": 28.6,
+   "frames": 6,
+   "stops": 1.4
+  },
+  {
+   "f": 886,
+   "t": 29.533,
+   "frames": 6,
+   "stops": 2.2
+  },
+  {
+   "f": 901,
+   "t": 30.033,
+   "frames": 7,
+   "stops": 2.6
+  }
+ ],
+ "shakes": [
+  {
+   "f": 458,
+   "t": 15.267,
+   "frames": 10,
+   "zoom": 0.06
+  },
+  {
+   "f": 515,
+   "t": 17.167,
+   "frames": 6,
+   "zoom": 0.022
+  },
+  {
+   "f": 615,
+   "t": 20.5,
+   "frames": 8,
+   "zoom": 0.04
+  },
+  {
+   "f": 636,
+   "t": 21.2,
+   "frames": 9,
+   "zoom": 0.05
+  },
+  {
+   "f": 686,
+   "t": 22.867,
+   "frames": 6,
+   "zoom": 0.022
+  },
+  {
+   "f": 746,
+   "t": 24.867,
+   "frames": 7,
+   "zoom": 0.03
+  },
+  {
+   "f": 801,
+   "t": 26.7,
+   "frames": 6,
+   "zoom": 0.022
+  },
+  {
+   "f": 844,
+   "t": 28.133,
+   "frames": 6,
+   "zoom": 0.022
+  },
+  {
+   "f": 858,
+   "t": 28.6,
+   "frames": 6,
+   "zoom": 0.022
+  },
+  {
+   "f": 886,
+   "t": 29.533,
+   "frames": 8,
+   "zoom": 0.04
+  },
+  {
+   "f": 901,
+   "t": 30.033,
+   "frames": 10,
+   "zoom": 0.05
+  }
+ ],
+ "strobes": [
+  {
+   "f0": 672,
+   "f1": 686,
+   "flips": [
+    674,
+    676,
+    678,
+    680,
+    682,
+    684
+   ],
+   "shots": [
+    "s672",
+    "s672b"
+   ]
+  },
+  {
+   "f0": 844,
+   "f1": 858,
+   "flips": [
+    846,
+    848,
+    850,
+    852,
+    854,
+    856
+   ],
+   "shots": [
+    "s844",
+    "s844b"
+   ]
+  }
+ ],
+ "hero": {
+  "f0": 601,
+  "f1": 615,
+  "hit": 615
+ },
+ "fade_out": [
+  923,
+  944
+ ]
+}

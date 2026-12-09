@@ -1,0 +1,4 @@
+{"edl": "../edit/edl_v9.json", "timeline": "../edit/v9_timeline.json", "plates": "../edit/v9/plates/", "baked": "../edit/v9/baked/",
+ "out_dir": "out9", "project": "JRCATS_v9_bake.aep", "mode": "bake", "tag": "b",
+ "only_shots": ["s487", "s601", "s629", "s715", "s829", "s858", "s872", "s886", "s901"], "no_trans": true,
+ "final_template": "High Quality", "final_file": "out9/JRCATS_v9_picture.mov"}

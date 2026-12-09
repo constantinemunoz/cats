@@ -1,0 +1,15 @@
+# Premiere Pro settings for v9. Relative paths are relative to this file.
+# --- jersey matte for the body wipe at 744 (mask_setup.jsx, mask_export.jsx): Object Mask on the jersey that crosses the lens
+mask_project=JRCATS_v9_wipe_mask.prproj
+plate=wipe_plate.mov
+matte=wipe_matte_4444.mov
+alpha_preset=C:/Program Files/Adobe/Adobe Media Encoder 2027/MediaIO/systempresets/3F3F3F3F_4D6F6F56/Apple ProRes 4444 with alpha.epr
+# --- master timeline and export (assemble.jsx)
+project=JRCATS_v9.prproj
+sequence=JRCATS_v9_MASTER
+picture=../ae9/out9/JRCATS_v9_picture.mov
+mix=mix.wav
+music=music_stem.wav
+sfx=sfx_stem.wav
+preset=JRCATS_h264_master.epr
+out=JRCATS_v9_premiere_export.mp4

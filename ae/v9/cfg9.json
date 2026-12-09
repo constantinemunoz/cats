@@ -1,0 +1,3 @@
+{"edl": "../edit/edl_v9.json", "timeline": "../edit/v9_timeline.json", "plates": "../edit/v9/plates/", "baked": "../edit/v9/baked/",
+ "out_dir": "out9", "project": "JRCATS_v9.aep", "mode": "project", "tag": "m", "look_off": false,
+ "final_template": "High Quality", "final_file": "out9/JRCATS_v9_picture.mov"}
